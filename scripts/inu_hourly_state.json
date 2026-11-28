@@ -4962,14 +4962,20 @@
       "checked_at": "2026-11-28T10:03:35.346174+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-11-29-02-a",
+      "checked_at": "2026-11-28T17:55:17.122822+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-11-28T16:03:36.765912+00:00",
-      "count": 75793,
-      "fastest_fee": 5
+      "checked_at": "2026-11-28T17:55:17.122822+00:00",
+      "count": 68437,
+      "fastest_fee": 3
     }
   },
   "delivery_failures": [
@@ -8352,6 +8358,33 @@
       "post_id": "inu_market_2026_11_29_01_a_crypto-wlfi-usd",
       "caption_hash": "5737b309525ed417f0eb147ce2650a5f75be1fa6e13758f21c6d38b200055d8b",
       "tweet_id": "2126709047760216434"
+    },
+    "2026-11-29-02-a": {
+      "slot": "2026-11-29-02-a",
+      "researched_at": "2026-11-28T17:55:17.122822+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
     }
   }
 }
