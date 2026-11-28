@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-11-28T18:03:38.095464+00:00",
-  "slot": "2026-11-29-03-a",
+  "generated_at": "2026-11-28T20:03:41.553822+00:00",
+  "slot": "2026-11-29-05-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-11-27T18:03:38.095464+00:00",
-    "to": "2026-11-28T18:03:38.095464+00:00"
+    "from": "2026-11-27T20:03:41.553822+00:00",
+    "to": "2026-11-28T20:03:41.553822+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,23 +34,23 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 25,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 1,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
@@ -58,13 +58,73 @@
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 4,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "Bitcoin Fear & Greed Indexが10に低下、extreme fear",
+          "url": "https://x.com/WatcherGuru/status/2126724155274125427",
+          "published": "2026-11-28T17:05:25+00:00"
+        }
+      ]
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🏦 Binance、SAFUを再配分",
+        "published_at": "2026-11-28T00:00:00+00:00",
+        "source_url": "https://www.binance.com/en-UZ/square/profile/binance_announcement",
+        "why_now": "2026年11月28日に公式発表された内部資産再配分で、$BTC売却との誤解が広がりやすい。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️ Binanceの出金停止が全面解除",
+        "published_at": "2026-11-27T00:00:00+00:00",
+        "source_url": "https://www.binance.com/en/square/post/392614643875657",
+        "why_now": "過去24時間に公式更新が確認され、利用者の資金アクセスに直接関わる。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🏦 日銀、トークン化の課題を明示",
+        "published_at": "2026-11-27T00:00:00+00:00",
+        "source_url": "https://www.boj.or.jp/en/about/press/koen_2026/data/ko261127a.pdf",
+        "why_now": "日本の中央銀行が暗号資産周辺の金融インフラ課題を公式に整理した。"
+      },
+      {
+        "topic_type": "supply_event",
+        "hook": "📊 USDCは1対1償還を維持",
+        "published_at": "2026-11-23T00:00:00+00:00",
+        "source_url": "https://www.circle.com/transparency",
+        "why_now": "過去24時間以内に公式透明性ページの最新状態を確認でき、市場流動性の基礎データになる。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦 Metaplanetの$BTC保有は4.4万枚",
+        "published_at": "2026-11-28T00:00:00+00:00",
+        "source_url": "https://metaplanet.jp/en/home?lang=ja",
+        "why_now": "日本企業IRの公式ページで保有量と現在表示が更新されている。"
+      },
+      {
+        "topic_type": "earnings",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: 根拠原文が一次資料ページ内に確認できません",
+      "一次探索2: 根拠原文が一次資料ページ内に確認できません",
+      "一次探索3: 独立した裏付けURLがWeb検索の参照元一覧にありません",
+      "一次探索4: この系統の鮮度上限を超えています",
+      "一次探索5: この系統の鮮度上限を超えています",
+      "一次探索6: 過去24時間以内に確認できる、ログイン不要の一次資料で、$BTC・ETF・AI関連の新規かつ市場影響の大きい発表を確定できなかった。ETF保有データは11月10日時点、主要企業IRは11月17日以前の更新が中心で、今回の時間条件を満たさない。",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: この系統の鮮度上限を超えています",
+      "再探索3: この系統の鮮度上限を超えています",
+      "再探索4: 今回確認できた公式HTML資料のうち、発表から24時間以内で、かつ市場影響の大きい独立した一次発表を3件以上確定できませんでした。Binanceの復旧完了と米国株取引停止は候補化できますが、同一発表主体に偏ります。CircleのUSDC数値は11月23日時点で24時間条件外です。SEC・金融機関・中央銀行の新規HTML発表は条件内で確認できず、BOJ資料はPDFのため除外しました。"
+    ]
   }
 }
