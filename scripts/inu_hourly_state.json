@@ -2216,6 +2216,27 @@
         "day": 10,
         "format": "図で検証"
       }
+    },
+    {
+      "slot": "2026-11-29-21-a",
+      "post_id": "academy_CA22",
+      "tweet_id": "2127010785394295110",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-11-29T12:04:24.112169+00:00",
+      "hook": "💬 ドル建てで上昇しても円建てで下がる？",
+      "follow_value": "円換算は15,000円から14,790円へ。通貨が違うチャートは結果も異なります。",
+      "content_fingerprint": "10763351a018d42ede9294121b3273e356b0daeea593ecf4a83a889b83169568",
+      "event_fingerprint": "30ff140258ec2342831d0462b9d6405c28ad43ae52ca6d333601c1836c6ddee1",
+      "academy": {
+        "code": "CA22",
+        "day": 10,
+        "format": "初心者Q&A"
+      }
     }
   ],
   "posted_ids": [
@@ -2367,24 +2388,10 @@
     "inu_market_2026_11_28_17_a_crypto-cfg-usd",
     "academy_CA20",
     "inu_market_2026_11_29_01_a_crypto-wlfi-usd",
-    "academy_CA21"
+    "academy_CA21",
+    "academy_CA22"
   ],
-  "reservations": [
-    {
-      "slot": "2026-11-29-21-a",
-      "post_id": "academy_CA22",
-      "source_url": "",
-      "topic_type": "academy_lesson",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-11-29T12:03:39.037291+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-11-29T12:33:39.037291+00:00",
-      "content_fingerprint": "10763351a018d42ede9294121b3273e356b0daeea593ecf4a83a889b83169568",
-      "event_fingerprint": "30ff140258ec2342831d0462b9d6405c28ad43ae52ca6d333601c1836c6ddee1"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4657,6 +4664,27 @@
         "code": "CA21",
         "day": 10,
         "format": "図で検証"
+      }
+    },
+    {
+      "slot": "2026-11-29-21-a",
+      "post_id": "academy_CA22",
+      "tweet_id": "2127010785394295110",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-11-29T12:04:24.112169+00:00",
+      "hook": "💬 ドル建てで上昇しても円建てで下がる？",
+      "follow_value": "円換算は15,000円から14,790円へ。通貨が違うチャートは結果も異なります。",
+      "content_fingerprint": "10763351a018d42ede9294121b3273e356b0daeea593ecf4a83a889b83169568",
+      "event_fingerprint": "30ff140258ec2342831d0462b9d6405c28ad43ae52ca6d333601c1836c6ddee1",
+      "academy": {
+        "code": "CA22",
+        "day": 10,
+        "format": "初心者Q&A"
       }
     }
   ],
@@ -8590,10 +8618,11 @@
           "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。次に図解してほしい疑問は？",
       "post_id": "academy_CA22",
-      "caption_hash": "0e8f7b03152fb5c01cba3816680ab37476b06b40ed6010bea75eae5fce9ecd9a"
+      "caption_hash": "0e8f7b03152fb5c01cba3816680ab37476b06b40ed6010bea75eae5fce9ecd9a",
+      "tweet_id": "2127010785394295110"
     }
   }
 }
