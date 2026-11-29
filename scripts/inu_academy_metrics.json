@@ -174,5 +174,27 @@
       "retweet_count": 0
     },
     "observed_at": "2026-11-28T09:59:54.112291+09:00"
+  },
+  "2126467191390482662": {
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "observed_at": "2026-11-29T23:57:31.913388+09:00"
+  },
+  "2126648352410304645": {
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 3,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "observed_at": "2026-11-29T23:57:31.913388+09:00"
   }
 }
