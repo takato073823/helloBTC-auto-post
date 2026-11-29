@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32493643922",
-      "started_at": "2026-08-21T14:43:49.668723+00:00",
-      "completed_at": "2026-08-21T14:43:59.079843+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-21-23-a",
-      "post_id": "inu_overseas_kol_2090789168746013057",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "4f9c09b639ecb2fa2b5558b15ab8f48e32a6e5f83e1670595d1f82b2cc05363a",
-      "event_fingerprint": "cb318ead2f9e8573a5ef7a34d703d71cd337f7ad3d6e15c5a3e77cd5a067b9fe"
-    },
-    {
-      "run_id": "32493643922",
       "started_at": "2026-08-21T14:44:03.995840+00:00",
       "mode": "publish",
       "departments": {
@@ -5538,6 +5517,27 @@
       "event_fingerprint": "d1f680b2d6e05c43f03127675e6358f9b824a48bbd5577432104c584504f9036",
       "status": "published",
       "completed_at": "2026-11-29T00:18:15.892996+00:00"
+    },
+    {
+      "run_id": "46260247908",
+      "started_at": "2026-11-29T12:03:39.033412+00:00",
+      "completed_at": "2026-11-29T12:04:18.992036+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-11-29-21-a",
+      "post_id": "academy_CA22",
+      "topic_type": "academy_lesson",
+      "content_fingerprint": "10763351a018d42ede9294121b3273e356b0daeea593ecf4a83a889b83169568",
+      "event_fingerprint": "30ff140258ec2342831d0462b9d6405c28ad43ae52ca6d333601c1836c6ddee1"
     }
   ]
 }
