@@ -2195,6 +2195,27 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "e100be641203f74b8d14ed007318967945c434a24614db49d70d06f14ad7a75f",
       "event_fingerprint": "8b6c1dd4269fec87179f21a2592b7145de688e2de3de9f766494a6f4bf081256"
+    },
+    {
+      "slot": "2026-11-29-09-a",
+      "post_id": "academy_CA21",
+      "tweet_id": "2126833080061108529",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-11-29T00:18:15.882356+00:00",
+      "hook": "🔎 10枚持ったまま、全体に占める割合が下がるのはなぜ？",
+      "follow_value": "保有枚数は同じでも、全体に占める割合は10％から8％に変わります。",
+      "content_fingerprint": "d702a48fe43a692bdcdebd87799b77e4f740e7093246aa72cfbf867c8e94fb44",
+      "event_fingerprint": "d1f680b2d6e05c43f03127675e6358f9b824a48bbd5577432104c584504f9036",
+      "academy": {
+        "code": "CA21",
+        "day": 10,
+        "format": "図で検証"
+      }
     }
   ],
   "posted_ids": [
@@ -2345,24 +2366,10 @@
     "academy_CA19",
     "inu_market_2026_11_28_17_a_crypto-cfg-usd",
     "academy_CA20",
-    "inu_market_2026_11_29_01_a_crypto-wlfi-usd"
+    "inu_market_2026_11_29_01_a_crypto-wlfi-usd",
+    "academy_CA21"
   ],
-  "reservations": [
-    {
-      "slot": "2026-11-29-09-a",
-      "post_id": "academy_CA21",
-      "source_url": "",
-      "topic_type": "academy_lesson",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-11-29T00:17:34.203123+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-11-29T00:47:34.203123+00:00",
-      "content_fingerprint": "d702a48fe43a692bdcdebd87799b77e4f740e7093246aa72cfbf867c8e94fb44",
-      "event_fingerprint": "d1f680b2d6e05c43f03127675e6358f9b824a48bbd5577432104c584504f9036"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4615,6 +4622,27 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "e100be641203f74b8d14ed007318967945c434a24614db49d70d06f14ad7a75f",
       "event_fingerprint": "8b6c1dd4269fec87179f21a2592b7145de688e2de3de9f766494a6f4bf081256"
+    },
+    {
+      "slot": "2026-11-29-09-a",
+      "post_id": "academy_CA21",
+      "tweet_id": "2126833080061108529",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-11-29T00:18:15.882356+00:00",
+      "hook": "🔎 10枚持ったまま、全体に占める割合が下がるのはなぜ？",
+      "follow_value": "保有枚数は同じでも、全体に占める割合は10％から8％に変わります。",
+      "content_fingerprint": "d702a48fe43a692bdcdebd87799b77e4f740e7093246aa72cfbf867c8e94fb44",
+      "event_fingerprint": "d1f680b2d6e05c43f03127675e6358f9b824a48bbd5577432104c584504f9036",
+      "academy": {
+        "code": "CA21",
+        "day": 10,
+        "format": "図で検証"
+      }
     }
   ],
   "scheduled_checks": [
@@ -8510,10 +8538,11 @@
           "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。こうした図解を読みたい方はフォローを。",
       "post_id": "academy_CA21",
-      "caption_hash": "9305345665a136f2b4fd8077d931306d3766b786e859a975cadcf8251ed901c2"
+      "caption_hash": "9305345665a136f2b4fd8077d931306d3766b786e859a975cadcf8251ed901c2",
+      "tweet_id": "2126833080061108529"
     }
   }
 }

@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32492451504",
-      "started_at": "2026-08-21T14:30:45.272570+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-21-23-a",
-      "post_id": "inu_overseas_kol_2090764870933238182",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "fe315f5f12f03e505d939701f483cb213fb55df826fd03316967a9b95624a5cb",
-      "event_fingerprint": "f95eb736c9c480f5a87bf3b2ad56451d87b7264ed3dd389b20cc76a8f1c0d2f6",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-21T14:30:45.508767+00:00"
-    },
-    {
       "run_id": "32493643922",
       "started_at": "2026-08-21T14:43:49.668723+00:00",
       "completed_at": "2026-08-21T14:43:59.079843+00:00",
@@ -5539,6 +5522,22 @@
       "topic_type": "academy_lesson",
       "content_fingerprint": "d702a48fe43a692bdcdebd87799b77e4f740e7093246aa72cfbf867c8e94fb44",
       "event_fingerprint": "d1f680b2d6e05c43f03127675e6358f9b824a48bbd5577432104c584504f9036"
+    },
+    {
+      "run_id": "46205644016",
+      "started_at": "2026-11-29T00:18:14.749715+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-11-29-09-a",
+      "post_id": "academy_CA21",
+      "topic_type": "academy_lesson",
+      "content_fingerprint": "d702a48fe43a692bdcdebd87799b77e4f740e7093246aa72cfbf867c8e94fb44",
+      "event_fingerprint": "d1f680b2d6e05c43f03127675e6358f9b824a48bbd5577432104c584504f9036",
+      "status": "published",
+      "completed_at": "2026-11-29T00:18:15.892996+00:00"
     }
   ]
 }
