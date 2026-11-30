@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T22:26:42.004271+00:00",
-  "slot": "2026-11-30-07-a",
+  "generated_at": "2026-11-30T00:14:14.635929+00:00",
+  "slot": "2026-11-30-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-11-28T22:26:42.004271+00:00",
-    "to": "2026-11-29T22:26:42.004271+00:00"
+    "from": "2026-11-29T00:14:14.635929+00:00",
+    "to": "2026-11-30T00:14:14.635929+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "💬 1枚が安い通貨の方が規模も小さい？\n\n仮の例：\n10円 × 流通100万枚\n100円 × 流通1万枚\n\n時価総額は前者が1,000万円、後者が100万円。単価だけでは規模は分かりません。\n\n開設準備中。次に図解してほしい疑問は？\nCryptoAcademy｜CA23"
+    ],
+    "public_compact_post": "💬 1枚が安い通貨の方が規模も小さい？\n\n仮の例：\n10円 × 流通100万枚\n100円 × 流通1万枚\n\n時価総額は前者が1,000万円、後者が100万円。単価だけでは規模は分かりません。\n\n開設準備中。次に図解してほしい疑問は？\nCryptoAcademy｜CA23"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,12 +24,12 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
+    "selected_topic": "academy_lesson",
+    "selected_hook": "💬 1枚が安い通貨の方が規模も小さい？",
     "verified_facts": [],
     "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "時価総額は前者が1,000万円、後者が100万円。単価だけでは規模は分かりません。",
     "primary_source": {
       "name": "",
       "url": "",
