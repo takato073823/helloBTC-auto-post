@@ -2413,7 +2413,22 @@
     "academy_CA22",
     "academy_CA23"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-01-09-a",
+      "post_id": "academy_CA25",
+      "source_url": "",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-01T00:03:40.742661+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-01T00:33:40.742661+00:00",
+      "content_fingerprint": "b28a23e5a4d22a1fda53731dc6d975df215728bbf5480df08ccf89ab4b6e4877",
+      "event_fingerprint": "5be0a02e1d4ef6b50c04d9ddd11318026e1cf802f392a8072c76e6ba3f2d72ac"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5132,9 +5147,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-11-29T22:26:42.004271+00:00",
-      "count": 65188,
-      "fastest_fee": 1
+      "checked_at": "2026-12-01T00:03:40.742661+00:00",
+      "count": 81982,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -6415,7 +6430,7 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-11-30",
+    "jst_date": "2026-12-01",
     "counts": {},
     "claims": []
   },
@@ -8747,6 +8762,42 @@
       "post_id": "academy_CA23",
       "caption_hash": "0620b76de45ae67910f4371216ed866f1ef731a7d5d4c58720dfdcdbea55271d",
       "tweet_id": "2127194614700687785"
+    },
+    "2026-12-01-09-a": {
+      "slot": "2026-12-01-09-a",
+      "researched_at": "2026-12-01T00:03:40.742661+00:00",
+      "goal": "集客",
+      "compared": 3,
+      "references": [
+        {
+          "url": "https://blog.ethereum.org/2026/02/17/ethereum-protocol-studies-26",
+          "result": "主催者が累計数百人の学習参加を報告",
+          "observed": "2026-02-17",
+          "feature": "learn",
+          "limit": "クリプト教育の類例。個別のX投稿経由の入会数・理解度チェック単独の効果は不明。",
+          "application": "学習目標を一つに絞り、具体例の後に自分で確かめられる答えを示す"
+        },
+        {
+          "url": "https://business.x.com/ja/success-stories/solution-tree",
+          "result": "教育イベント告知キャンペーンで35万表示以上",
+          "observed": "2026-11-18 出典確認",
+          "feature": "visual",
+          "limit": "有料施策を含む表示実績。自然投稿の効果や参加完了数ではない。",
+          "application": "初心者が抱く疑問を一つ選び、本文と同じ要点に画像を絞る"
+        },
+        {
+          "url": "https://academy.trezor.io/",
+          "result": "主催者発表：30カ国以上・参加者2,500人以上",
+          "observed": "2026-11-18 出典確認",
+          "feature": "next_step",
+          "limit": "現地の教育施策全体の実績。Xの誘導文単体の参加効果ではない。",
+          "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。こうした図解を読みたい方はフォローを。",
+      "post_id": "academy_CA25",
+      "caption_hash": "b4688cd4bba74e740ce6cbccddea50dd1cc1b12b0c4e766c807fa2ed93ac42cf"
     }
   }
 }
