@@ -2258,6 +2258,27 @@
         "day": 11,
         "format": "初心者Q&A"
       }
+    },
+    {
+      "slot": "2026-12-01-09-a",
+      "post_id": "academy_CA25",
+      "tweet_id": "2127554354005549307",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-01T00:04:20.983526+00:00",
+      "hook": "🔎 10枚の送金記録だけで、売却と判断できる？",
+      "follow_value": "移動の記録だけでは売却の証拠になりません。同じ所有者のウォレット間でも移動できます。",
+      "content_fingerprint": "b28a23e5a4d22a1fda53731dc6d975df215728bbf5480df08ccf89ab4b6e4877",
+      "event_fingerprint": "5be0a02e1d4ef6b50c04d9ddd11318026e1cf802f392a8072c76e6ba3f2d72ac",
+      "academy": {
+        "code": "CA25",
+        "day": 12,
+        "format": "図で検証"
+      }
     }
   ],
   "posted_ids": [
@@ -2411,24 +2432,10 @@
     "inu_market_2026_11_29_01_a_crypto-wlfi-usd",
     "academy_CA21",
     "academy_CA22",
-    "academy_CA23"
+    "academy_CA23",
+    "academy_CA25"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-01-09-a",
-      "post_id": "academy_CA25",
-      "source_url": "",
-      "topic_type": "academy_lesson",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-01T00:03:40.742661+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-01T00:33:40.742661+00:00",
-      "content_fingerprint": "b28a23e5a4d22a1fda53731dc6d975df215728bbf5480df08ccf89ab4b6e4877",
-      "event_fingerprint": "5be0a02e1d4ef6b50c04d9ddd11318026e1cf802f392a8072c76e6ba3f2d72ac"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4743,6 +4750,27 @@
         "code": "CA23",
         "day": 11,
         "format": "初心者Q&A"
+      }
+    },
+    {
+      "slot": "2026-12-01-09-a",
+      "post_id": "academy_CA25",
+      "tweet_id": "2127554354005549307",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-01T00:04:20.983526+00:00",
+      "hook": "🔎 10枚の送金記録だけで、売却と判断できる？",
+      "follow_value": "移動の記録だけでは売却の証拠になりません。同じ所有者のウォレット間でも移動できます。",
+      "content_fingerprint": "b28a23e5a4d22a1fda53731dc6d975df215728bbf5480df08ccf89ab4b6e4877",
+      "event_fingerprint": "5be0a02e1d4ef6b50c04d9ddd11318026e1cf802f392a8072c76e6ba3f2d72ac",
+      "academy": {
+        "code": "CA25",
+        "day": 12,
+        "format": "図で検証"
       }
     }
   ],
@@ -8794,10 +8822,11 @@
           "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。こうした図解を読みたい方はフォローを。",
       "post_id": "academy_CA25",
-      "caption_hash": "b4688cd4bba74e740ce6cbccddea50dd1cc1b12b0c4e766c807fa2ed93ac42cf"
+      "caption_hash": "b4688cd4bba74e740ce6cbccddea50dd1cc1b12b0c4e766c807fa2ed93ac42cf",
+      "tweet_id": "2127554354005549307"
     }
   }
 }
