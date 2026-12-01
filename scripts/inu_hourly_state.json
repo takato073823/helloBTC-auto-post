@@ -2295,6 +2295,27 @@
       "follow_value": "次はIBITの保有BTC数量と純資産額の更新を確認します。",
       "content_fingerprint": "88036f96939fc6b0025742533692248400a26c7cd0431fe7a60e7c8358453478",
       "event_fingerprint": "181b6e352f76062379c59a947160cd6d6b3c833396b59fdd2753f43798457e85"
+    },
+    {
+      "slot": "2026-12-01-21-a",
+      "post_id": "academy_CA26",
+      "tweet_id": "2127735650128630027",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-01T12:04:45.354310+00:00",
+      "hook": "💬 板に100円とあれば全部100円で買える？",
+      "follow_value": "板が変わらず3枚を成行で買う例では総額302円。最良気配には数量の限りがあります。",
+      "content_fingerprint": "7ee303ce64c2b5dbc93f6af5077eaaddc19db242884a80d5441b3fbcfae8744a",
+      "event_fingerprint": "5ef328e9182103c0d0a5ae6342f097c13dbaf234733cadc3f2be5ba0003eb13a",
+      "academy": {
+        "code": "CA26",
+        "day": 12,
+        "format": "初心者Q&A"
+      }
     }
   ],
   "posted_ids": [
@@ -2450,24 +2471,10 @@
     "academy_CA22",
     "academy_CA23",
     "academy_CA25",
-    "inu_auto_d3dc6d9ca159c1"
+    "inu_auto_d3dc6d9ca159c1",
+    "academy_CA26"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-01-21-a",
-      "post_id": "academy_CA26",
-      "source_url": "",
-      "topic_type": "academy_lesson",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-01T12:03:40.399879+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-01T12:33:40.399879+00:00",
-      "content_fingerprint": "7ee303ce64c2b5dbc93f6af5077eaaddc19db242884a80d5441b3fbcfae8744a",
-      "event_fingerprint": "5ef328e9182103c0d0a5ae6342f097c13dbaf234733cadc3f2be5ba0003eb13a"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4820,6 +4827,27 @@
       "follow_value": "次はIBITの保有BTC数量と純資産額の更新を確認します。",
       "content_fingerprint": "88036f96939fc6b0025742533692248400a26c7cd0431fe7a60e7c8358453478",
       "event_fingerprint": "181b6e352f76062379c59a947160cd6d6b3c833396b59fdd2753f43798457e85"
+    },
+    {
+      "slot": "2026-12-01-21-a",
+      "post_id": "academy_CA26",
+      "tweet_id": "2127735650128630027",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-01T12:04:45.354310+00:00",
+      "hook": "💬 板に100円とあれば全部100円で買える？",
+      "follow_value": "板が変わらず3枚を成行で買う例では総額302円。最良気配には数量の限りがあります。",
+      "content_fingerprint": "7ee303ce64c2b5dbc93f6af5077eaaddc19db242884a80d5441b3fbcfae8744a",
+      "event_fingerprint": "5ef328e9182103c0d0a5ae6342f097c13dbaf234733cadc3f2be5ba0003eb13a",
+      "academy": {
+        "code": "CA26",
+        "day": 12,
+        "format": "初心者Q&A"
+      }
     }
   ],
   "scheduled_checks": [
@@ -9034,10 +9062,11 @@
           "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。次に図解してほしい疑問は？",
       "post_id": "academy_CA26",
-      "caption_hash": "618944e8251d3e928fe5202f64bf13d521c0d0d03ac3df18df4cd4756e61dae1"
+      "caption_hash": "618944e8251d3e928fe5202f64bf13d521c0d0d03ac3df18df4cd4756e61dae1",
+      "tweet_id": "2127735650128630027"
     }
   }
 }
