@@ -2435,7 +2435,22 @@
     "academy_CA23",
     "academy_CA25"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-01-17-a",
+      "post_id": "inu_auto_d3dc6d9ca159c1",
+      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011&seoSlug=ishares-bit",
+      "topic_type": "market_microstructure",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-01T08:03:43.135349+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-01T08:33:43.135349+00:00",
+      "content_fingerprint": "88036f96939fc6b0025742533692248400a26c7cd0431fe7a60e7c8358453478",
+      "event_fingerprint": "181b6e352f76062379c59a947160cd6d6b3c833396b59fdd2753f43798457e85"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5172,11 +5187,86 @@
       "result": "no_verified_candidate"
     }
   ],
-  "research_queue": [],
+  "research_queue": [
+    {
+      "candidate": {
+        "has_candidate": true,
+        "skip_reason": "",
+        "topic_type": "adoption_kpi",
+        "hook": "🏦Binanceが株式トークンを拡充",
+        "facts": [
+          "Binanceは12月1日、Tencentなど3銘柄のbStocks取引ペア追加を発表。",
+          "現物上場後、BTCを含むConvert取引にも対応すると案内しています。"
+        ],
+        "opinion": "暗号資産取引所が株式トークンを広げ、資産間の取引導線を強めています。",
+        "source_name": "Binance Newsroom",
+        "source_url": "https://www.binance.com/en/press",
+        "published_at": "2026-12-01T13:30:00+08:00",
+        "evidence_anchor": "Latest announcement",
+        "evidence_as_primary": false,
+        "visual_route": "official_data_crop",
+        "tags": [
+          "Binance",
+          "RWA"
+        ],
+        "why_now": "12月1日13:30の公式発表で、株式トークンの新規取引ペアが追加されたため。",
+        "reader_interest": "BTCとトークン化株式を同じ取引所で交換できます。",
+        "follow_value": "次は取引高と対象地域の利用条件を確認します。",
+        "is_primary_source": true,
+        "corroborating_source_urls": [],
+        "focus_signal_url": ""
+      },
+      "sources": [
+        {
+          "url": "https://www.binance.com/en/press",
+          "title": ""
+        }
+      ],
+      "queued_at": "2026-12-01T08:03:43.135349+00:00"
+    },
+    {
+      "candidate": {
+        "has_candidate": true,
+        "skip_reason": "",
+        "topic_type": "institutional_flow",
+        "hook": "🇯🇵メタプラネットは4.4万BTC",
+        "facts": [
+          "Metaplanetの公式ページはBTC保有量を44,000 BTCと表示。",
+          "同社の分析ページでは企業価値対BTC純資産倍率を約0.89倍と表示しています。"
+        ],
+        "opinion": "保有量が大きくても、株価とBTC純資産の乖離が資金調達力を左右します。",
+        "source_name": "Metaplanet",
+        "source_url": "https://analytics.metaplanet.jp/",
+        "published_at": "2026-12-01T11:26:00+09:00",
+        "evidence_anchor": "BTC Holdings",
+        "evidence_as_primary": true,
+        "visual_route": "official_data_crop",
+        "tags": [
+          "Metaplanet",
+          "企業保有"
+        ],
+        "why_now": "公式分析ページが当日更新され、保有量とBTC純資産倍率を同時に確認できるため。",
+        "reader_interest": "企業のBTC保有規模と株価評価の差を把握できます。",
+        "follow_value": "次は追加購入の有無と資金調達条件を確認します。",
+        "is_primary_source": true,
+        "corroborating_source_urls": [
+          "https://metaplanet.jp/en"
+        ],
+        "focus_signal_url": ""
+      },
+      "sources": [
+        {
+          "url": "https://analytics.metaplanet.jp",
+          "title": ""
+        }
+      ],
+      "queued_at": "2026-12-01T08:03:43.135349+00:00"
+    }
+  ],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-01T00:03:40.742661+00:00",
-      "count": 81982,
+      "checked_at": "2026-12-01T08:03:43.135349+00:00",
+      "count": 77061,
       "fastest_fee": 2
     }
   },
@@ -6459,8 +6549,29 @@
   "external_blocks": {},
   "api_usage": {
     "jst_date": "2026-12-01",
-    "counts": {},
-    "claims": []
+    "counts": {
+      "grok_x_search": 1,
+      "openai_web_search": 1,
+      "grok_editorial": 2
+    },
+    "claims": [
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-01T08:03:43.135349+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-01T08:03:43.135349+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-01T08:03:43.135349+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-01T08:03:43.135349+00:00"
+      }
+    ]
   },
   "success_case_audit": {
     "2026-11-18-17-a": {
@@ -8827,6 +8938,36 @@
       "post_id": "academy_CA25",
       "caption_hash": "b4688cd4bba74e740ce6cbccddea50dd1cc1b12b0c4e766c807fa2ed93ac42cf",
       "tweet_id": "2127554354005549307"
+    },
+    "2026-12-01-17-a": {
+      "slot": "2026-12-01-17-a",
+      "researched_at": "2026-12-01T08:03:43.135349+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_d3dc6d9ca159c1",
+      "caption_hash": "783a991ae6bb33528cb23999855a0a3608cd50effe0a36ccc960a15f08935c79"
     }
   }
 }
