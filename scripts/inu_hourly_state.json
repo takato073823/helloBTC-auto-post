@@ -2279,6 +2279,22 @@
         "day": 12,
         "format": "図で検証"
       }
+    },
+    {
+      "slot": "2026-12-01-17-a",
+      "post_id": "inu_auto_d3dc6d9ca159c1",
+      "tweet_id": "2127675411224039534",
+      "topic_type": "market_microstructure",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011&seoSlug=ishares-bit",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "posted_at": "2026-12-01T08:05:23.292641+00:00",
+      "hook": "📉IBIT基準値は5.8万ドル",
+      "follow_value": "次はIBITの保有BTC数量と純資産額の更新を確認します。",
+      "content_fingerprint": "88036f96939fc6b0025742533692248400a26c7cd0431fe7a60e7c8358453478",
+      "event_fingerprint": "181b6e352f76062379c59a947160cd6d6b3c833396b59fdd2753f43798457e85"
     }
   ],
   "posted_ids": [
@@ -2433,24 +2449,10 @@
     "academy_CA21",
     "academy_CA22",
     "academy_CA23",
-    "academy_CA25"
+    "academy_CA25",
+    "inu_auto_d3dc6d9ca159c1"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-01-17-a",
-      "post_id": "inu_auto_d3dc6d9ca159c1",
-      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011&seoSlug=ishares-bit",
-      "topic_type": "market_microstructure",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-01T08:03:43.135349+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-01T08:33:43.135349+00:00",
-      "content_fingerprint": "88036f96939fc6b0025742533692248400a26c7cd0431fe7a60e7c8358453478",
-      "event_fingerprint": "181b6e352f76062379c59a947160cd6d6b3c833396b59fdd2753f43798457e85"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4787,6 +4789,22 @@
         "day": 12,
         "format": "図で検証"
       }
+    },
+    {
+      "slot": "2026-12-01-17-a",
+      "post_id": "inu_auto_d3dc6d9ca159c1",
+      "tweet_id": "2127675411224039534",
+      "topic_type": "market_microstructure",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011&seoSlug=ishares-bit",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "posted_at": "2026-12-01T08:05:23.292641+00:00",
+      "hook": "📉IBIT基準値は5.8万ドル",
+      "follow_value": "次はIBITの保有BTC数量と純資産額の更新を確認します。",
+      "content_fingerprint": "88036f96939fc6b0025742533692248400a26c7cd0431fe7a60e7c8358453478",
+      "event_fingerprint": "181b6e352f76062379c59a947160cd6d6b3c833396b59fdd2753f43798457e85"
     }
   ],
   "scheduled_checks": [
@@ -8964,10 +8982,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_d3dc6d9ca159c1",
-      "caption_hash": "783a991ae6bb33528cb23999855a0a3608cd50effe0a36ccc960a15f08935c79"
+      "caption_hash": "783a991ae6bb33528cb23999855a0a3608cd50effe0a36ccc960a15f08935c79",
+      "tweet_id": "2127675411224039534"
     }
   }
 }
