@@ -2316,6 +2316,22 @@
         "day": 12,
         "format": "初心者Q&A"
       }
+    },
+    {
+      "slot": "2026-12-02-01-a",
+      "post_id": "inu_auto_a4cd82537a236c",
+      "tweet_id": "2127798773426360334",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "posted_at": "2026-12-01T16:15:35.126633+00:00",
+      "hook": "🏦日銀、政策金利1.25％を維持",
+      "follow_value": "次は12月17・18日の政策決定を確認。",
+      "content_fingerprint": "48a4bdc9d6e29569682e3cd51f652a70606cf08372fafb5cb823f78b1ce4fcfe",
+      "event_fingerprint": "c9e62893b635ecbbd0d1966279d0c0c97c764b6172074b7defa639f5008a9954"
     }
   ],
   "posted_ids": [
@@ -2472,24 +2488,10 @@
     "academy_CA23",
     "academy_CA25",
     "inu_auto_d3dc6d9ca159c1",
-    "academy_CA26"
+    "academy_CA26",
+    "inu_auto_a4cd82537a236c"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-02-01-a",
-      "post_id": "inu_auto_a4cd82537a236c",
-      "source_url": "https://www.boj.or.jp/en",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-01T16:13:57.328500+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-01T16:43:57.328500+00:00",
-      "content_fingerprint": "48a4bdc9d6e29569682e3cd51f652a70606cf08372fafb5cb823f78b1ce4fcfe",
-      "event_fingerprint": "c9e62893b635ecbbd0d1966279d0c0c97c764b6172074b7defa639f5008a9954"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4863,6 +4865,22 @@
         "day": 12,
         "format": "初心者Q&A"
       }
+    },
+    {
+      "slot": "2026-12-02-01-a",
+      "post_id": "inu_auto_a4cd82537a236c",
+      "tweet_id": "2127798773426360334",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en",
+      "published_at": "2026-12-01T00:00:00+09:00",
+      "posted_at": "2026-12-01T16:15:35.126633+00:00",
+      "hook": "🏦日銀、政策金利1.25％を維持",
+      "follow_value": "次は12月17・18日の政策決定を確認。",
+      "content_fingerprint": "48a4bdc9d6e29569682e3cd51f652a70606cf08372fafb5cb823f78b1ce4fcfe",
+      "event_fingerprint": "c9e62893b635ecbbd0d1966279d0c0c97c764b6172074b7defa639f5008a9954"
     }
   ],
   "scheduled_checks": [
@@ -9033,10 +9051,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_a4cd82537a236c",
-      "caption_hash": "645912f405d0ae207097dc3bdbd61a41589c39eb5194a65f84c6572352e0775d"
+      "caption_hash": "645912f405d0ae207097dc3bdbd61a41589c39eb5194a65f84c6572352e0775d",
+      "tweet_id": "2127798773426360334"
     }
   }
 }
