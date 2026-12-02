@@ -2390,6 +2390,22 @@
         "day": 13,
         "format": "図で検証"
       }
+    },
+    {
+      "slot": "2026-12-03-05-a",
+      "post_id": "inu_market_2026_12_03_05_a_crypto-ape-usd",
+      "tweet_id": "2128221804984516725",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:APE-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-APEUSD",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "posted_at": "2026-12-02T20:16:33.710187+00:00",
+      "hook": "📉 $APE、24時間で-22.95％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "4399de3dd854fe77d98e63fd5a1f44353d75465e188877b4747f03e380d213fb",
+      "event_fingerprint": "ba240e7e1f0f27196c20b5483816eec51761c13653f8b9f2ed7d3a63e35d15c7"
     }
   ],
   "posted_ids": [
@@ -2550,24 +2566,10 @@
     "inu_auto_a4cd82537a236c",
     "academy_CA27",
     "inu_market_2026_12_02_17_a_crypto-ritual-usd",
-    "academy_CA28"
+    "academy_CA28",
+    "inu_market_2026_12_03_05_a_crypto-ape-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-03-05-a",
-      "post_id": "inu_market_2026_12_03_05_a_crypto-ape-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-APEUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:APE-USD",
-      "reserved_at": "2026-12-02T20:14:01.330141+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-02T20:44:01.330141+00:00",
-      "content_fingerprint": "4399de3dd854fe77d98e63fd5a1f44353d75465e188877b4747f03e380d213fb",
-      "event_fingerprint": "ba240e7e1f0f27196c20b5483816eec51761c13653f8b9f2ed7d3a63e35d15c7"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5015,6 +5017,22 @@
         "day": 13,
         "format": "図で検証"
       }
+    },
+    {
+      "slot": "2026-12-03-05-a",
+      "post_id": "inu_market_2026_12_03_05_a_crypto-ape-usd",
+      "tweet_id": "2128221804984516725",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:APE-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-APEUSD",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "posted_at": "2026-12-02T20:16:33.710187+00:00",
+      "hook": "📉 $APE、24時間で-22.95％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "4399de3dd854fe77d98e63fd5a1f44353d75465e188877b4747f03e380d213fb",
+      "event_fingerprint": "ba240e7e1f0f27196c20b5483816eec51761c13653f8b9f2ed7d3a63e35d15c7"
     }
   ],
   "scheduled_checks": [
@@ -9354,10 +9372,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_03_05_a_crypto-ape-usd",
-      "caption_hash": "0ce249443e74d3978925e345d5373b5e09f501dd97d5aa2c50d3ad1cd520644a"
+      "caption_hash": "0ce249443e74d3978925e345d5373b5e09f501dd97d5aa2c50d3ad1cd520644a",
+      "tweet_id": "2128221804984516725"
     }
   }
 }
