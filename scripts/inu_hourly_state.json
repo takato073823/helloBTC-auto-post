@@ -2369,6 +2369,27 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "621fd0926fe64e6c6de789bd2c7dc8c62da0b66969fb8ccade8fea8d336f14d0",
       "event_fingerprint": "d6974e6bbf185ac6cc8f9c9dea98d46f927f95791b54dfe9536e1de94a719049"
+    },
+    {
+      "slot": "2026-12-02-21-a",
+      "post_id": "academy_CA28",
+      "tweet_id": "2128097924328370396",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-02T12:04:18.257568+00:00",
+      "hook": "🔎 前日比プラスなら、一日中上がっていた？",
+      "follow_value": "終値同士では5％高。日中もずっと上昇していたことまでは示しません。",
+      "content_fingerprint": "9be4f7ba009ab3c43b48e3ffda57026cf2b3114a4c9066db8104aef8108a74b3",
+      "event_fingerprint": "248eb54c5d921a78069b3dc38f643e1fb8d247c95a6b2b4c8ec673aec59237d1",
+      "academy": {
+        "code": "CA28",
+        "day": 13,
+        "format": "図で検証"
+      }
     }
   ],
   "posted_ids": [
@@ -2528,24 +2549,10 @@
     "academy_CA26",
     "inu_auto_a4cd82537a236c",
     "academy_CA27",
-    "inu_market_2026_12_02_17_a_crypto-ritual-usd"
+    "inu_market_2026_12_02_17_a_crypto-ritual-usd",
+    "academy_CA28"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-02-21-a",
-      "post_id": "academy_CA28",
-      "source_url": "",
-      "topic_type": "academy_lesson",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-02T12:03:35.803002+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-02T12:33:35.803002+00:00",
-      "content_fingerprint": "9be4f7ba009ab3c43b48e3ffda57026cf2b3114a4c9066db8104aef8108a74b3",
-      "event_fingerprint": "248eb54c5d921a78069b3dc38f643e1fb8d247c95a6b2b4c8ec673aec59237d1"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4972,6 +4979,27 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "621fd0926fe64e6c6de789bd2c7dc8c62da0b66969fb8ccade8fea8d336f14d0",
       "event_fingerprint": "d6974e6bbf185ac6cc8f9c9dea98d46f927f95791b54dfe9536e1de94a719049"
+    },
+    {
+      "slot": "2026-12-02-21-a",
+      "post_id": "academy_CA28",
+      "tweet_id": "2128097924328370396",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-02T12:04:18.257568+00:00",
+      "hook": "🔎 前日比プラスなら、一日中上がっていた？",
+      "follow_value": "終値同士では5％高。日中もずっと上昇していたことまでは示しません。",
+      "content_fingerprint": "9be4f7ba009ab3c43b48e3ffda57026cf2b3114a4c9066db8104aef8108a74b3",
+      "event_fingerprint": "248eb54c5d921a78069b3dc38f643e1fb8d247c95a6b2b4c8ec673aec59237d1",
+      "academy": {
+        "code": "CA28",
+        "day": 13,
+        "format": "図で検証"
+      }
     }
   ],
   "scheduled_checks": [
@@ -9296,10 +9324,11 @@
           "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。こうした図解を読みたい方はフォローを。",
       "post_id": "academy_CA28",
-      "caption_hash": "91abdcae5551c2561f896764d97ceac21eaeac9afdc2cbb41d41a494b39dbfcd"
+      "caption_hash": "91abdcae5551c2561f896764d97ceac21eaeac9afdc2cbb41d41a494b39dbfcd",
+      "tweet_id": "2128097924328370396"
     }
   }
 }
