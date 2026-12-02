@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32531292010",
-      "started_at": "2026-08-21T22:03:41.702335+00:00",
-      "completed_at": "2026-08-21T22:04:05.677308+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-22-07-a",
-      "post_id": "inu_overseas_kol_2090911115219816451",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "0dfb7f86136bd637ccb378f378d4f23803ee0f008d15bad59000e0382d648619",
-      "event_fingerprint": "bac24db4559dfb1e9f7dd165f43fdc4966d65829d4f645bb946df23c2055b055"
-    },
-    {
-      "run_id": "32531292010",
       "started_at": "2026-08-21T22:04:09.302686+00:00",
       "mode": "publish",
       "departments": {
@@ -5517,6 +5496,27 @@
       "event_fingerprint": "248eb54c5d921a78069b3dc38f643e1fb8d247c95a6b2b4c8ec673aec59237d1",
       "status": "published",
       "completed_at": "2026-12-02T12:04:18.277237+00:00"
+    },
+    {
+      "run_id": "46960872676",
+      "started_at": "2026-12-02T20:14:01.324926+00:00",
+      "completed_at": "2026-12-02T20:16:28.792622+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-03-05-a",
+      "post_id": "inu_market_2026_12_03_05_a_crypto-ape-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "4399de3dd854fe77d98e63fd5a1f44353d75465e188877b4747f03e380d213fb",
+      "event_fingerprint": "ba240e7e1f0f27196c20b5483816eec51761c13653f8b9f2ed7d3a63e35d15c7"
     }
   ]
 }
