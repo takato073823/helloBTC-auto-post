@@ -2353,6 +2353,22 @@
         "day": 13,
         "format": "初心者Q&A"
       }
+    },
+    {
+      "slot": "2026-12-02-17-a",
+      "post_id": "inu_market_2026_12_02_17_a_crypto-ritual-usd",
+      "tweet_id": "2128038054774345853",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:RITUAL-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-RITUALUSD",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "posted_at": "2026-12-02T08:06:24.260381+00:00",
+      "hook": "📈 $RITUAL、24時間で+622.27％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "621fd0926fe64e6c6de789bd2c7dc8c62da0b66969fb8ccade8fea8d336f14d0",
+      "event_fingerprint": "d6974e6bbf185ac6cc8f9c9dea98d46f927f95791b54dfe9536e1de94a719049"
     }
   ],
   "posted_ids": [
@@ -2511,24 +2527,10 @@
     "inu_auto_d3dc6d9ca159c1",
     "academy_CA26",
     "inu_auto_a4cd82537a236c",
-    "academy_CA27"
+    "academy_CA27",
+    "inu_market_2026_12_02_17_a_crypto-ritual-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-02-17-a",
-      "post_id": "inu_market_2026_12_02_17_a_crypto-ritual-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-RITUALUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:RITUAL-USD",
-      "reserved_at": "2026-12-02T08:03:42.630153+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-02T08:33:42.630153+00:00",
-      "content_fingerprint": "621fd0926fe64e6c6de789bd2c7dc8c62da0b66969fb8ccade8fea8d336f14d0",
-      "event_fingerprint": "d6974e6bbf185ac6cc8f9c9dea98d46f927f95791b54dfe9536e1de94a719049"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4939,6 +4941,22 @@
         "day": 13,
         "format": "初心者Q&A"
       }
+    },
+    {
+      "slot": "2026-12-02-17-a",
+      "post_id": "inu_market_2026_12_02_17_a_crypto-ritual-usd",
+      "tweet_id": "2128038054774345853",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:RITUAL-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-RITUALUSD",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "posted_at": "2026-12-02T08:06:24.260381+00:00",
+      "hook": "📈 $RITUAL、24時間で+622.27％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "621fd0926fe64e6c6de789bd2c7dc8c62da0b66969fb8ccade8fea8d336f14d0",
+      "event_fingerprint": "d6974e6bbf185ac6cc8f9c9dea98d46f927f95791b54dfe9536e1de94a719049"
     }
   ],
   "scheduled_checks": [
@@ -9193,10 +9211,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_02_17_a_crypto-ritual-usd",
-      "caption_hash": "772431bb89405793b26935d798554460aa467ed2aa1ac874be94b3c41f67f4d1"
+      "caption_hash": "772431bb89405793b26935d798554460aa467ed2aa1ac874be94b3c41f67f4d1",
+      "tweet_id": "2128038054774345853"
     }
   }
 }
