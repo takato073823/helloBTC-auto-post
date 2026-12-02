@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32525825564",
-      "started_at": "2026-08-21T20:53:56.891350+00:00",
-      "completed_at": "2026-08-21T20:54:07.195020+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-22-05-a",
-      "post_id": "inu_overseas_kol_2090873510109524366",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "d73fe8dd3da42a4bb80894b3457b9e5d3692afa38e9d8a4a6c8d87139e9218fa",
-      "event_fingerprint": "d9624e33da3611cf75658bb9bcaff66c11c6f47e30ecd68e75190c7d1187c4de"
-    },
-    {
-      "run_id": "32525825564",
       "started_at": "2026-08-21T20:54:11.638165+00:00",
       "mode": "publish",
       "departments": {
@@ -5518,6 +5497,27 @@
         "reliability": "observed"
       },
       "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "46877225390",
+      "started_at": "2026-12-02T12:03:35.799597+00:00",
+      "completed_at": "2026-12-02T12:04:13.140246+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-02-21-a",
+      "post_id": "academy_CA28",
+      "topic_type": "academy_lesson",
+      "content_fingerprint": "9be4f7ba009ab3c43b48e3ffda57026cf2b3114a4c9066db8104aef8108a74b3",
+      "event_fingerprint": "248eb54c5d921a78069b3dc38f643e1fb8d247c95a6b2b4c8ec673aec59237d1"
     }
   ]
 }

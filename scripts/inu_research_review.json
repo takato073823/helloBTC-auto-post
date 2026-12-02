@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T10:03:35.257535+00:00",
-  "slot": "2026-12-02-19-a",
+  "generated_at": "2026-12-02T12:03:35.803002+00:00",
+  "slot": "2026-12-02-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-01T10:03:35.257535+00:00",
-    "to": "2026-12-02T10:03:35.257535+00:00"
+    "from": "2026-12-01T12:03:35.803002+00:00",
+    "to": "2026-12-02T12:03:35.803002+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "🔎 前日比プラスなら、一日中上がっていた？\n\n仮の例：\n前日の終値100円\n今日の終値105円\n\n終値同士では5％高。日中もずっと上昇していたことまでは示しません。\n\n開設準備中。こうした図解を読みたい方はフォローを。\nCryptoAcademy｜CA28"
+    ],
+    "public_compact_post": "🔎 前日比プラスなら、一日中上がっていた？\n\n仮の例：\n前日の終値100円\n今日の終値105円\n\n終値同士では5％高。日中もずっと上昇していたことまでは示しません。\n\n開設準備中。こうした図解を読みたい方はフォローを。\nCryptoAcademy｜CA28"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,12 +24,12 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
+    "selected_topic": "academy_lesson",
+    "selected_hook": "🔎 前日比プラスなら、一日中上がっていた？",
     "verified_facts": [],
     "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "終値同士では5％高。日中もずっと上昇していたことまでは示しません。",
     "primary_source": {
       "name": "",
       "url": "",
