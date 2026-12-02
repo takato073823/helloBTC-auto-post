@@ -1,19 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T20:14:01.330141+00:00",
-  "slot": "2026-12-03-05-a",
+  "generated_at": "2026-12-02T22:09:07.906038+00:00",
+  "slot": "2026-12-03-07-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-01T20:14:01.330141+00:00",
-    "to": "2026-12-02T20:14:01.330141+00:00"
+    "from": "2026-12-01T22:09:07.906038+00:00",
+    "to": "2026-12-02T22:09:07.906038+00:00"
   },
-  "status": "ready",
+  "status": "no_publishable_candidate",
   "draft": {
     "format": "single",
-    "posts": [
-      "📉 $APE、24時間で-22.95％"
-    ],
-    "public_compact_post": "📉 $APE、24時間で-22.95％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.0554。24時間で-22.95％の下落。\n3日高値0.0728、安値0.0553。レンジ内1％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
+    "posts": [],
+    "public_compact_post": ""
   },
   "internal_research_summary": {
     "scope": [
@@ -24,19 +22,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "crypto_market",
-    "selected_hook": "📉 $APE、24時間で-22.95％",
+    "selected_topic": "",
+    "selected_hook": "",
     "verified_facts": [],
-    "market_or_user_impact": "APEの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
+    "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+    "next_watch": "",
     "primary_source": {
       "name": "",
-      "url": "https://www.tradingview.com/symbols/COINBASE-APEUSD",
+      "url": "",
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 25,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -47,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 25,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -66,62 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "whale_treasury",
-        "hook": "🏦メタプラネット、米国上場へ",
-        "published_at": "2026-12-02T00:00:00-05:00",
-        "source_url": "https://metaplanet.jp/disclosure-pdf/140120261202590980.pdf",
-        "why_now": "12月3日にSUPAの取引が始まり、企業BTC戦略が米国市場へ広がるため。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Kraken、Cosmos入出金を再開",
-        "published_at": "2026-12-02T18:45:00+00:00",
-        "source_url": "https://status.kraken.com",
-        "why_now": "ATOMの入出金停止が復旧した直後で、利用者の送金可否が変わったため。"
-      },
-      {
-        "topic_type": "market_microstructure",
-        "hook": "⚠️Kraken、12月3日にXION停止",
-        "published_at": "2026-11-30T19:28:00+00:00",
-        "source_url": "https://status.kraken.com",
-        "why_now": "日本時間12月4日未明にXIONの取引・入出金停止が予定されているため。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "🤖NVIDIA、AIモデルをオープン化",
-        "published_at": "2026-12-01T00:00:00-05:00",
-        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries",
-        "why_now": "米国企業IRで新モデルの提供計画が公表され、AI関連資産の需要前提が更新されたため。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "📊米雇用、求人は770万件",
-        "published_at": "2026-12-01T10:00:00-05:00",
-        "source_url": "https://www.bls.gov/news.release/jolts.htm",
-        "why_now": "12月4日の米雇用統計前に、最新の公式労働指標が公表されたため。"
-      },
-      {
-        "topic_type": "prediction_market_shift",
-        "hook": "🔎Fed25bp利上げ予想は94％",
-        "published_at": "2026-12-03T05:14:01+09:00",
-        "source_url": "https://polymarket.com",
-        "why_now": "12月FOMCを前に、公式統計と異なる市場参加者の最新確率が表示されているため。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: この系統の鮮度上限を超えています",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: 自動切り抜き可能な公式HTMLではありません",
-      "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索5: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索6: Polymarketの変更前後の確率と変化幅がありません",
-      "再探索1: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/jolts.t08.htm",
-      "再探索2: 同一時間枠でこの一次サイトへの接続失敗を確認済みです",
-      "再探索3: 独立した裏付けURLがWeb検索の参照元一覧にありません",
-      "再探索4: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索5: 同一時間枠でこの一次サイトへの接続失敗を確認済みです"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
