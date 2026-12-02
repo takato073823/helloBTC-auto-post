@@ -2332,6 +2332,27 @@
       "follow_value": "次は12月17・18日の政策決定を確認。",
       "content_fingerprint": "48a4bdc9d6e29569682e3cd51f652a70606cf08372fafb5cb823f78b1ce4fcfe",
       "event_fingerprint": "c9e62893b635ecbbd0d1966279d0c0c97c764b6172074b7defa639f5008a9954"
+    },
+    {
+      "slot": "2026-12-02-09-a",
+      "post_id": "academy_CA27",
+      "tweet_id": "2127920639008747548",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-02T00:19:50.208844+00:00",
+      "hook": "💬 同額ずつ買えば単価の平均は単純平均？",
+      "follow_value": "合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。",
+      "content_fingerprint": "44c950420acfb6950873b39cadc3482adb42c7ce70534102c24a05e451335e35",
+      "event_fingerprint": "3857250dead08ad63bf9a6aaaf01b0e967157b8965785dfe704bfb7d7c3183cb",
+      "academy": {
+        "code": "CA27",
+        "day": 13,
+        "format": "初心者Q&A"
+      }
     }
   ],
   "posted_ids": [
@@ -2489,24 +2510,10 @@
     "academy_CA25",
     "inu_auto_d3dc6d9ca159c1",
     "academy_CA26",
-    "inu_auto_a4cd82537a236c"
+    "inu_auto_a4cd82537a236c",
+    "academy_CA27"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-02-09-a",
-      "post_id": "academy_CA27",
-      "source_url": "",
-      "topic_type": "academy_lesson",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-02T00:19:07.791129+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-02T00:49:07.791129+00:00",
-      "content_fingerprint": "44c950420acfb6950873b39cadc3482adb42c7ce70534102c24a05e451335e35",
-      "event_fingerprint": "3857250dead08ad63bf9a6aaaf01b0e967157b8965785dfe704bfb7d7c3183cb"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -4896,6 +4903,27 @@
       "follow_value": "次は12月17・18日の政策決定を確認。",
       "content_fingerprint": "48a4bdc9d6e29569682e3cd51f652a70606cf08372fafb5cb823f78b1ce4fcfe",
       "event_fingerprint": "c9e62893b635ecbbd0d1966279d0c0c97c764b6172074b7defa639f5008a9954"
+    },
+    {
+      "slot": "2026-12-02-09-a",
+      "post_id": "academy_CA27",
+      "tweet_id": "2127920639008747548",
+      "topic_type": "academy_lesson",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "",
+      "published_at": "",
+      "posted_at": "2026-12-02T00:19:50.208844+00:00",
+      "hook": "💬 同額ずつ買えば単価の平均は単純平均？",
+      "follow_value": "合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。",
+      "content_fingerprint": "44c950420acfb6950873b39cadc3482adb42c7ce70534102c24a05e451335e35",
+      "event_fingerprint": "3857250dead08ad63bf9a6aaaf01b0e967157b8965785dfe704bfb7d7c3183cb",
+      "academy": {
+        "code": "CA27",
+        "day": 13,
+        "format": "初心者Q&A"
+      }
     }
   ],
   "scheduled_checks": [
@@ -9103,10 +9131,11 @@
           "application": "学べる内容を先に実演し、参加受付前は質問または次の図解の案内を一つだけ添える"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "1テーマの学習解説。本文と画像で要点を示す。 公開前の案内：開設準備中。次に図解してほしい疑問は？",
       "post_id": "academy_CA27",
-      "caption_hash": "6eb33c5c9cb0fb645eedb8e253b3d98dc98d7749c12f112a37bc6d507e086fa7"
+      "caption_hash": "6eb33c5c9cb0fb645eedb8e253b3d98dc98d7749c12f112a37bc6d507e086fa7",
+      "tweet_id": "2127920639008747548"
     }
   }
 }

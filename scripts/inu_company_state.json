@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32523039303",
-      "started_at": "2026-08-21T20:21:04.238002+00:00",
-      "completed_at": "2026-08-21T20:21:46.805010+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-22-05-a",
-      "post_id": "inu_overseas_kol_2090856754506584223",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "17cf8096ea1d8d4ef8aa15dc7b9d8bd28c1ddddd6a04f1ec0e73af8f7e364199",
-      "event_fingerprint": "a78f26bf06928160ab03e28835ffdf4ea4d751988d954e528cba9fe647c216cd"
-    },
-    {
-      "run_id": "32523039303",
       "started_at": "2026-08-21T20:21:51.306507+00:00",
       "mode": "publish",
       "departments": {
@@ -5525,6 +5504,22 @@
       "topic_type": "academy_lesson",
       "content_fingerprint": "44c950420acfb6950873b39cadc3482adb42c7ce70534102c24a05e451335e35",
       "event_fingerprint": "3857250dead08ad63bf9a6aaaf01b0e967157b8965785dfe704bfb7d7c3183cb"
+    },
+    {
+      "run_id": "46777729150",
+      "started_at": "2026-12-02T00:19:49.069316+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-02-09-a",
+      "post_id": "academy_CA27",
+      "topic_type": "academy_lesson",
+      "content_fingerprint": "44c950420acfb6950873b39cadc3482adb42c7ce70534102c24a05e451335e35",
+      "event_fingerprint": "3857250dead08ad63bf9a6aaaf01b0e967157b8965785dfe704bfb7d7c3183cb",
+      "status": "published",
+      "completed_at": "2026-12-02T00:19:50.222817+00:00"
     }
   ]
 }
