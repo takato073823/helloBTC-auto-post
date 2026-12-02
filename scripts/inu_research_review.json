@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T00:19:07.791129+00:00",
-  "slot": "2026-12-02-09-a",
+  "generated_at": "2026-12-02T08:03:42.630153+00:00",
+  "slot": "2026-12-02-17-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-01T00:19:07.791129+00:00",
-    "to": "2026-12-02T00:19:07.791129+00:00"
+    "from": "2026-12-01T08:03:42.630153+00:00",
+    "to": "2026-12-02T08:03:42.630153+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "💬 同額ずつ買えば単価の平均は単純平均？\n\n仮の例：\n100円で200円分＝2枚\n200円で200円分＝1枚\n\n合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。\n\n開設準備中。次に図解してほしい疑問は？\nCryptoAcademy｜CA27"
+      "📈 $RITUAL、24時間で+622.27％"
     ],
-    "public_compact_post": "💬 同額ずつ買えば単価の平均は単純平均？\n\n仮の例：\n100円で200円分＝2枚\n200円で200円分＝1枚\n\n合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。\n\n開設準備中。次に図解してほしい疑問は？\nCryptoAcademy｜CA27"
+    "public_compact_post": "📈 $RITUAL、24時間で+622.27％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.1680。24時間で+622.27％の上昇。\n3日高値0.1890、安値0.0183。レンジ内88％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,19 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "academy_lesson",
-    "selected_hook": "💬 同額ずつ買えば単価の平均は単純平均？",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $RITUAL、24時間で+622.27％",
     "verified_facts": [],
-    "market_or_user_impact": "",
+    "market_or_user_impact": "RITUALの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
       "name": "",
-      "url": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-RITUALUSD",
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -47,26 +47,77 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 2,
+          "used": 3,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 3,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "onchain",
+        "hook": "⛓️ $BTC手数料は低水準",
+        "published_at": "2026-12-02T17:03:42+09:00",
+        "source_url": "https://mempool.space/btc",
+        "why_now": "現在の公式メンプール実測値で、送金混雑と手数料の状態を確認できます。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦 Strategyは848,517BTC保有",
+        "published_at": "2026-10-29T00:00:00-04:00",
+        "source_url": "https://www.strategy.com/press/strategy-announces-third-quarter-2026-financial-results_10-29-2026",
+        "why_now": "機関投資家・企業のBTC保有規模を示す公式IRとして、需給評価の基準になります。"
+      },
+      {
+        "topic_type": "adoption_kpi",
+        "hook": "🤖 NVIDIAがAIモデルを拡充",
+        "published_at": "2026-12-01T00:00:00-05:00",
+        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx",
+        "why_now": "過去24時間に公開されたAI公式発表で、暗号資産市場と連動しやすい計算需要の材料です。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🏦 FRBはステーブル規制を前進",
+        "published_at": "2026-12-01T00:00:00-05:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/testimony/bowman20261201a.htm",
+        "why_now": "12月1日のFRB発言で、GENIUS Act実装に向けた規制方針が改めて示されました。"
+      },
+      {
+        "topic_type": "supply_event",
+        "hook": "💵 USDC流通は678億ドル",
+        "published_at": "2026-11-23T00:00:00+00:00",
+        "source_url": "https://www.circle.com/transparency",
+        "why_now": "公式透明性ページで確認できる最新のUSDC流通・準備情報です。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      }
+    ],
+    "rejected_reasons": [
+      "トレンド優先探索1: 独立した裏付けURLがWeb検索の参照元一覧にありません",
+      "トレンド優先探索2: 根拠原文が一次資料ページ内に確認できません",
+      "トレンド優先探索3: この系統の鮮度上限を超えています",
+      "トレンド優先探索4: 継続フォロー価値が公式発表の紹介だけになっています",
+      "トレンド優先探索5: この系統の鮮度上限を超えています",
+      "トレンド優先探索6: 過去24時間以内の公開時刻を一次資料で確認できず、採用候補から除外しました。",
+      "再探索失敗: OpenAIの出力が途中で終了しました: IncompleteDetails(reason='max_output_tokens')"
+    ]
   }
 }
