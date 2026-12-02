@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T16:13:57.328500+00:00",
-  "slot": "2026-12-02-01-a",
+  "generated_at": "2026-12-02T00:19:07.791129+00:00",
+  "slot": "2026-12-02-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-11-30T16:13:57.328500+00:00",
-    "to": "2026-12-01T16:13:57.328500+00:00"
+    "from": "2026-12-01T00:19:07.791129+00:00",
+    "to": "2026-12-02T00:19:07.791129+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦日銀、政策金利1.25％を維持\n\n日銀は無担保コール翌日物を1.25％程度へ誘導。\n次回の金融政策決定会合は12月17・18日。\n\n円金利の高止まりは、円建ての暗号資産リスク選好を抑える要因になり得ます。"
+      "💬 同額ずつ買えば単価の平均は単純平均？\n\n仮の例：\n100円で200円分＝2枚\n200円で200円分＝1枚\n\n合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。\n\n開設準備中。次に図解してほしい疑問は？\nCryptoAcademy｜CA27"
     ],
-    "public_compact_post": "🏦日銀、政策金利1.25％を維持\n\n日銀は無担保コール翌日物を1.25％程度へ誘導。\n次回の金融政策決定会合は12月17・18日。\n\n円金利の高止まりは、円建ての暗号資産リスク選好を抑える要因になり得ます。"
+    "public_compact_post": "💬 同額ずつ買えば単価の平均は単純平均？\n\n仮の例：\n100円で200円分＝2枚\n200円で200円分＝1枚\n\n合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。\n\n開設準備中。次に図解してほしい疑問は？\nCryptoAcademy｜CA27"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,22 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "macro_event",
-    "selected_hook": "🏦日銀、政策金利1.25％を維持",
-    "verified_facts": [
-      "日銀は無担保コール翌日物を1.25％程度へ誘導。",
-      "次回の金融政策決定会合は12月17・18日。"
-    ],
-    "market_or_user_impact": "円金利と暗号資産の資金調達環境を判断できます。",
+    "selected_topic": "academy_lesson",
+    "selected_hook": "💬 同額ずつ買えば単価の平均は単純平均？",
+    "verified_facts": [],
+    "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は12月17・18日の政策決定を確認。",
+    "next_watch": "合計400円で3枚。手数料を除いた平均取得単価は約133円で、150円ではありません。",
     "primary_source": {
-      "name": "日本銀行",
-      "url": "https://www.boj.or.jp/en",
-      "verified": true
+      "name": "",
+      "url": "",
+      "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -50,8 +47,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -69,54 +66,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦Strategy、$BTC保有84万枚",
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "source_url": "https://www.strategy.com/press",
-        "why_now": "企業の保有量と債務削減が同時に更新されました。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "💵USDC流通量は678億ドル",
-        "published_at": "2026-11-23T19:00:00+00:00",
-        "source_url": "https://www.circle.com/usdc",
-        "why_now": "24時間以内に公式ページの供給データが更新されています。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦日銀、政策金利1.25％を維持",
-        "published_at": "2026-12-01T00:00:00+09:00",
-        "source_url": "https://www.boj.or.jp/en",
-        "why_now": "12月1日に公式サイトの政策運営情報が更新されました。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️KrakenでATOMチェーン停止",
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "source_url": "https://status.kraken.com",
-        "why_now": "公式ステータスに未解決の緊急停止が掲載されています。"
-      },
-      {
-        "topic_type": "earnings",
-        "hook": "🤖NVIDIA、新AIモデル群を発表",
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries/default.aspx",
-        "why_now": "12月1日に米国企業IRで新モデルと提供時期が更新されました。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 403 Client Error: Forbidden for url: https://www.strategy.com/press",
-      "一次探索2: 決算実績・業績見通しの具体的根拠がないため自動投稿できません",
-      "一次探索3: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
