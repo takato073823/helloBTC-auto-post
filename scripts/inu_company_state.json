@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32534812440",
-      "started_at": "2026-08-21T22:54:11.463229+00:00",
-      "completed_at": "2026-08-21T22:54:34.346127+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-22-07-a",
-      "post_id": "inu_overseas_kol_2090911115219816451",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "40dbaeb14fdec5b6aee476521728b2ffb64d46343bc37d7db80214d0a4c4e2ac",
-      "event_fingerprint": "c9df88aabab9e8d4b94874d664e987df5bf884fbb230c266e1f1a8e73230d547"
-    },
-    {
-      "run_id": "32534812440",
       "started_at": "2026-08-21T22:54:38.996348+00:00",
       "mode": "publish",
       "departments": {
@@ -5514,6 +5493,22 @@
       "topic_type": "crypto_market",
       "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
       "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24"
+    },
+    {
+      "run_id": "47079164108",
+      "started_at": "2026-12-03T09:46:12.036252+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-03-18-a",
+      "post_id": "inu_market_2026_12_03_18_a_crypto-strk-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
+      "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24",
+      "status": "published",
+      "completed_at": "2026-12-03T09:46:13.120153+00:00"
     }
   ]
 }

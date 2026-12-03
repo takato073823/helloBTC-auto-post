@@ -2422,6 +2422,22 @@
       "follow_value": "次はSuperplanetの優先株発行条件を確認します。",
       "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
       "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
+    },
+    {
+      "slot": "2026-12-03-18-a",
+      "post_id": "inu_market_2026_12_03_18_a_crypto-strk-usd",
+      "tweet_id": "2128425561655496851",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:STRK-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-STRKUSD",
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "posted_at": "2026-12-03T09:46:13.108041+00:00",
+      "hook": "📈 $STRK、24時間で+11.58％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
+      "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24"
     }
   ],
   "posted_ids": [
@@ -2584,24 +2600,10 @@
     "inu_market_2026_12_02_17_a_crypto-ritual-usd",
     "academy_CA28",
     "inu_market_2026_12_03_05_a_crypto-ape-usd",
-    "inu_auto_3950614a7210c9"
+    "inu_auto_3950614a7210c9",
+    "inu_market_2026_12_03_18_a_crypto-strk-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-03-18-a",
-      "post_id": "inu_market_2026_12_03_18_a_crypto-strk-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-STRKUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:STRK-USD",
-      "reserved_at": "2026-12-03T09:45:48.153754+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-03T10:15:48.153754+00:00",
-      "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
-      "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5081,6 +5083,22 @@
       "follow_value": "次はSuperplanetの優先株発行条件を確認します。",
       "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
       "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
+    },
+    {
+      "slot": "2026-12-03-18-a",
+      "post_id": "inu_market_2026_12_03_18_a_crypto-strk-usd",
+      "tweet_id": "2128425561655496851",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:STRK-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-STRKUSD",
+      "published_at": "2026-12-03T09:00:00+00:00",
+      "posted_at": "2026-12-03T09:46:13.108041+00:00",
+      "hook": "📈 $STRK、24時間で+11.58％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
+      "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24"
     }
   ],
   "scheduled_checks": [
@@ -9527,10 +9545,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_03_18_a_crypto-strk-usd",
-      "caption_hash": "0b6ddbd9d6f2d7124a06dabc80252e367c375479113cb2101d88105d704e7ddf"
+      "caption_hash": "0b6ddbd9d6f2d7124a06dabc80252e367c375479113cb2101d88105d704e7ddf",
+      "tweet_id": "2128425561655496851"
     }
   }
 }
