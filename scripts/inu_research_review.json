@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T14:03:48.924289+00:00",
-  "slot": "2026-12-03-23-a",
+  "generated_at": "2026-12-03T16:03:54.490300+00:00",
+  "slot": "2026-12-04-01-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-02T14:03:48.924289+00:00",
-    "to": "2026-12-03T14:03:48.924289+00:00"
+    "from": "2026-12-02T16:03:54.490300+00:00",
+    "to": "2026-12-03T16:03:54.490300+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "📉IBIT純資産、4.32兆円相当\n\nBlackRockのIBIT純資産は12月2日時点で432億ドル。\n基準価格は33.72ドル、基準$BTC価格は59,667.66ドル。\n\n価格下落局面でETF規模も縮小しており、機関投資家の需給確認が必要です。"
+    ],
+    "public_compact_post": "📉IBIT純資産、4.32兆円相当\n\nBlackRockのIBIT純資産は12月2日時点で432億ドル。\n基準価格は33.72ドル、基準$BTC価格は59,667.66ドル。\n\n価格下落局面でETF規模も縮小しており、機関投資家の需給確認が必要です。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,19 +24,22 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "etf_flow",
+    "selected_hook": "📉IBIT純資産、4.32兆円相当",
+    "verified_facts": [
+      "BlackRockのIBIT純資産は12月2日時点で432億ドル。",
+      "基準価格は33.72ドル、基準BTC価格は59,667.66ドル。"
+    ],
+    "market_or_user_impact": "ETF経由の機関資金が縮小しているか判断する材料です。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "次回更新で純資産と保有BTCの増減を確認します。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "BlackRock iShares",
+      "url": "https://www.ishares.com/us/products/333011/fund",
+      "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +50,69 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 3,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 3,
+          "used": 1,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 5,
+          "used": 1,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
+    "candidate_shortlist": [
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉IBIT純資産、4.32兆円相当",
+        "published_at": "2026-12-02T00:00:00-05:00",
+        "source_url": "https://www.ishares.com/us/products/333011/fund",
+        "why_now": "12月2日時点のETF純資産と基準価格が更新されています。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken、注文系を一時保守",
+        "published_at": "2026-12-03T10:54:00+00:00",
+        "source_url": "https://status.kraken.com/incidents/y09f1dmdr6h1",
+        "why_now": "過去24時間内に主要取引所の注文系統が停止・復旧しました。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken、派生取引を15分停止",
+        "published_at": "2026-12-03T08:10:00+00:00",
+        "source_url": "https://status.kraken.com/incidents/2l5yfh1btgmd",
+        "why_now": "過去24時間内に派生取引の停止と復旧が公式記録されています。"
+      },
+      {
+        "topic_type": "onchain",
+        "hook": "🔎Kraken、PEAQ入出金遅延を解消",
+        "published_at": "2026-12-03T05:06:00+00:00",
+        "source_url": "https://status.kraken.com/incidents/x13pv7rw7tj9",
+        "why_now": "24時間以内に入出金遅延の発生と復旧が公式更新されています。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、12月17・18日に会合",
+        "published_at": "2026-12-03T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en",
+        "why_now": "12月3日に日銀公式ページの最新統計・会合情報を確認できます。"
+      },
+      {
+        "topic_type": "earnings",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      }
+    ],
     "rejected_reasons": []
   }
 }
