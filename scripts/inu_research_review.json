@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-02T22:09:07.906038+00:00",
-  "slot": "2026-12-03-07-a",
+  "generated_at": "2026-12-03T00:04:33.857185+00:00",
+  "slot": "2026-12-03-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-01T22:09:07.906038+00:00",
-    "to": "2026-12-02T22:09:07.906038+00:00"
+    "from": "2026-12-02T00:04:33.857185+00:00",
+    "to": "2026-12-03T00:04:33.857185+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "🏦メタプラネット、2,100BTCを移管\n\nSuperplanetへの2,100BTCの現物出資を完了。\n米国Nasdaqに第2のBitcoin treasury企業を始動。\n\n日本企業の保有$BTCを米国市場の資本調達へ接続する動きです。"
+    ],
+    "public_compact_post": "🏦メタプラネット、2,100BTCを移管\n\nSuperplanetへの2,100BTCの現物出資を完了。\n米国Nasdaqに第2のBitcoin treasury企業を始動。\n\n日本企業の保有$BTCを米国市場の資本調達へ接続する動きです。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,19 +24,22 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "whale_treasury",
+    "selected_hook": "🏦メタプラネット、2,100BTCを移管",
+    "verified_facts": [
+      "Superplanetへの2,100BTCの現物出資を完了。",
+      "米国Nasdaqに第2のBitcoin treasury企業を始動。"
+    ],
+    "market_or_user_impact": "2,100BTCが新会社の資本基盤になり、需給と資金調達を左右します。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "次はSuperplanetの優先株発行条件を確認します。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "Metaplanet",
+      "url": "https://metaplanet.jp/en/disclosures",
+      "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +50,69 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 3,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
+    "candidate_shortlist": [
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🏦メタプラネット、2,100BTCを移管",
+        "published_at": "2026-12-02T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/en/disclosures",
+        "why_now": "12月2日に戦略投資の完了とNasdaq始動が公式開示されたため。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "📊Strategyの保有BTCは85.25万枚",
+        "published_at": "2026-12-02T17:13:00+00:00",
+        "source_url": "https://www.strategy.com/pl",
+        "why_now": "12月2日更新の公式ダッシュボードで保有量と供給比率が確認できるため。"
+      },
+      {
+        "topic_type": "institutional_custody",
+        "hook": "⚠️Kraken、M入金を一時停止",
+        "published_at": "2026-12-02T16:43:00+00:00",
+        "source_url": "https://status.kraken.com",
+        "why_now": "12月2日に入金停止と出金再開が公式ステータスへ記録されたため。"
+      },
+      {
+        "topic_type": "adoption_kpi",
+        "hook": "🤖NVIDIA、AI推論を最大200倍高速化",
+        "published_at": "2026-12-01T00:00:00-05:00",
+        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-US-Technology-Leaders-Make-Agents-Faster-and-Safer/default.aspx",
+        "why_now": "12月1日にAIエージェントの処理速度と安全基盤の具体値が公式発表されたため。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、政策金利1.25％を維持",
+        "published_at": "2026-12-03T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en",
+        "why_now": "12月3日時点の公式政策金利表示と次回会合日程が更新されているため。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "🛡️Coinbase、AI暗号解読の即時脅威を否定",
+        "published_at": "2026-11-28T00:00:00-05:00",
+        "source_url": "https://www.coinbase.com/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets",
+        "why_now": "Xや報道で広がったAI暗号リスクについて、取引所運営主体の公式見解が確認できるため。"
+      }
+    ],
     "rejected_reasons": []
   }
 }

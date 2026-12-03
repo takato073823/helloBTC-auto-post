@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32532450690",
-      "started_at": "2026-08-21T22:20:01.571230+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-22-07-a",
-      "post_id": "inu_overseas_kol_2090911115219816451",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "d733a120633c08b141f1cf1f91bdaea4b3d8764404a31c11acef8f7ddd07272e",
-      "event_fingerprint": "35fc7ca5cfe904821bda9b63bf1fb49087bcd6060a309a5b1ee392363bd721de",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-21T22:20:01.759789+00:00"
-    },
-    {
       "run_id": "32533381375",
       "started_at": "2026-08-21T22:33:12.599312+00:00",
       "completed_at": "2026-08-21T22:33:35.493509+00:00",
@@ -5511,6 +5494,27 @@
         "reliability": "observed"
       },
       "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "47000122049",
+      "started_at": "2026-12-03T00:04:33.851836+00:00",
+      "completed_at": "2026-12-03T00:06:21.384100+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-03-09-a",
+      "post_id": "inu_auto_3950614a7210c9",
+      "topic_type": "whale_treasury",
+      "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
+      "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
     }
   ]
 }
