@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T12:03:44.041767+00:00",
-  "slot": "2026-12-03-21-a",
+  "generated_at": "2026-12-03T14:03:48.924289+00:00",
+  "slot": "2026-12-03-23-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-02T12:03:44.041767+00:00",
-    "to": "2026-12-03T12:03:44.041767+00:00"
+    "from": "2026-12-02T14:03:48.924289+00:00",
+    "to": "2026-12-03T14:03:48.924289+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,19 +34,19 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 27,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 3,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -62,81 +62,9 @@
           "limit": 8
         }
       },
-      "xai_signal_shortlist": [
-        {
-          "title": "BIS調査：ステーブルコインが米ドル強化・国債利回り低下に寄与",
-          "url": "https://x.com/WatcherGuru/status/2128433285474996689",
-          "published": "2026-12-03T10:16:54+00:00"
-        },
-        {
-          "title": "Solana、2027年3月までにポスト量子暗号をメインネット導入",
-          "url": "https://x.com/WatcherGuru/status/2128394088475136207",
-          "published": "2026-12-03T07:44:56+00:00"
-        },
-        {
-          "title": "OKX、ポスト量子暗号移行で全ブロックチェーンと協力表明",
-          "url": "https://x.com/star_okx/status/2128445307180790004",
-          "published": "2026-12-03T11:04:40+00:00"
-        }
-      ]
+      "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "breaking_news",
-        "hook": "⚠️米NSA、暗号移行を加速",
-        "published_at": "2026-12-02T00:00:00+00:00",
-        "source_url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and",
-        "why_now": "暗号脆弱性への政府見解が更新され、市場の量子不安に直結したため。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🔎$BTC量子不安、公式見解は冷静",
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "source_url": "https://bitcoin.org/en/faq?pStoreID=techsoup%27%5B0%5D",
-        "why_now": "政府警告後に、Bitcoin公式FAQの現在の説明との比較が必要になったため。"
-      },
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦メタプラネット、$BTC2,100枚を米国へ",
-        "published_at": "2026-12-02T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/en/disclosures",
-        "why_now": "前日発表の2,100BTC移管が企業の需給・保有構造を変えたため。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦米雇用統計、12月4日発表へ",
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "source_url": "https://www.bls.gov/ces/home.htm",
-        "why_now": "次回の米雇用統計が翌日に迫り、金利・リスク資産の材料が具体化したため。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "🤖NVIDIA、AI推論を5倍高速化",
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries",
-        "why_now": "AIモデル性能と金融用途の具体的な数値が更新されたため。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "⚖️SEC、暗号資産FAQを更新",
-        "published_at": "2026-11-02T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/about/divisions-offices/division-corporation-finance/faqs-crypto-assets",
-        "why_now": "暗号資産の分類・買戻し実務に関する最新の公式整理を確認できるため。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 403 Client Error: Forbidden for url: https://www.bls.gov/ces/home.htm",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: この系統の鮮度上限を超えています",
-      "一次探索4: 数字・条件・決定など、読者が判断できる変化がありません",
-      "一次探索5: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索6: この系統の鮮度上限を超えています",
-      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索2: 根拠原文が一次資料ページ内に確認できません",
-      "再探索3: この系統の鮮度上限を超えています",
-      "再探索4: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索5: BISの確認できた研究ページは2025年5月28日公表で、24時間以内の新規発表条件を満たさない。",
-      "再探索6: Solanaの公式アップグレードページは2026年12月予定を示すが、今回の検索で24時間以内の新規発表時刻を確認できない。"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
