@@ -2438,6 +2438,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
       "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24"
+    },
+    {
+      "slot": "2026-12-04-01-a",
+      "post_id": "inu_auto_a297c17abb7d68",
+      "tweet_id": "2128520922936017109",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/333011/fund",
+      "published_at": "2026-12-02T00:00:00-05:00",
+      "posted_at": "2026-12-03T16:05:08.968830+00:00",
+      "hook": "📉IBIT純資産、4.32兆円相当",
+      "follow_value": "次回更新で純資産と保有BTCの増減を確認します。",
+      "content_fingerprint": "d32a68e87723f60a74fb52d4d896a4a27bbaa5a153add92f692d4604cd9b32f4",
+      "event_fingerprint": "8135f6006a5c509b726d91a07e61332e480facd0c0682bac2017c102a32c12db"
     }
   ],
   "posted_ids": [
@@ -2601,24 +2617,10 @@
     "academy_CA28",
     "inu_market_2026_12_03_05_a_crypto-ape-usd",
     "inu_auto_3950614a7210c9",
-    "inu_market_2026_12_03_18_a_crypto-strk-usd"
+    "inu_market_2026_12_03_18_a_crypto-strk-usd",
+    "inu_auto_a297c17abb7d68"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-04-01-a",
-      "post_id": "inu_auto_a297c17abb7d68",
-      "source_url": "https://www.ishares.com/us/products/333011/fund",
-      "topic_type": "etf_flow",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-03T16:03:54.490300+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-03T16:33:54.490300+00:00",
-      "content_fingerprint": "d32a68e87723f60a74fb52d4d896a4a27bbaa5a153add92f692d4604cd9b32f4",
-      "event_fingerprint": "8135f6006a5c509b726d91a07e61332e480facd0c0682bac2017c102a32c12db"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5114,6 +5116,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "e43b0e769f1e991225bdd23ae7aba918844162770207d22d937fcc0a548bd076",
       "event_fingerprint": "7ffc2339b331f03b3478e47a60383818b5c0b1890a0a4a874708a71c50d6af24"
+    },
+    {
+      "slot": "2026-12-04-01-a",
+      "post_id": "inu_auto_a297c17abb7d68",
+      "tweet_id": "2128520922936017109",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/333011/fund",
+      "published_at": "2026-12-02T00:00:00-05:00",
+      "posted_at": "2026-12-03T16:05:08.968830+00:00",
+      "hook": "📉IBIT純資産、4.32兆円相当",
+      "follow_value": "次回更新で純資産と保有BTCの増減を確認します。",
+      "content_fingerprint": "d32a68e87723f60a74fb52d4d896a4a27bbaa5a153add92f692d4604cd9b32f4",
+      "event_fingerprint": "8135f6006a5c509b726d91a07e61332e480facd0c0682bac2017c102a32c12db"
     }
   ],
   "scheduled_checks": [
@@ -9674,10 +9692,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_a297c17abb7d68",
-      "caption_hash": "08045ba03d955638a8f5150591d67dd6b93c8947fa10c982086f3ff428306dd1"
+      "caption_hash": "08045ba03d955638a8f5150591d67dd6b93c8947fa10c982086f3ff428306dd1",
+      "tweet_id": "2128520922936017109"
     }
   }
 }
