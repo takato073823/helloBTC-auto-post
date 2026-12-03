@@ -2406,6 +2406,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "4399de3dd854fe77d98e63fd5a1f44353d75465e188877b4747f03e380d213fb",
       "event_fingerprint": "ba240e7e1f0f27196c20b5483816eec51761c13653f8b9f2ed7d3a63e35d15c7"
+    },
+    {
+      "slot": "2026-12-03-09-a",
+      "post_id": "inu_auto_3950614a7210c9",
+      "tweet_id": "2128279653878014321",
+      "topic_type": "whale_treasury",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://metaplanet.jp/en/disclosures",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "posted_at": "2026-12-03T00:06:25.958464+00:00",
+      "hook": "🏦メタプラネット、2,100BTCを移管",
+      "follow_value": "次はSuperplanetの優先株発行条件を確認します。",
+      "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
+      "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
     }
   ],
   "posted_ids": [
@@ -2567,24 +2583,10 @@
     "academy_CA27",
     "inu_market_2026_12_02_17_a_crypto-ritual-usd",
     "academy_CA28",
-    "inu_market_2026_12_03_05_a_crypto-ape-usd"
+    "inu_market_2026_12_03_05_a_crypto-ape-usd",
+    "inu_auto_3950614a7210c9"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-03-09-a",
-      "post_id": "inu_auto_3950614a7210c9",
-      "source_url": "https://metaplanet.jp/en/disclosures",
-      "topic_type": "whale_treasury",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-03T00:04:33.857185+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-03T00:34:33.857185+00:00",
-      "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
-      "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5048,6 +5050,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "4399de3dd854fe77d98e63fd5a1f44353d75465e188877b4747f03e380d213fb",
       "event_fingerprint": "ba240e7e1f0f27196c20b5483816eec51761c13653f8b9f2ed7d3a63e35d15c7"
+    },
+    {
+      "slot": "2026-12-03-09-a",
+      "post_id": "inu_auto_3950614a7210c9",
+      "tweet_id": "2128279653878014321",
+      "topic_type": "whale_treasury",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://metaplanet.jp/en/disclosures",
+      "published_at": "2026-12-02T00:00:00+09:00",
+      "posted_at": "2026-12-03T00:06:25.958464+00:00",
+      "hook": "🏦メタプラネット、2,100BTCを移管",
+      "follow_value": "次はSuperplanetの優先株発行条件を確認します。",
+      "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
+      "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
     }
   ],
   "scheduled_checks": [
@@ -9463,10 +9481,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_3950614a7210c9",
-      "caption_hash": "0e3b641258a36d566c2d9b76cdc226459bd6a99cc9aaad86550041f98b54ea4f"
+      "caption_hash": "0e3b641258a36d566c2d9b76cdc226459bd6a99cc9aaad86550041f98b54ea4f",
+      "tweet_id": "2128279653878014321"
     }
   }
 }

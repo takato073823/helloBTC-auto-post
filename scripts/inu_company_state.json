@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32533381375",
-      "started_at": "2026-08-21T22:33:12.599312+00:00",
-      "completed_at": "2026-08-21T22:33:35.493509+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-22-07-a",
-      "post_id": "inu_overseas_kol_2090911115219816451",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "9fa1973f1914e45d55679964f19a13f9a9995e00b7a4fbf42128822492238f5b",
-      "event_fingerprint": "35fc7ca5cfe904821bda9b63bf1fb49087bcd6060a309a5b1ee392363bd721de"
-    },
-    {
-      "run_id": "32533381375",
       "started_at": "2026-08-21T22:33:40.553331+00:00",
       "mode": "publish",
       "departments": {
@@ -5515,6 +5494,22 @@
       "topic_type": "whale_treasury",
       "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
       "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743"
+    },
+    {
+      "run_id": "47000122049",
+      "started_at": "2026-12-03T00:06:25.112600+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-03-09-a",
+      "post_id": "inu_auto_3950614a7210c9",
+      "topic_type": "whale_treasury",
+      "content_fingerprint": "70197a121bd9adf8fa161c157873490c494cb20ae7a4c0966e18e691a641c479",
+      "event_fingerprint": "cdb6a8b87d58fd968c5643d46d86fae43aff757df98a045feb651bfc675f6743",
+      "status": "published",
+      "completed_at": "2026-12-03T00:06:25.973431+00:00"
     }
   ]
 }
