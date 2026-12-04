@@ -2470,6 +2470,22 @@
       "follow_value": "次回更新の純資産とBTC数量を比較。",
       "content_fingerprint": "a4300b4fbddaca9ac3530d0e4688f6fe11b91982925444497b0ff96f263997e7",
       "event_fingerprint": "287abd229f5052b0bc90f05aa3c89a140f9ee99d90812ed2bb218b4166eff3af"
+    },
+    {
+      "slot": "2026-12-05-01-a",
+      "post_id": "inu_auto_2629d8a401f442",
+      "tweet_id": "2128891895019638972",
+      "topic_type": "onchain",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://bitcoin.org/bip/361",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "posted_at": "2026-12-04T16:39:15.553367+00:00",
+      "hook": "⚠️BTC量子対策案はまだ草案",
+      "follow_value": "次はBitcoin Core実装と開発者合意。",
+      "content_fingerprint": "4a50cff5d0cbe82f7d1beeabbe0858b839d0cd0d04607a8ed5457fd6c4a5ff25",
+      "event_fingerprint": "4d7062945ca7dc73c7d72aad02e1c214bf697e08183f51f15e7916b0a0c9e230"
     }
   ],
   "posted_ids": [
@@ -2635,24 +2651,10 @@
     "inu_auto_3950614a7210c9",
     "inu_market_2026_12_03_18_a_crypto-strk-usd",
     "inu_auto_a297c17abb7d68",
-    "inu_auto_b55148085a28ad"
+    "inu_auto_b55148085a28ad",
+    "inu_auto_2629d8a401f442"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-05-01-a",
-      "post_id": "inu_auto_2629d8a401f442",
-      "source_url": "https://bitcoin.org/bip/361",
-      "topic_type": "onchain",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-04T16:37:38.425872+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-04T17:07:38.425872+00:00",
-      "content_fingerprint": "4a50cff5d0cbe82f7d1beeabbe0858b839d0cd0d04607a8ed5457fd6c4a5ff25",
-      "event_fingerprint": "4d7062945ca7dc73c7d72aad02e1c214bf697e08183f51f15e7916b0a0c9e230"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5180,6 +5182,22 @@
       "follow_value": "次回更新の純資産とBTC数量を比較。",
       "content_fingerprint": "a4300b4fbddaca9ac3530d0e4688f6fe11b91982925444497b0ff96f263997e7",
       "event_fingerprint": "287abd229f5052b0bc90f05aa3c89a140f9ee99d90812ed2bb218b4166eff3af"
+    },
+    {
+      "slot": "2026-12-05-01-a",
+      "post_id": "inu_auto_2629d8a401f442",
+      "tweet_id": "2128891895019638972",
+      "topic_type": "onchain",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://bitcoin.org/bip/361",
+      "published_at": "2026-12-04T00:00:00+00:00",
+      "posted_at": "2026-12-04T16:39:15.553367+00:00",
+      "hook": "⚠️BTC量子対策案はまだ草案",
+      "follow_value": "次はBitcoin Core実装と開発者合意。",
+      "content_fingerprint": "4a50cff5d0cbe82f7d1beeabbe0858b839d0cd0d04607a8ed5457fd6c4a5ff25",
+      "event_fingerprint": "4d7062945ca7dc73c7d72aad02e1c214bf697e08183f51f15e7916b0a0c9e230"
     }
   ],
   "scheduled_checks": [
@@ -9802,10 +9820,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_2629d8a401f442",
-      "caption_hash": "83d8e31541b86d321b46dafea458a8ac152b863798d393c206839fb85d657321"
+      "caption_hash": "83d8e31541b86d321b46dafea458a8ac152b863798d393c206839fb85d657321",
+      "tweet_id": "2128891895019638972"
     }
   }
 }
