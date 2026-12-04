@@ -2620,7 +2620,22 @@
     "inu_market_2026_12_03_18_a_crypto-strk-usd",
     "inu_auto_a297c17abb7d68"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-04-21-a",
+      "post_id": "inu_auto_b55148085a28ad",
+      "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-04T12:03:44.243702+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-04T12:33:44.243702+00:00",
+      "content_fingerprint": "a4300b4fbddaca9ac3530d0e4688f6fe11b91982925444497b0ff96f263997e7",
+      "event_fingerprint": "287abd229f5052b0bc90f05aa3c89a140f9ee99d90812ed2bb218b4166eff3af"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5562,12 +5577,49 @@
       "result": "no_verified_candidate"
     }
   ],
-  "research_queue": [],
+  "research_queue": [
+    {
+      "candidate": {
+        "has_candidate": true,
+        "skip_reason": "",
+        "topic_type": "prediction_market_shift",
+        "hook": "🔎Polymarket、$BTC5万ドル割れを79％",
+        "facts": [
+          "Polymarketでは12月30日〜6日の期間に5万ドル割れの確率が79％。",
+          "同市場の取引高は約300万ドル、当日取引高は約100万ドル。"
+        ],
+        "opinion": "これは予測市場の参加者確率であり、確定情報や公式予測ではありません。",
+        "source_name": "Polymarket",
+        "source_url": "https://polymarket.com/predictions/bitcoin",
+        "published_at": "2026-12-04T21:03:44+09:00",
+        "evidence_anchor": "What price will Bitcoin hit November 30-December 6?",
+        "evidence_as_primary": true,
+        "visual_route": "official_data_crop",
+        "tags": [
+          "$BTC",
+          "Polymarket、予測市場、需給"
+        ],
+        "why_now": "12月4日時点で短期の5万ドル割れ確率と取引高が表示されているため。",
+        "reader_interest": "下落方向への市場参加者の傾きを数値で確認できます。",
+        "follow_value": "満期前の確率と取引高の変化を確認。",
+        "is_primary_source": true,
+        "corroborating_source_urls": [],
+        "focus_signal_url": ""
+      },
+      "sources": [
+        {
+          "url": "https://polymarket.com/predictions/bitcoin",
+          "title": ""
+        }
+      ],
+      "queued_at": "2026-12-04T12:03:44.243702+00:00"
+    }
+  ],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-03T16:03:54.490300+00:00",
-      "count": 78751,
-      "fastest_fee": 5
+      "checked_at": "2026-12-04T12:03:44.243702+00:00",
+      "count": 85540,
+      "fastest_fee": 6
     }
   },
   "delivery_failures": [
@@ -6850,9 +6902,9 @@
   "api_usage": {
     "jst_date": "2026-12-04",
     "counts": {
-      "grok_x_search": 1,
-      "openai_web_search": 1,
-      "grok_editorial": 1
+      "grok_x_search": 2,
+      "openai_web_search": 2,
+      "grok_editorial": 3
     },
     "claims": [
       {
@@ -6866,6 +6918,22 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-03T16:03:54.490300+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-04T12:03:44.243702+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-04T12:03:44.243702+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-04T12:03:44.243702+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-04T12:03:44.243702+00:00"
       }
     ]
   },
@@ -9697,6 +9765,36 @@
       "post_id": "inu_auto_a297c17abb7d68",
       "caption_hash": "08045ba03d955638a8f5150591d67dd6b93c8947fa10c982086f3ff428306dd1",
       "tweet_id": "2128520922936017109"
+    },
+    "2026-12-04-21-a": {
+      "slot": "2026-12-04-21-a",
+      "researched_at": "2026-12-04T12:03:44.243702+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_b55148085a28ad",
+      "caption_hash": "7c0cda0d7bfa4a2020e1858543dd411bf2140ce80a81db399d2351e15197eef3"
     }
   }
 }

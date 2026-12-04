@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-03T16:03:54.490300+00:00",
-  "slot": "2026-12-04-01-a",
+  "generated_at": "2026-12-04T12:03:44.243702+00:00",
+  "slot": "2026-12-04-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-02T16:03:54.490300+00:00",
-    "to": "2026-12-03T16:03:54.490300+00:00"
+    "from": "2026-12-03T12:03:44.243702+00:00",
+    "to": "2026-12-04T12:03:44.243702+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "📉IBIT純資産、4.32兆円相当\n\nBlackRockのIBIT純資産は12月2日時点で432億ドル。\n基準価格は33.72ドル、基準$BTC価格は59,667.66ドル。\n\n価格下落局面でETF規模も縮小しており、機関投資家の需給確認が必要です。"
+      "📉IBIT純資産、380億ドルに減少\n\niShares IBITの純資産は12月3日時点で380.1億ドル。\n基準価格は52,177.89ドル、12月3日時点のバスケット$BTC額は22.63BTC。\n\nETF残高の減少は、下落局面で機関投資家の需給を測る基準になります。"
     ],
-    "public_compact_post": "📉IBIT純資産、4.32兆円相当\n\nBlackRockのIBIT純資産は12月2日時点で432億ドル。\n基準価格は33.72ドル、基準$BTC価格は59,667.66ドル。\n\n価格下落局面でETF規模も縮小しており、機関投資家の需給確認が必要です。"
+    "public_compact_post": "📉IBIT純資産、380億ドルに減少\n\niShares IBITの純資産は12月3日時点で380.1億ドル。\n基準価格は52,177.89ドル、12月3日時点のバスケット$BTC額は22.63BTC。\n\nETF残高の減少は、下落局面で機関投資家の需給を測る基準になります。"
   },
   "internal_research_summary": {
     "scope": [
@@ -25,17 +25,17 @@
       "X検索・トレンド・公開投稿"
     ],
     "selected_topic": "etf_flow",
-    "selected_hook": "📉IBIT純資産、4.32兆円相当",
+    "selected_hook": "📉IBIT純資産、380億ドルに減少",
     "verified_facts": [
-      "BlackRockのIBIT純資産は12月2日時点で432億ドル。",
-      "基準価格は33.72ドル、基準BTC価格は59,667.66ドル。"
+      "iShares IBITの純資産は12月3日時点で380.1億ドル。",
+      "基準価格は52,177.89ドル、12月3日時点のバスケットBTC額は22.63BTC。"
     ],
-    "market_or_user_impact": "ETF経由の機関資金が縮小しているか判断する材料です。",
+    "market_or_user_impact": "ETF経由の資金が残っているかを残高で確認できます。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次回更新で純資産と保有BTCの増減を確認します。",
+    "next_watch": "次回更新の純資産とBTC数量を比較。",
     "primary_source": {
       "name": "BlackRock iShares",
-      "url": "https://www.ishares.com/us/products/333011/fund",
+      "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
       "verified": true
     },
     "corroborating_sources": [],
@@ -55,15 +55,15 @@
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 3,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 2,
           "limit": 8
         }
       },
@@ -71,48 +71,54 @@
     },
     "candidate_shortlist": [
       {
-        "topic_type": "etf_flow",
-        "hook": "📉IBIT純資産、4.32兆円相当",
-        "published_at": "2026-12-02T00:00:00-05:00",
-        "source_url": "https://www.ishares.com/us/products/333011/fund",
-        "why_now": "12月2日時点のETF純資産と基準価格が更新されています。"
+        "topic_type": "whale_treasury",
+        "hook": "⚠️メタプラネット、BTC開示を変更",
+        "published_at": "2026-12-04T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/en/disclosures",
+        "why_now": "12月4日にウォレット開示終了と資本配分方針の改定が同時に掲載されたため。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "📉StrategyのBTC保有、85万2500枚",
+        "published_at": "2026-12-03T17:29:00-05:00",
+        "source_url": "https://www.strategy.com",
+        "why_now": "公式ダッシュボードで保有数と市場データが更新され、企業保有の現在値を確認できるため。"
       },
       {
         "topic_type": "developing_story",
-        "hook": "⚠️Kraken、注文系を一時保守",
-        "published_at": "2026-12-03T10:54:00+00:00",
-        "source_url": "https://status.kraken.com/incidents/y09f1dmdr6h1",
-        "why_now": "過去24時間内に主要取引所の注文系統が停止・復旧しました。"
+        "hook": "⚠️Kraken、CTC入出金を一時停止",
+        "published_at": "2026-12-03T06:01:00+00:00",
+        "source_url": "https://status.kraken.com",
+        "why_now": "12月4日15:00 UTCから入出金停止が始まるため、利用者の送金判断に直結する。"
       },
       {
-        "topic_type": "developing_story",
-        "hook": "⚠️Kraken、派生取引を15分停止",
-        "published_at": "2026-12-03T08:10:00+00:00",
-        "source_url": "https://status.kraken.com/incidents/2l5yfh1btgmd",
-        "why_now": "過去24時間内に派生取引の停止と復旧が公式記録されています。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🔎Kraken、PEAQ入出金遅延を解消",
-        "published_at": "2026-12-03T05:06:00+00:00",
-        "source_url": "https://status.kraken.com/incidents/x13pv7rw7tj9",
-        "why_now": "24時間以内に入出金遅延の発生と復旧が公式更新されています。"
+        "topic_type": "prediction_market_shift",
+        "hook": "🔎Polymarket、$BTC5万ドル割れを79％",
+        "published_at": "2026-12-04T21:03:44+09:00",
+        "source_url": "https://polymarket.com/predictions/bitcoin",
+        "why_now": "12月4日時点で短期の5万ドル割れ確率と取引高が表示されているため。"
       },
       {
         "topic_type": "macro_event",
-        "hook": "🏦日銀、12月17・18日に会合",
-        "published_at": "2026-12-03T00:00:00+09:00",
-        "source_url": "https://www.boj.or.jp/en",
-        "why_now": "12月3日に日銀公式ページの最新統計・会合情報を確認できます。"
+        "hook": "🏦米雇用統計、12月4日発表日",
+        "published_at": "2026-12-04T08:30:00-05:00",
+        "source_url": "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+        "why_now": "12月4日に公表予定の雇用統計が、当日の市場変動要因になるため。"
       },
       {
-        "topic_type": "earnings",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
+        "topic_type": "etf_flow",
+        "hook": "📉IBIT純資産、380億ドルに減少",
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
+        "why_now": "12月3日時点の純資産と基準価格が更新され、直近のETF需給を確認できるため。"
       }
     ],
-    "rejected_reasons": []
+    "rejected_reasons": [
+      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索2: 公開日時が未来です",
+      "一次探索3: 403 Client Error: Forbidden for url: https://www.strategy.com/",
+      "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索5: 継続フォローする具体的な価値が不足しています"
+    ]
   }
 }
