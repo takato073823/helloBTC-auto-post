@@ -262,5 +262,16 @@
       "retweet_count": 0
     },
     "observed_at": "2026-12-03T18:46:15.421723+09:00"
+  },
+  "2128097924328370396": {
+    "metrics": {
+      "bookmark_count": 0,
+      "impression_count": 5,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "observed_at": "2026-12-05T01:39:17.835513+09:00"
   }
 }
