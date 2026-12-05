@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T16:37:38.425872+00:00",
-  "slot": "2026-12-05-01-a",
+  "generated_at": "2026-12-05T16:05:47.318909+00:00",
+  "slot": "2026-12-06-01-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-03T16:37:38.425872+00:00",
-    "to": "2026-12-04T16:37:38.425872+00:00"
+    "from": "2026-12-04T16:05:47.318909+00:00",
+    "to": "2026-12-05T16:05:47.318909+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "⚠️$BTC量子対策案はまだ草案\n\nBIP 361は量子耐性アドレスへの移行と旧署名の段階的終了を提案。\n現時点でDraftであり、Bitcoin全体の採用決定ではありません。\n\n脅威への備えは進みますが、実装・合意形成・移行期間が焦点です。"
+      "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認\n\nSECは2026年12月4日、Nasdaqが小型IPO申請の審査で上場規則に従わなかったとして、800万ドルの民事制裁金を含む処分を発表した。\n\n取引所の上場審査も監視対象となり、小型株の価格急変リスクが改めて焦点になる。"
     ],
-    "public_compact_post": "⚠️$BTC量子対策案はまだ草案\n\nBIP 361は量子耐性アドレスへの移行と旧署名の段階的終了を提案。\n現時点でDraftであり、Bitcoin全体の採用決定ではありません。\n\n脅威への備えは進みますが、実装・合意形成・移行期間が焦点です。"
+    "public_compact_post": "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認\n\nSECは2026年12月4日、Nasdaqが小型IPO申請の審査で上場規則に従わなかったとして、800万ドルの民事制裁金を含む処分を発表した。\n\n取引所の上場審査も監視対象となり、小型株の価格急変リスクが改めて焦点になる。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,18 +24,18 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "onchain",
-    "selected_hook": "⚠️BTC量子対策案はまだ草案",
+    "selected_topic": "regulatory_rule_change",
+    "selected_hook": "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認",
     "verified_facts": [
-      "BIP 361は量子耐性アドレスへの移行と旧署名の段階的終了を提案。",
-      "現時点でDraftであり、Bitcoin全体の採用決定ではありません。"
+      "SECは2026年12月4日、Nasdaqが小型IPO申請の審査で上場規則に従わなかったとして、800万ドルの民事制裁金を含む処分を発表した。",
+      "Nasdaqは2024年1月1日から2025年12月12日までに、上場直後の価格変動リスクが高いと評価した小型IPO申請55件をすべて承認し、そのうち51件が実際にIPOを完了した。"
     ],
-    "market_or_user_impact": "実害発生ではなく、まだ草案段階だと整理できます。",
+    "market_or_user_impact": "高リスクと判定されたIPOが55件すべて承認され、51件が上場したという審査実態を確認できる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次はBitcoin Core実装と開発者合意。",
+    "next_watch": "Nasdaqが行うRule 5101関連の是正措置と、SECの今後の取引所監督処分。",
     "primary_source": {
-      "name": "Bitcoin.org BIP mirror",
-      "url": "https://bitcoin.org/bip/361",
+      "name": "米証券取引委員会（SEC）",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "verified": true
     },
     "corroborating_sources": [],
@@ -59,11 +59,11 @@
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 2,
           "limit": 8
         }
       },
@@ -71,54 +71,56 @@
     },
     "candidate_shortlist": [
       {
-        "topic_type": "macro_event",
-        "hook": "🏦米雇用、11月は6千人減",
-        "published_at": "2026-12-04T08:30:00-05:00",
-        "source_url": "https://www.bls.gov/news.release/empsit.nr0.htm",
-        "why_now": "12月4日発表の新しい雇用統計が金利見通しを変え得るため。"
+        "topic_type": "regulatory_rule_change",
+        "hook": "⚠️Binance、量子対策に1,000万ドル",
+        "published_at": "2026-12-05T08:08:00+08:00",
+        "source_url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
+        "why_now": "公式発表から24時間以内で、取引所の保管方針と業界支援額が変わりました。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉米国$BTC ETF、12月3日に7.16億ドル流出",
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "source_url": "https://farside.co.uk/BTC",
+        "why_now": "過去24時間に更新された公式データで、直近確認可能なETF需給が大幅な売り越しです。"
       },
       {
         "topic_type": "whale_treasury",
-        "hook": "⚠️メタプラネット、BTC売却枠",
+        "hook": "⚠️メタプラネット、公開ウォレットを停止",
         "published_at": "2026-12-04T00:00:00+09:00",
         "source_url": "https://metaplanet.jp/en/disclosures",
-        "why_now": "日本企業がBTC売却可能性と保有目標を同日に変更したため。"
+        "why_now": "12月4日の新しいIRで、公開ウォレット情報の扱いが変わりました。"
       },
       {
-        "topic_type": "institutional_flow",
-        "hook": "📉IBIT保有、12月3日も確認",
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
-        "why_now": "12月3日時点の公式ETFデータが更新され、需給確認の基準が変わったため。"
+        "topic_type": "macro_event",
+        "hook": "🏦FOMC、次回会合は12月8〜9日",
+        "published_at": "2026-12-05T00:00:00+00:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+        "why_now": "次回会合が数日後に迫り、市場が政策変更を織り込む局面です。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🏦日銀、政策金利1.25％を維持",
+        "published_at": "2026-12-05T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en",
+        "why_now": "現在の公式ページで政策金利と次回会合日が確認できます。"
       },
       {
         "topic_type": "developing_story",
-        "hook": "⚠️Coinbase、5日に4時間停止",
-        "published_at": "2026-11-24T15:26:00-08:00",
-        "source_url": "https://status.exchange.coinbase.com",
-        "why_now": "日本時間12月5日夜に予定停止が始まり、取引利用者へ直接影響するため。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "🏦CFTC、個人投資家保護案",
-        "published_at": "2026-12-03T00:00:00-05:00",
-        "source_url": "https://www.cftc.gov/PressRoom/PressReleases",
-        "why_now": "12月3日に新たな意見募集が始まり、米国市場のルール形成に影響するため。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "⚠️BTC量子対策案はまだ草案",
-        "published_at": "2026-12-04T00:00:00+00:00",
-        "source_url": "https://bitcoin.org/bip/361",
-        "why_now": "量子耐性を巡る議論が市場で急浮上する中、公式草案の位置付けを確認できるため。"
+        "hook": "⚠️Binance、量子移行を装う詐欺に警告",
+        "published_at": "2026-12-05T08:08:00+08:00",
+        "source_url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
+        "why_now": "新しい量子対策発表と同時に、公式が具体的な詐欺手口を警告しました。"
       }
     ],
     "rejected_reasons": [
-      "一次探索1: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/empsit.nr0.htm",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索1: 数字・条件・決定など、読者が判断できる変化がありません",
+      "一次探索2: 根拠原文が一次資料ページ内に確認できません",
+      "一次探索3: この系統の鮮度上限を超えています",
       "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索5: 403 Client Error: Forbidden for url: https://www.cftc.gov/PressRoom/PressReleases"
+      "一次探索5: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索6: この系統の鮮度上限を超えています",
+      "再探索1: この系統の鮮度上限を超えています"
     ]
   }
 }

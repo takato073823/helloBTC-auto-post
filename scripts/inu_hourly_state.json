@@ -2654,7 +2654,22 @@
     "inu_auto_b55148085a28ad",
     "inu_auto_2629d8a401f442"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-06-01-a",
+      "post_id": "inu_auto_be6095f061eb19",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "topic_type": "regulatory_rule_change",
+      "priority": "scheduled",
+      "generated_editorial_visual": true,
+      "market_key": "",
+      "reserved_at": "2026-12-05T16:05:47.318909+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-05T16:35:47.318909+00:00",
+      "content_fingerprint": "47e263391342ef7afa2800335ec3df5a2f2795946bb6e18ebbb8140936fc5c91",
+      "event_fingerprint": "8cd1f5ab56fa6f9def6823e2f6263457c025b10e7638b74b1705037fc2b34b53"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5631,9 +5646,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-04T16:37:38.425872+00:00",
-      "count": 92514,
-      "fastest_fee": 7
+      "checked_at": "2026-12-05T16:05:47.318909+00:00",
+      "count": 84849,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -6914,24 +6929,32 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-05",
+    "jst_date": "2026-12-06",
     "counts": {
       "grok_x_search": 1,
-      "openai_web_search": 1,
-      "grok_editorial": 1
+      "openai_web_search": 2,
+      "grok_editorial": 2
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2026-12-04T16:37:38.425872+00:00"
+        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-04T16:37:38.425872+00:00"
+        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-04T16:37:38.425872+00:00"
+        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
       }
     ]
   },
@@ -9825,6 +9848,36 @@
       "post_id": "inu_auto_2629d8a401f442",
       "caption_hash": "83d8e31541b86d321b46dafea458a8ac152b863798d393c206839fb85d657321",
       "tweet_id": "2128891895019638972"
+    },
+    "2026-12-06-01-a": {
+      "slot": "2026-12-06-01-a",
+      "researched_at": "2026-12-05T16:05:47.318909+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
+      "post_id": "inu_auto_be6095f061eb19",
+      "caption_hash": "db6574ebefd281410cdd4aecd134eccca488efc8a66aaaab55f2638fb98a89c0"
     }
   }
 }
