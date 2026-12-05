@@ -2486,6 +2486,22 @@
       "follow_value": "次はBitcoin Core実装と開発者合意。",
       "content_fingerprint": "4a50cff5d0cbe82f7d1beeabbe0858b839d0cd0d04607a8ed5457fd6c4a5ff25",
       "event_fingerprint": "4d7062945ca7dc73c7d72aad02e1c214bf697e08183f51f15e7916b0a0c9e230"
+    },
+    {
+      "slot": "2026-12-06-01-a",
+      "post_id": "inu_auto_be6095f061eb19",
+      "tweet_id": "2129246573825572980",
+      "topic_type": "regulatory_rule_change",
+      "priority": "scheduled",
+      "generated_editorial_visual": true,
+      "market_key": "",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "published_at": "2026-12-04T00:00:00-05:00",
+      "posted_at": "2026-12-05T16:08:37.730217+00:00",
+      "hook": "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認",
+      "follow_value": "Nasdaqが行うRule 5101関連の是正措置と、SECの今後の取引所監督処分。",
+      "content_fingerprint": "47e263391342ef7afa2800335ec3df5a2f2795946bb6e18ebbb8140936fc5c91",
+      "event_fingerprint": "8cd1f5ab56fa6f9def6823e2f6263457c025b10e7638b74b1705037fc2b34b53"
     }
   ],
   "posted_ids": [
@@ -2652,24 +2668,10 @@
     "inu_market_2026_12_03_18_a_crypto-strk-usd",
     "inu_auto_a297c17abb7d68",
     "inu_auto_b55148085a28ad",
-    "inu_auto_2629d8a401f442"
+    "inu_auto_2629d8a401f442",
+    "inu_auto_be6095f061eb19"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-06-01-a",
-      "post_id": "inu_auto_be6095f061eb19",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "topic_type": "regulatory_rule_change",
-      "priority": "scheduled",
-      "generated_editorial_visual": true,
-      "market_key": "",
-      "reserved_at": "2026-12-05T16:05:47.318909+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-05T16:35:47.318909+00:00",
-      "content_fingerprint": "47e263391342ef7afa2800335ec3df5a2f2795946bb6e18ebbb8140936fc5c91",
-      "event_fingerprint": "8cd1f5ab56fa6f9def6823e2f6263457c025b10e7638b74b1705037fc2b34b53"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5213,6 +5215,22 @@
       "follow_value": "次はBitcoin Core実装と開発者合意。",
       "content_fingerprint": "4a50cff5d0cbe82f7d1beeabbe0858b839d0cd0d04607a8ed5457fd6c4a5ff25",
       "event_fingerprint": "4d7062945ca7dc73c7d72aad02e1c214bf697e08183f51f15e7916b0a0c9e230"
+    },
+    {
+      "slot": "2026-12-06-01-a",
+      "post_id": "inu_auto_be6095f061eb19",
+      "tweet_id": "2129246573825572980",
+      "topic_type": "regulatory_rule_change",
+      "priority": "scheduled",
+      "generated_editorial_visual": true,
+      "market_key": "",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+      "published_at": "2026-12-04T00:00:00-05:00",
+      "posted_at": "2026-12-05T16:08:37.730217+00:00",
+      "hook": "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認",
+      "follow_value": "Nasdaqが行うRule 5101関連の是正措置と、SECの今後の取引所監督処分。",
+      "content_fingerprint": "47e263391342ef7afa2800335ec3df5a2f2795946bb6e18ebbb8140936fc5c91",
+      "event_fingerprint": "8cd1f5ab56fa6f9def6823e2f6263457c025b10e7638b74b1705037fc2b34b53"
     }
   ],
   "scheduled_checks": [
@@ -9874,10 +9892,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_be6095f061eb19",
-      "caption_hash": "db6574ebefd281410cdd4aecd134eccca488efc8a66aaaab55f2638fb98a89c0"
+      "caption_hash": "db6574ebefd281410cdd4aecd134eccca488efc8a66aaaab55f2638fb98a89c0",
+      "tweet_id": "2129246573825572980"
     }
   }
 }
