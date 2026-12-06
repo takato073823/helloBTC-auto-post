@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-05T16:05:47.318909+00:00",
-  "slot": "2026-12-06-01-a",
+  "generated_at": "2026-12-06T01:26:13.216703+00:00",
+  "slot": "2026-12-06-10-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-04T16:05:47.318909+00:00",
-    "to": "2026-12-05T16:05:47.318909+00:00"
+    "from": "2026-12-05T01:26:13.216703+00:00",
+    "to": "2026-12-06T01:26:13.216703+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認\n\nSECは2026年12月4日、Nasdaqが小型IPO申請の審査で上場規則に従わなかったとして、800万ドルの民事制裁金を含む処分を発表した。\n\n取引所の上場審査も監視対象となり、小型株の価格急変リスクが改めて焦点になる。"
+      "📈 $XLM、24時間で+12.96％"
     ],
-    "public_compact_post": "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認\n\nSECは2026年12月4日、Nasdaqが小型IPO申請の審査で上場規則に従わなかったとして、800万ドルの民事制裁金を含む処分を発表した。\n\n取引所の上場審査も監視対象となり、小型株の価格急変リスクが改めて焦点になる。"
+    "public_compact_post": "📈 $XLM、24時間で+12.96％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.1162。24時間で+12.96％の上昇。\n3日高値0.1214、安値0.0958。レンジ内80％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,22 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "regulatory_rule_change",
-    "selected_hook": "🏛️ SEC、Nasdaqに800万ドルの制裁。高リスクの小型IPO55件を全件承認",
-    "verified_facts": [
-      "SECは2026年12月4日、Nasdaqが小型IPO申請の審査で上場規則に従わなかったとして、800万ドルの民事制裁金を含む処分を発表した。",
-      "Nasdaqは2024年1月1日から2025年12月12日までに、上場直後の価格変動リスクが高いと評価した小型IPO申請55件をすべて承認し、そのうち51件が実際にIPOを完了した。"
-    ],
-    "market_or_user_impact": "高リスクと判定されたIPOが55件すべて承認され、51件が上場したという審査実態を確認できる。",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $XLM、24時間で+12.96％",
+    "verified_facts": [],
+    "market_or_user_impact": "XLMの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "Nasdaqが行うRule 5101関連の是正措置と、SECの今後の取引所監督処分。",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
-      "name": "米証券取引委員会（SEC）",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
-      "verified": true
+      "name": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-XLMUSD",
+      "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -50,8 +47,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -69,58 +66,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "⚠️Binance、量子対策に1,000万ドル",
-        "published_at": "2026-12-05T08:08:00+08:00",
-        "source_url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
-        "why_now": "公式発表から24時間以内で、取引所の保管方針と業界支援額が変わりました。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "📉米国$BTC ETF、12月3日に7.16億ドル流出",
-        "published_at": "2026-12-04T00:00:00+00:00",
-        "source_url": "https://farside.co.uk/BTC",
-        "why_now": "過去24時間に更新された公式データで、直近確認可能なETF需給が大幅な売り越しです。"
-      },
-      {
-        "topic_type": "whale_treasury",
-        "hook": "⚠️メタプラネット、公開ウォレットを停止",
-        "published_at": "2026-12-04T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/en/disclosures",
-        "why_now": "12月4日の新しいIRで、公開ウォレット情報の扱いが変わりました。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦FOMC、次回会合は12月8〜9日",
-        "published_at": "2026-12-05T00:00:00+00:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-        "why_now": "次回会合が数日後に迫り、市場が政策変更を織り込む局面です。"
-      },
-      {
-        "topic_type": "policy_household",
-        "hook": "🏦日銀、政策金利1.25％を維持",
-        "published_at": "2026-12-05T00:00:00+09:00",
-        "source_url": "https://www.boj.or.jp/en",
-        "why_now": "現在の公式ページで政策金利と次回会合日が確認できます。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Binance、量子移行を装う詐欺に警告",
-        "published_at": "2026-12-05T08:08:00+08:00",
-        "source_url": "https://www.binance.com/en/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
-        "why_now": "新しい量子対策発表と同時に、公式が具体的な詐欺手口を警告しました。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 数字・条件・決定など、読者が判断できる変化がありません",
-      "一次探索2: 根拠原文が一次資料ページ内に確認できません",
-      "一次探索3: この系統の鮮度上限を超えています",
-      "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索5: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索6: この系統の鮮度上限を超えています",
-      "再探索1: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
