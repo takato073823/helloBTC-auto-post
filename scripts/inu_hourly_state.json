@@ -2688,7 +2688,22 @@
     "inu_auto_be6095f061eb19",
     "inu_market_2026_12_06_10_a_crypto-xlm-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-07-23-a",
+      "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ZETAUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ZETA-USD",
+      "reserved_at": "2026-12-07T14:03:41.750445+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-07T14:33:41.750445+00:00",
+      "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
+      "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5715,9 +5730,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-06T04:07:30.380861+00:00",
-      "count": 73731,
-      "fastest_fee": 2
+      "checked_at": "2026-12-07T14:03:41.750445+00:00",
+      "count": 93733,
+      "fastest_fee": 5
     }
   },
   "delivery_failures": [
@@ -6998,46 +7013,9 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-06",
-    "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 4,
-      "grok_editorial": 2
-    },
-    "claims": [
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-05T16:05:47.318909+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-06T04:07:30.380861+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-06T04:07:30.380861+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-06T04:07:30.380861+00:00"
-      }
-    ]
+    "jst_date": "2026-12-07",
+    "counts": {},
+    "claims": []
   },
   "success_case_audit": {
     "2026-11-18-17-a": {
@@ -10072,6 +10050,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-07-23-a": {
+      "slot": "2026-12-07-23-a",
+      "researched_at": "2026-12-07T14:03:41.750445+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
+      "caption_hash": "dbb162940651e78c49046da2d3fce2b2cbe2bba46a4ba235346b087de7f881de"
     }
   }
 }

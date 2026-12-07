@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32555942712",
-      "started_at": "2026-08-22T06:04:04.982361+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-22-15-a",
-      "post_id": "inu_overseas_kol_2091020285679972558",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "e857c4e32a21e96938e24014ab35e1115c4325fb01e6119697bbba21e59ee19d",
-      "event_fingerprint": "68b58355e0d0855a471843a005826c1778d985532202ec498963e51825f7e949",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-22T06:04:05.134544+00:00"
-    },
-    {
       "run_id": "32557229030",
       "started_at": "2026-08-22T06:32:48.737078+00:00",
       "completed_at": "2026-08-22T06:32:59.058343+00:00",
@@ -5486,6 +5469,27 @@
         "reliability": "observed"
       },
       "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "47837305600",
+      "started_at": "2026-12-07T14:03:41.744246+00:00",
+      "completed_at": "2026-12-07T14:03:58.771374+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-07-23-a",
+      "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
+      "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
     }
   ]
 }
