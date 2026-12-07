@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T18:18:01.548966+00:00",
-  "slot": "2026-12-08-03-a",
+  "generated_at": "2026-12-07T22:06:39.143319+00:00",
+  "slot": "2026-12-08-07-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-06T18:18:01.548966+00:00",
-    "to": "2026-12-07T18:18:01.548966+00:00"
+    "from": "2026-12-06T22:06:39.143319+00:00",
+    "to": "2026-12-07T22:06:39.143319+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "📉 $ALGO、24時間で-12.92％"
+    ],
+    "public_compact_post": "📉 $ALGO、24時間で-12.92％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.1135。24時間で-12.92％の下落。\n3日高値0.1404、安値0.0883。レンジ内48％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,15 +24,15 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📉 $ALGO、24時間で-12.92％",
     "verified_facts": [],
-    "market_or_user_impact": "",
+    "market_or_user_impact": "ALGOの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
       "name": "",
-      "url": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-ALGOUSD",
       "verified": false
     },
     "corroborating_sources": [],

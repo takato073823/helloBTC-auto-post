@@ -2705,7 +2705,22 @@
     "inu_market_2026_12_06_10_a_crypto-xlm-usd",
     "inu_market_2026_12_07_23_a_crypto-zeta-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-08-07-a",
+      "post_id": "inu_market_2026_12_08_07_a_crypto-algo-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ALGOUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ALGO-USD",
+      "reserved_at": "2026-12-07T22:06:39.143319+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-07T22:36:39.143319+00:00",
+      "content_fingerprint": "534fde9856397a4c73e18655ebcdde5e8551b4416d5ac697066eee568ec4d20a",
+      "event_fingerprint": "a9990efdcb127a96b021121e5fd0811e09317dd30ea81b2358c326085d3d85b3"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5760,9 +5775,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-07T18:18:01.548966+00:00",
-      "count": 96068,
-      "fastest_fee": 6
+      "checked_at": "2026-12-07T22:06:39.143319+00:00",
+      "count": 90979,
+      "fastest_fee": 3
     }
   },
   "delivery_failures": [
@@ -10186,6 +10201,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-08-07-a": {
+      "slot": "2026-12-08-07-a",
+      "researched_at": "2026-12-07T22:06:39.143319+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_08_07_a_crypto-algo-usd",
+      "caption_hash": "6c1ca759abe087e4887e32a13e8dcb74f3d2b1e169833e3d791204379eb1617c"
     }
   }
 }
