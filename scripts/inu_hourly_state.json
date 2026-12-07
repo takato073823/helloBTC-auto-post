@@ -2518,6 +2518,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "692e2f03a44436623f0513356f65d20363c418434271bdb551efaacb6be28be4",
       "event_fingerprint": "d94a84b636edd70e4144595c61347fbfa01c6c8d430506cf33185c8ddb0692c6"
+    },
+    {
+      "slot": "2026-12-07-23-a",
+      "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
+      "tweet_id": "2129940005909143973",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ZETA-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ZETAUSD",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "posted_at": "2026-12-07T14:04:04.726182+00:00",
+      "hook": "📈 $ZETA、24時間で+75.19％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
+      "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
     }
   ],
   "posted_ids": [
@@ -2686,24 +2702,10 @@
     "inu_auto_b55148085a28ad",
     "inu_auto_2629d8a401f442",
     "inu_auto_be6095f061eb19",
-    "inu_market_2026_12_06_10_a_crypto-xlm-usd"
+    "inu_market_2026_12_06_10_a_crypto-xlm-usd",
+    "inu_market_2026_12_07_23_a_crypto-zeta-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-07-23-a",
-      "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-ZETAUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:ZETA-USD",
-      "reserved_at": "2026-12-07T14:03:41.750445+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-07T14:33:41.750445+00:00",
-      "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
-      "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5279,6 +5281,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "692e2f03a44436623f0513356f65d20363c418434271bdb551efaacb6be28be4",
       "event_fingerprint": "d94a84b636edd70e4144595c61347fbfa01c6c8d430506cf33185c8ddb0692c6"
+    },
+    {
+      "slot": "2026-12-07-23-a",
+      "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
+      "tweet_id": "2129940005909143973",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ZETA-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ZETAUSD",
+      "published_at": "2026-12-07T14:00:00+00:00",
+      "posted_at": "2026-12-07T14:04:04.726182+00:00",
+      "hook": "📈 $ZETA、24時間で+75.19％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
+      "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
     }
   ],
   "scheduled_checks": [
@@ -10076,10 +10094,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_07_23_a_crypto-zeta-usd",
-      "caption_hash": "dbb162940651e78c49046da2d3fce2b2cbe2bba46a4ba235346b087de7f881de"
+      "caption_hash": "dbb162940651e78c49046da2d3fce2b2cbe2bba46a4ba235346b087de7f881de",
+      "tweet_id": "2129940005909143973"
     }
   }
 }
