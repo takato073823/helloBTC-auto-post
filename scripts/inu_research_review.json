@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T16:03:45.998408+00:00",
-  "slot": "2026-12-08-01-a",
+  "generated_at": "2026-12-07T18:18:01.548966+00:00",
+  "slot": "2026-12-08-03-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-06T16:03:45.998408+00:00",
-    "to": "2026-12-07T16:03:45.998408+00:00"
+    "from": "2026-12-06T18:18:01.548966+00:00",
+    "to": "2026-12-07T18:18:01.548966+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -64,61 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "whale_treasury",
-        "hook": "🏦Strategy、$BTCを500枚追加",
-        "published_at": "2026-12-07T00:00:00-05:00",
-        "source_url": "https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026",
-        "why_now": "12月7日に500BTC取得と2.93億ドルの買い戻しを発表した。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Coinbase、ZetaChain移行開始",
-        "published_at": "2026-12-07T00:00:00-08:00",
-        "source_url": "https://status.coinbase.com",
-        "why_now": "12月7日に移行が始まり、旧ネットワーク送金が停止された。"
-      },
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🔐Bitcoin、量子対策案が更新",
-        "published_at": "2026-12-06T00:00:00+00:00",
-        "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0361.mediawiki",
-        "why_now": "過去24時間に関連するBIP実装議論とテスト更新が進んだ。"
-      },
-      {
-        "topic_type": "supply_event",
-        "hook": "💵USDC流通量は672億ドル",
-        "published_at": "2026-12-03T00:00:00+00:00",
-        "source_url": "https://www.circle.com/transparency",
-        "why_now": "最新の公式透明性ページで流通量と準備資産が更新されている。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦米FOMC、12月8〜9日に開催",
-        "published_at": "2026-12-08T00:00:00-05:00",
-        "source_url": "https://www.federalreserve.gov/monetarypolicy.htm",
-        "why_now": "日本時間12月8日から政策会合が始まり、$BTCの金利感応度が高まる。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "🤖Coinbase、予測市場を強化",
-        "published_at": "2026-12-07T12:20:00-05:00",
-        "source_url": "https://investor.coinbase.com/events-and-presentations/events/event-details/2026/Fireside-Chat-with-Alesia-Haas-CFO---Goldman-Sachs-2026-Financial-Services-Conference-2026-IvJKUrcNA6/default.aspx",
-        "why_now": "12月7日にCFO講演が実施され、収益多角化の進展が確認対象になった。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 403 Client Error: Forbidden for url: https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026",
-      "一次探索2: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索3: この系統の鮮度上限を超えています",
-      "一次探索4: 根拠原文が一次資料ページ内に確認できません",
-      "一次探索5: 公開日時が未来です",
-      "一次探索6: 公開日時が未来です",
-      "再探索1: 規制当局名・新ルール名・具体的な変更が不足しています",
-      "再探索2: 根拠原文が一次資料ページ内に確認できません",
-      "再探索3: この系統の鮮度上限を超えています",
-      "再探索4: 403 Client Error: Forbidden for url: https://help.coinbase.com/en/coinbase/other-topics/other/mica-cblu"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
