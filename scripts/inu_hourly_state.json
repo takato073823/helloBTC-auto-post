@@ -2534,6 +2534,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
       "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
+    },
+    {
+      "slot": "2026-12-08-07-a",
+      "post_id": "inu_market_2026_12_08_07_a_crypto-algo-usd",
+      "tweet_id": "2130061645250757096",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ALGO-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ALGOUSD",
+      "published_at": "2026-12-07T22:00:00+00:00",
+      "posted_at": "2026-12-07T22:07:25.807471+00:00",
+      "hook": "📉 $ALGO、24時間で-12.92％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "534fde9856397a4c73e18655ebcdde5e8551b4416d5ac697066eee568ec4d20a",
+      "event_fingerprint": "a9990efdcb127a96b021121e5fd0811e09317dd30ea81b2358c326085d3d85b3"
     }
   ],
   "posted_ids": [
@@ -2703,24 +2719,10 @@
     "inu_auto_2629d8a401f442",
     "inu_auto_be6095f061eb19",
     "inu_market_2026_12_06_10_a_crypto-xlm-usd",
-    "inu_market_2026_12_07_23_a_crypto-zeta-usd"
+    "inu_market_2026_12_07_23_a_crypto-zeta-usd",
+    "inu_market_2026_12_08_07_a_crypto-algo-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-08-07-a",
-      "post_id": "inu_market_2026_12_08_07_a_crypto-algo-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-ALGOUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:ALGO-USD",
-      "reserved_at": "2026-12-07T22:06:39.143319+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-07T22:36:39.143319+00:00",
-      "content_fingerprint": "534fde9856397a4c73e18655ebcdde5e8551b4416d5ac697066eee568ec4d20a",
-      "event_fingerprint": "a9990efdcb127a96b021121e5fd0811e09317dd30ea81b2358c326085d3d85b3"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5312,6 +5314,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "2fbef2b82d4419308dba19a823a500d54f0969ab17e8de3f3cb19591456df813",
       "event_fingerprint": "5d459f46dfc7df840feaadfafa81b4c68947024e07beb6b615772c779675f205"
+    },
+    {
+      "slot": "2026-12-08-07-a",
+      "post_id": "inu_market_2026_12_08_07_a_crypto-algo-usd",
+      "tweet_id": "2130061645250757096",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ALGO-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ALGOUSD",
+      "published_at": "2026-12-07T22:00:00+00:00",
+      "posted_at": "2026-12-07T22:07:25.807471+00:00",
+      "hook": "📉 $ALGO、24時間で-12.92％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "534fde9856397a4c73e18655ebcdde5e8551b4416d5ac697066eee568ec4d20a",
+      "event_fingerprint": "a9990efdcb127a96b021121e5fd0811e09317dd30ea81b2358c326085d3d85b3"
     }
   ],
   "scheduled_checks": [
@@ -10227,10 +10245,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_08_07_a_crypto-algo-usd",
-      "caption_hash": "6c1ca759abe087e4887e32a13e8dcb74f3d2b1e169833e3d791204379eb1617c"
+      "caption_hash": "6c1ca759abe087e4887e32a13e8dcb74f3d2b1e169833e3d791204379eb1617c",
+      "tweet_id": "2130061645250757096"
     }
   }
 }
