@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T08:03:43.803786+00:00",
-  "slot": "2026-12-08-17-a",
+  "generated_at": "2026-12-08T12:08:10.425200+00:00",
+  "slot": "2026-12-08-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-07T08:03:43.803786+00:00",
-    "to": "2026-12-08T08:03:43.803786+00:00"
+    "from": "2026-12-07T12:08:10.425200+00:00",
+    "to": "2026-12-08T12:08:10.425200+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦FOMC、12月8〜9日に開催\n\n米連邦準備制度は12月8〜9日にFOMCを開催する。\n政策金利と2027年見通しが暗号資産の変動要因になる。\n\n今回は決定そのものより、2027年の金利見通しが流動性期待を左右します。"
+      "⚠️Bitcoin、量子対策案で公開鍵を保護\n\nBIP-360案は、公開鍵露出を減らすP2MR出力を提案。\n草案は量子耐性署名の導入自体を含まず、研究継続を明記。\n\n脅威は現時点の侵害ではなく、移行に時間がかかる点です。"
     ],
-    "public_compact_post": "🏦FOMC、12月8〜9日に開催\n\n米連邦準備制度は12月8〜9日にFOMCを開催する。\n政策金利と2027年見通しが暗号資産の変動要因になる。\n\n今回は決定そのものより、2027年の金利見通しが流動性期待を左右します。"
+    "public_compact_post": "⚠️Bitcoin、量子対策案で公開鍵を保護\n\nBIP-360案は、公開鍵露出を減らすP2MR出力を提案。\n草案は量子耐性署名の導入自体を含まず、研究継続を明記。\n\n脅威は現時点の侵害ではなく、移行に時間がかかる点です。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,101 +24,108 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "macro_event",
-    "selected_hook": "🏦FOMC、12月8〜9日に開催",
+    "selected_topic": "onchain",
+    "selected_hook": "⚠️Bitcoin、量子対策案で公開鍵を保護",
     "verified_facts": [
-      "米連邦準備制度は12月8〜9日にFOMCを開催する。",
-      "政策金利と2027年見通しが暗号資産の変動要因になる。"
+      "BIP-360案は、公開鍵露出を減らすP2MR出力を提案。",
+      "草案は量子耐性署名の導入自体を含まず、研究継続を明記。"
     ],
-    "market_or_user_impact": "金利見通しが$BTCの流動性評価を変える可能性があります。",
+    "market_or_user_impact": "既存アドレスの公開鍵露出が将来の移行課題になる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は政策金利と2027年ドットを確認します。",
+    "next_watch": "BIPの提案状態と署名方式の次回更新を確認。",
     "primary_source": {
-      "name": "Federal Reserve",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm?fresh=20261120",
+      "name": "Bitcoin BIPs",
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
       "verified": true
     },
-    "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "corroborating_sources": [
+      {
+        "title": "",
+        "url": "https://help.coinbase.com/en/coinbase/privacy-and-security/other/post-quantum-cryptography"
+      }
+    ],
+    "x_discovery_signal_count": 26,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 1,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
+        "signal_count": 25,
         "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 4,
+          "used": 5,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 3,
+          "used": 4,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 7,
+          "used": 8,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "中国11月貿易黒字1175.39億ドル、予想下回る",
+          "url": "https://x.com/WatcherGuru/status/2130131237335707766",
+          "published": "2026-12-08T02:43:57+00:00"
+        }
+      ]
     },
     "candidate_shortlist": [
       {
-        "topic_type": "institutional_flow",
-        "hook": "🏦Strategy、$BTCを500枚追加",
-        "published_at": "2026-12-07T00:00:00-05:00",
-        "source_url": "https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026",
-        "why_now": "12月7日の取得で、過去24時間の企業需要を具体的に確認できます。"
+        "topic_type": "breaking_news",
+        "hook": "⚠️Coinbase、量子対策に100万ドル",
+        "published_at": "2026-12-07T00:00:00+00:00",
+        "source_url": "https://www.coinbase.com/blog/coinbase-donates-1-million-to-localhost-research-to-help-prepare-bitcoin-for-quantum-computing",
+        "why_now": "量子計算対策への具体的な資金投入が確認されたため。"
       },
       {
-        "topic_type": "developing_story",
-        "hook": "⚠️Coinbase、量子攻撃は未確認",
+        "topic_type": "onchain",
+        "hook": "⚠️Bitcoin、量子対策案で公開鍵を保護",
         "published_at": "2026-12-08T00:00:00+00:00",
-        "source_url": "https://help.coinbase.com/en/coinbase/privacy-and-security/other/post-quantum-cryptography",
-        "why_now": "量子暗号を巡る懸念が広がる中、取引所が顧客対応を明確化しました。"
-      },
-      {
-        "topic_type": "supply_event",
-        "hook": "⚠️Ethereum、BN254を危険扱い",
-        "published_at": "2026-12-06T00:00:00+00:00",
-        "source_url": "https://blog.ethereum.org/en/2026/12/06/bn254-security-warning",
-        "why_now": "主要プロトコルの暗号基盤に具体的な安全性警告が出ています。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦FOMC、12月8〜9日に開催",
-        "published_at": "2026-12-08T00:00:00-05:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm?fresh=20261120",
-        "why_now": "会合が12月8日に始まり、結果と見通しが近く公表されます。"
+        "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+        "why_now": "公式BIP草案の更新で、移行議論の具体策が増えたため。"
       },
       {
         "topic_type": "institutional_custody",
-        "hook": "🛡️Binance、量子対策に1000万ドル",
-        "published_at": "2026-12-05T08:08:00+00:00",
-        "source_url": "https://www.binance.com/en-NG/support/announcement/detail/b22b2ee7892c40daa7033f7c9298955a",
-        "why_now": "量子懸念を受け、最大級取引所が資金とウォレット運用を具体化しました。"
+        "hook": "🏦Coinbase、顧客資産は安全と説明",
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "source_url": "https://help.coinbase.com/en/coinbase/privacy-and-security/other/post-quantum-cryptography",
+        "why_now": "量子脅威の話題が続く中、取引所の公式リスク説明が更新確認できるため。"
       },
       {
-        "topic_type": "adoption_kpi",
-        "hook": "🤖Coinbase、AI暗号研究を継続",
-        "published_at": "2026-11-28T00:00:00+00:00",
-        "source_url": "https://www.coinbase.com/en-ca/blog/ai-and-cryptography-what-we-know-and-how-we-protect-client-assets",
-        "why_now": "AI研究と暗号安全性を巡る議論が続く中、企業の具体的な準備策が確認できます。"
+        "topic_type": "policy_household",
+        "hook": "🏦日銀、短期金利1.25％を維持",
+        "published_at": "2026-12-08T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en",
+        "why_now": "日銀公式データが12月8日時点の金利水準を掲載しているため。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦FRB、12月8日に金融政策を協議",
+        "published_at": "2026-12-02T00:00:00+00:00",
+        "source_url": "https://www.federalreserve.gov/aboutthefed/boardmeetings/20261208closed.htm",
+        "why_now": "米金融政策を巡る当日会合の公式予定が確認できるため。"
       }
     ],
     "rejected_reasons": [
-      "トレンド優先探索1: この系統の鮮度上限を超えています",
-      "トレンド優先探索2: この系統の鮮度上限を超えています",
-      "トレンド優先探索3: 403 Client Error: Forbidden for url: https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026",
-      "トレンド優先探索4: この系統の鮮度上限を超えています",
-      "トレンド優先探索5: この系統の鮮度上限を超えています"
+      "一次探索1: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/coinbase-donates-1-million-to-localhost-research-to-help-prepare-bitcoin-for-quantum-computing"
     ]
   }
 }
