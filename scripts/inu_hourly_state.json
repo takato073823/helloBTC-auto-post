@@ -5905,13 +5905,19 @@
       "checked_at": "2026-12-08T04:03:43.704185+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-12-09-01-a",
+      "checked_at": "2026-12-08T16:16:10.180939+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-08T14:13:04.683116+00:00",
-      "count": 84732,
+      "checked_at": "2026-12-08T16:16:10.180939+00:00",
+      "count": 86285,
       "fastest_fee": 3
     }
   },
@@ -7193,80 +7199,28 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-08",
+    "jst_date": "2026-12-09",
     "counts": {
-      "grok_x_search": 5,
-      "openai_web_search": 8,
-      "grok_editorial": 4
+      "grok_x_search": 1,
+      "openai_web_search": 2,
+      "grok_editorial": 1
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2026-12-07T16:03:45.998408+00:00"
+        "claimed_at": "2026-12-08T16:16:10.180939+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-07T16:03:45.998408+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-07T16:03:45.998408+00:00"
+        "claimed_at": "2026-12-08T16:16:10.180939+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-07T16:03:45.998408+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-08T00:07:07.116196+00:00"
+        "claimed_at": "2026-12-08T16:16:10.180939+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-08T00:07:07.116196+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-08T00:07:07.116196+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-08T00:07:07.116196+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-08T04:03:43.704185+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-08T04:03:43.704185+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-08T04:03:43.704185+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-08T08:03:43.803786+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-08T08:03:43.803786+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-08T08:03:43.803786+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-08T12:08:10.425200+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-08T12:08:10.425200+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-08T12:08:10.425200+00:00"
+        "claimed_at": "2026-12-08T16:16:10.180939+00:00"
       }
     ]
   },
@@ -10593,6 +10547,33 @@
       "post_id": "inu_market_2026_12_08_23_a_crypto-aave-usd",
       "caption_hash": "042977c659818dd4fd38731dbf41a5dc0237ddfde6a21b1568f83c82752bdf8d",
       "tweet_id": "2130304804190605654"
+    },
+    "2026-12-09-01-a": {
+      "slot": "2026-12-09-01-a",
+      "researched_at": "2026-12-08T16:16:10.180939+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
     }
   }
 }
