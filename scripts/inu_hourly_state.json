@@ -2582,6 +2582,22 @@
       "follow_value": "BIPの提案状態と署名方式の次回更新を確認。",
       "content_fingerprint": "4f7317691473479ac21f57377a1579568b6dc3e4fc3161c9920c0f4475fc1888",
       "event_fingerprint": "c031a087847c7338cf15bd245095b7ff46418e28852b676c9e43c415cc1428fb"
+    },
+    {
+      "slot": "2026-12-08-23-a",
+      "post_id": "inu_market_2026_12_08_23_a_crypto-aave-usd",
+      "tweet_id": "2130304804190605654",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:AAVE-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-AAVEUSD",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "posted_at": "2026-12-08T14:13:39.442857+00:00",
+      "hook": "📈 $AAVE、24時間で+10.44％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "42318cdcdb32d773c06b6e105843b0b924b186c440140f4bf103db0bc013628d",
+      "event_fingerprint": "ab2b90b28639b419efefbcb39d94ddabadf8f90367d80af40eeff0903b5908f5"
     }
   ],
   "posted_ids": [
@@ -2754,24 +2770,10 @@
     "inu_market_2026_12_07_23_a_crypto-zeta-usd",
     "inu_market_2026_12_08_07_a_crypto-algo-usd",
     "inu_auto_c6669b2e1e7e1b",
-    "inu_auto_7e0c61dab76736"
+    "inu_auto_7e0c61dab76736",
+    "inu_market_2026_12_08_23_a_crypto-aave-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-08-23-a",
-      "post_id": "inu_market_2026_12_08_23_a_crypto-aave-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-AAVEUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:AAVE-USD",
-      "reserved_at": "2026-12-08T14:13:04.683116+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-08T14:43:04.683116+00:00",
-      "content_fingerprint": "42318cdcdb32d773c06b6e105843b0b924b186c440140f4bf103db0bc013628d",
-      "event_fingerprint": "ab2b90b28639b419efefbcb39d94ddabadf8f90367d80af40eeff0903b5908f5"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5411,6 +5413,22 @@
       "follow_value": "BIPの提案状態と署名方式の次回更新を確認。",
       "content_fingerprint": "4f7317691473479ac21f57377a1579568b6dc3e4fc3161c9920c0f4475fc1888",
       "event_fingerprint": "c031a087847c7338cf15bd245095b7ff46418e28852b676c9e43c415cc1428fb"
+    },
+    {
+      "slot": "2026-12-08-23-a",
+      "post_id": "inu_market_2026_12_08_23_a_crypto-aave-usd",
+      "tweet_id": "2130304804190605654",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:AAVE-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-AAVEUSD",
+      "published_at": "2026-12-08T14:00:00+00:00",
+      "posted_at": "2026-12-08T14:13:39.442857+00:00",
+      "hook": "📈 $AAVE、24時間で+10.44％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "42318cdcdb32d773c06b6e105843b0b924b186c440140f4bf103db0bc013628d",
+      "event_fingerprint": "ab2b90b28639b419efefbcb39d94ddabadf8f90367d80af40eeff0903b5908f5"
     }
   ],
   "scheduled_checks": [
@@ -10570,10 +10588,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_08_23_a_crypto-aave-usd",
-      "caption_hash": "042977c659818dd4fd38731dbf41a5dc0237ddfde6a21b1568f83c82752bdf8d"
+      "caption_hash": "042977c659818dd4fd38731dbf41a5dc0237ddfde6a21b1568f83c82752bdf8d",
+      "tweet_id": "2130304804190605654"
     }
   }
 }
