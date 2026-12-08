@@ -2550,6 +2550,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "534fde9856397a4c73e18655ebcdde5e8551b4416d5ac697066eee568ec4d20a",
       "event_fingerprint": "a9990efdcb127a96b021121e5fd0811e09317dd30ea81b2358c326085d3d85b3"
+    },
+    {
+      "slot": "2026-12-08-17-a",
+      "post_id": "inu_auto_c6669b2e1e7e1b",
+      "tweet_id": "2130212093773369651",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm?fresh=20261120",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "posted_at": "2026-12-08T08:05:15.444589+00:00",
+      "hook": "🏦FOMC、12月8〜9日に開催",
+      "follow_value": "次は政策金利と2027年ドットを確認します。",
+      "content_fingerprint": "e24409519b14289066b42da4a70462103844aa84aae3203ac06f8f4a89ccfe4e",
+      "event_fingerprint": "8a20c495a8549c5cbc9f9a35cef56628bf5abf24dbf90a865fee51092bd2ee01"
     }
   ],
   "posted_ids": [
@@ -2720,24 +2736,10 @@
     "inu_auto_be6095f061eb19",
     "inu_market_2026_12_06_10_a_crypto-xlm-usd",
     "inu_market_2026_12_07_23_a_crypto-zeta-usd",
-    "inu_market_2026_12_08_07_a_crypto-algo-usd"
+    "inu_market_2026_12_08_07_a_crypto-algo-usd",
+    "inu_auto_c6669b2e1e7e1b"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-08-17-a",
-      "post_id": "inu_auto_c6669b2e1e7e1b",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm?fresh=20261120",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-08T08:03:43.803786+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-08T08:33:43.803786+00:00",
-      "content_fingerprint": "e24409519b14289066b42da4a70462103844aa84aae3203ac06f8f4a89ccfe4e",
-      "event_fingerprint": "8a20c495a8549c5cbc9f9a35cef56628bf5abf24dbf90a865fee51092bd2ee01"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5345,6 +5347,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "534fde9856397a4c73e18655ebcdde5e8551b4416d5ac697066eee568ec4d20a",
       "event_fingerprint": "a9990efdcb127a96b021121e5fd0811e09317dd30ea81b2358c326085d3d85b3"
+    },
+    {
+      "slot": "2026-12-08-17-a",
+      "post_id": "inu_auto_c6669b2e1e7e1b",
+      "tweet_id": "2130212093773369651",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm?fresh=20261120",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "posted_at": "2026-12-08T08:05:15.444589+00:00",
+      "hook": "🏦FOMC、12月8〜9日に開催",
+      "follow_value": "次は政策金利と2027年ドットを確認します。",
+      "content_fingerprint": "e24409519b14289066b42da4a70462103844aa84aae3203ac06f8f4a89ccfe4e",
+      "event_fingerprint": "8a20c495a8549c5cbc9f9a35cef56628bf5abf24dbf90a865fee51092bd2ee01"
     }
   ],
   "scheduled_checks": [
@@ -10430,10 +10448,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_c6669b2e1e7e1b",
-      "caption_hash": "d783d17659c3fb3235da34a288864f56623785ea6dcb7edc7c74be8b8da4092d"
+      "caption_hash": "d783d17659c3fb3235da34a288864f56623785ea6dcb7edc7c74be8b8da4092d",
+      "tweet_id": "2130212093773369651"
     }
   }
 }
