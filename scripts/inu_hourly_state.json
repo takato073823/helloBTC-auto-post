@@ -2566,6 +2566,22 @@
       "follow_value": "次は政策金利と2027年ドットを確認します。",
       "content_fingerprint": "e24409519b14289066b42da4a70462103844aa84aae3203ac06f8f4a89ccfe4e",
       "event_fingerprint": "8a20c495a8549c5cbc9f9a35cef56628bf5abf24dbf90a865fee51092bd2ee01"
+    },
+    {
+      "slot": "2026-12-08-21-a",
+      "post_id": "inu_auto_7e0c61dab76736",
+      "tweet_id": "2130273571163541862",
+      "topic_type": "onchain",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "posted_at": "2026-12-08T12:09:32.897591+00:00",
+      "hook": "⚠️Bitcoin、量子対策案で公開鍵を保護",
+      "follow_value": "BIPの提案状態と署名方式の次回更新を確認。",
+      "content_fingerprint": "4f7317691473479ac21f57377a1579568b6dc3e4fc3161c9920c0f4475fc1888",
+      "event_fingerprint": "c031a087847c7338cf15bd245095b7ff46418e28852b676c9e43c415cc1428fb"
     }
   ],
   "posted_ids": [
@@ -2737,24 +2753,10 @@
     "inu_market_2026_12_06_10_a_crypto-xlm-usd",
     "inu_market_2026_12_07_23_a_crypto-zeta-usd",
     "inu_market_2026_12_08_07_a_crypto-algo-usd",
-    "inu_auto_c6669b2e1e7e1b"
+    "inu_auto_c6669b2e1e7e1b",
+    "inu_auto_7e0c61dab76736"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-08-21-a",
-      "post_id": "inu_auto_7e0c61dab76736",
-      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
-      "topic_type": "onchain",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-08T12:08:10.425200+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-08T12:38:10.425200+00:00",
-      "content_fingerprint": "4f7317691473479ac21f57377a1579568b6dc3e4fc3161c9920c0f4475fc1888",
-      "event_fingerprint": "c031a087847c7338cf15bd245095b7ff46418e28852b676c9e43c415cc1428fb"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5378,6 +5380,22 @@
       "follow_value": "次は政策金利と2027年ドットを確認します。",
       "content_fingerprint": "e24409519b14289066b42da4a70462103844aa84aae3203ac06f8f4a89ccfe4e",
       "event_fingerprint": "8a20c495a8549c5cbc9f9a35cef56628bf5abf24dbf90a865fee51092bd2ee01"
+    },
+    {
+      "slot": "2026-12-08-21-a",
+      "post_id": "inu_auto_7e0c61dab76736",
+      "tweet_id": "2130273571163541862",
+      "topic_type": "onchain",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "posted_at": "2026-12-08T12:09:32.897591+00:00",
+      "hook": "⚠️Bitcoin、量子対策案で公開鍵を保護",
+      "follow_value": "BIPの提案状態と署名方式の次回更新を確認。",
+      "content_fingerprint": "4f7317691473479ac21f57377a1579568b6dc3e4fc3161c9920c0f4475fc1888",
+      "event_fingerprint": "c031a087847c7338cf15bd245095b7ff46418e28852b676c9e43c415cc1428fb"
     }
   ],
   "scheduled_checks": [
@@ -10506,10 +10524,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_auto_7e0c61dab76736",
-      "caption_hash": "7f2426d85bee9cde5447ce673da75be9af057cc1cfd42527e34a192601914545"
+      "caption_hash": "7f2426d85bee9cde5447ce673da75be9af057cc1cfd42527e34a192601914545",
+      "tweet_id": "2130273571163541862"
     }
   }
 }
