@@ -2614,6 +2614,22 @@
       "follow_value": "Federal Register掲載後の60日間の意見募集と、SECが最終ルールを採択するかを追う。",
       "content_fingerprint": "576f65c466eb5e48a521bc20a2c1b885e529d38cf5746320ca2cb0943a21dffa",
       "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928"
+    },
+    {
+      "slot": "2026-12-10-01-a",
+      "post_id": "inu_auto_5de0fa0e13ff98",
+      "tweet_id": "2130695527918432412",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "posted_at": "2026-12-09T16:06:15.216301+00:00",
+      "hook": "🏦日銀、短期金融市場の機能改善を確認",
+      "follow_value": "次回の短期金融市場調査と、無担保コール・レポ取引残高の変化を追う。",
+      "content_fingerprint": "cce045534017521ea07d59d344d4925f8acc230e7af9c90a82a1f63f83c25b1a",
+      "event_fingerprint": "78d3f2f99c7766c53ace510defdbc29c2e62bcc2db9ef209af43d2a8c6a0801b"
     }
   ],
   "posted_ids": [
@@ -2788,24 +2804,10 @@
     "inu_auto_c6669b2e1e7e1b",
     "inu_auto_7e0c61dab76736",
     "inu_market_2026_12_08_23_a_crypto-aave-usd",
-    "inu_auto_3e7e146119944a"
+    "inu_auto_3e7e146119944a",
+    "inu_auto_5de0fa0e13ff98"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-10-01-a",
-      "post_id": "inu_auto_5de0fa0e13ff98",
-      "source_url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-09T16:04:11.845056+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-09T16:34:11.845056+00:00",
-      "content_fingerprint": "cce045534017521ea07d59d344d4925f8acc230e7af9c90a82a1f63f83c25b1a",
-      "event_fingerprint": "78d3f2f99c7766c53ace510defdbc29c2e62bcc2db9ef209af43d2a8c6a0801b"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5477,6 +5479,22 @@
       "follow_value": "Federal Register掲載後の60日間の意見募集と、SECが最終ルールを採択するかを追う。",
       "content_fingerprint": "576f65c466eb5e48a521bc20a2c1b885e529d38cf5746320ca2cb0943a21dffa",
       "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928"
+    },
+    {
+      "slot": "2026-12-10-01-a",
+      "post_id": "inu_auto_5de0fa0e13ff98",
+      "tweet_id": "2130695527918432412",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "published_at": "2026-12-09T00:00:00+09:00",
+      "posted_at": "2026-12-09T16:06:15.216301+00:00",
+      "hook": "🏦日銀、短期金融市場の機能改善を確認",
+      "follow_value": "次回の短期金融市場調査と、無担保コール・レポ取引残高の変化を追う。",
+      "content_fingerprint": "cce045534017521ea07d59d344d4925f8acc230e7af9c90a82a1f63f83c25b1a",
+      "event_fingerprint": "78d3f2f99c7766c53ace510defdbc29c2e62bcc2db9ef209af43d2a8c6a0801b"
     }
   ],
   "scheduled_checks": [
@@ -10718,10 +10736,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_5de0fa0e13ff98",
-      "caption_hash": "aafbc48fad0aab66baab1f06c17544733c75dc930f6d47d99f5a0d0b2648150a"
+      "caption_hash": "aafbc48fad0aab66baab1f06c17544733c75dc930f6d47d99f5a0d0b2648150a",
+      "tweet_id": "2130695527918432412"
     }
   }
 }
