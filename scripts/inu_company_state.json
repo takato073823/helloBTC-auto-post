@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32574224973",
-      "started_at": "2026-08-22T12:54:44.419105+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-22-21-a",
-      "post_id": "inu_overseas_kol_2091126494428811315",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "e4a1ce2a669c2d616c5584a8eae94d8cbb7b070a4cedc770329021ef0a447f04",
-      "event_fingerprint": "acdbad67e9ac0f34e3ffe9986d22646a118c9ac0c127afaf075d3c73908ecdf0",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-22T12:54:44.613504+00:00"
-    },
-    {
       "run_id": "32577557912",
       "started_at": "2026-08-22T14:03:39.672278+00:00",
       "completed_at": "2026-08-22T14:03:53.655754+00:00",
@@ -5450,6 +5433,27 @@
         "reliability": "observed"
       },
       "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "48344059783",
+      "started_at": "2026-12-09T16:04:11.839034+00:00",
+      "completed_at": "2026-12-09T16:06:09.116946+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-10-01-a",
+      "post_id": "inu_auto_5de0fa0e13ff98",
+      "topic_type": "macro_event",
+      "content_fingerprint": "cce045534017521ea07d59d344d4925f8acc230e7af9c90a82a1f63f83c25b1a",
+      "event_fingerprint": "78d3f2f99c7766c53ace510defdbc29c2e62bcc2db9ef209af43d2a8c6a0801b"
     }
   ]
 }
