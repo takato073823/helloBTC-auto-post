@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32574224973",
-      "started_at": "2026-08-22T12:54:11.529312+00:00",
-      "completed_at": "2026-08-22T12:54:38.917840+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-22-21-a",
-      "post_id": "inu_overseas_kol_2091126494428811315",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "e4a1ce2a669c2d616c5584a8eae94d8cbb7b070a4cedc770329021ef0a447f04",
-      "event_fingerprint": "acdbad67e9ac0f34e3ffe9986d22646a118c9ac0c127afaf075d3c73908ecdf0"
-    },
-    {
-      "run_id": "32574224973",
       "started_at": "2026-08-22T12:54:44.419105+00:00",
       "mode": "publish",
       "departments": {
@@ -5455,6 +5434,22 @@
       "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928",
       "status": "published",
       "completed_at": "2026-12-09T00:08:54.135674+00:00"
+    },
+    {
+      "run_id": "48196674668",
+      "started_at": "2026-12-09T00:31:24.098832+00:00",
+      "completed_at": "2026-12-09T00:31:24.107843+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
     }
   ]
 }
