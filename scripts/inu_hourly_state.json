@@ -2598,6 +2598,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "42318cdcdb32d773c06b6e105843b0b924b186c440140f4bf103db0bc013628d",
       "event_fingerprint": "ab2b90b28639b419efefbcb39d94ddabadf8f90367d80af40eeff0903b5908f5"
+    },
+    {
+      "slot": "2026-12-09-09-a",
+      "post_id": "inu_auto_3e7e146119944a",
+      "tweet_id": "2130454602550280364",
+      "topic_type": "regulatory_rule_change",
+      "priority": "scheduled",
+      "generated_editorial_visual": true,
+      "market_key": "",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "posted_at": "2026-12-09T00:08:54.118690+00:00",
+      "hook": "🏛️ SEC、暗号資産を扱う証券会社の顧客保護ルールを提案",
+      "follow_value": "Federal Register掲載後の60日間の意見募集と、SECが最終ルールを採択するかを追う。",
+      "content_fingerprint": "576f65c466eb5e48a521bc20a2c1b885e529d38cf5746320ca2cb0943a21dffa",
+      "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928"
     }
   ],
   "posted_ids": [
@@ -2771,24 +2787,10 @@
     "inu_market_2026_12_08_07_a_crypto-algo-usd",
     "inu_auto_c6669b2e1e7e1b",
     "inu_auto_7e0c61dab76736",
-    "inu_market_2026_12_08_23_a_crypto-aave-usd"
+    "inu_market_2026_12_08_23_a_crypto-aave-usd",
+    "inu_auto_3e7e146119944a"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-09-09-a",
-      "post_id": "inu_auto_3e7e146119944a",
-      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-      "topic_type": "regulatory_rule_change",
-      "priority": "scheduled",
-      "generated_editorial_visual": true,
-      "market_key": "",
-      "reserved_at": "2026-12-09T00:05:49.668997+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-09T00:35:49.668997+00:00",
-      "content_fingerprint": "576f65c466eb5e48a521bc20a2c1b885e529d38cf5746320ca2cb0943a21dffa",
-      "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5444,6 +5446,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "42318cdcdb32d773c06b6e105843b0b924b186c440140f4bf103db0bc013628d",
       "event_fingerprint": "ab2b90b28639b419efefbcb39d94ddabadf8f90367d80af40eeff0903b5908f5"
+    },
+    {
+      "slot": "2026-12-09-09-a",
+      "post_id": "inu_auto_3e7e146119944a",
+      "tweet_id": "2130454602550280364",
+      "topic_type": "regulatory_rule_change",
+      "priority": "scheduled",
+      "generated_editorial_visual": true,
+      "market_key": "",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "published_at": "2026-12-08T00:00:00-05:00",
+      "posted_at": "2026-12-09T00:08:54.118690+00:00",
+      "hook": "🏛️ SEC、暗号資産を扱う証券会社の顧客保護ルールを提案",
+      "follow_value": "Federal Register掲載後の60日間の意見募集と、SECが最終ルールを採択するかを追う。",
+      "content_fingerprint": "576f65c466eb5e48a521bc20a2c1b885e529d38cf5746320ca2cb0943a21dffa",
+      "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928"
     }
   ],
   "scheduled_checks": [
@@ -10678,10 +10696,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_3e7e146119944a",
-      "caption_hash": "00560c5586aede582b32cb4dc880838d40037b59365d01c6ae28d562f02e1eab"
+      "caption_hash": "00560c5586aede582b32cb4dc880838d40037b59365d01c6ae28d562f02e1eab",
+      "tweet_id": "2130454602550280364"
     }
   }
 }
