@@ -2773,7 +2773,22 @@
     "inu_auto_7e0c61dab76736",
     "inu_market_2026_12_08_23_a_crypto-aave-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-09-09-a",
+      "post_id": "inu_auto_3e7e146119944a",
+      "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "topic_type": "regulatory_rule_change",
+      "priority": "scheduled",
+      "generated_editorial_visual": true,
+      "market_key": "",
+      "reserved_at": "2026-12-09T00:05:49.668997+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-09T00:35:49.668997+00:00",
+      "content_fingerprint": "576f65c466eb5e48a521bc20a2c1b885e529d38cf5746320ca2cb0943a21dffa",
+      "event_fingerprint": "1b74476c8f0ac8567080a1d27c9f175142b048bd484168dcac5f248973f82928"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5928,9 +5943,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-08T18:18:02.241085+00:00",
-      "count": 85980,
-      "fastest_fee": 3
+      "checked_at": "2026-12-09T00:05:49.668997+00:00",
+      "count": 80031,
+      "fastest_fee": 6
     }
   },
   "delivery_failures": [
@@ -7213,9 +7228,9 @@
   "api_usage": {
     "jst_date": "2026-12-09",
     "counts": {
-      "grok_x_search": 1,
-      "openai_web_search": 2,
-      "grok_editorial": 1
+      "grok_x_search": 2,
+      "openai_web_search": 4,
+      "grok_editorial": 4
     },
     "claims": [
       {
@@ -7233,6 +7248,30 @@
       {
         "action": "openai_web_search",
         "claimed_at": "2026-12-08T16:16:10.180939+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-09T00:05:49.668997+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-09T00:05:49.668997+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-09T00:05:49.668997+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-09T00:05:49.668997+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-09T00:05:49.668997+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-09T00:05:49.668997+00:00"
       }
     ]
   },
@@ -10613,6 +10652,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-09-09-a": {
+      "slot": "2026-12-09-09-a",
+      "researched_at": "2026-12-09T00:05:49.668997+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
+      "post_id": "inu_auto_3e7e146119944a",
+      "caption_hash": "00560c5586aede582b32cb4dc880838d40037b59365d01c6ae28d562f02e1eab"
     }
   }
 }

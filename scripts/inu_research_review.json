@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T18:18:02.241085+00:00",
-  "slot": "2026-12-09-03-a",
+  "generated_at": "2026-12-09T00:05:49.668997+00:00",
+  "slot": "2026-12-09-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-07T18:18:02.241085+00:00",
-    "to": "2026-12-08T18:18:02.241085+00:00"
+    "from": "2026-12-08T00:05:49.668997+00:00",
+    "to": "2026-12-09T00:05:49.668997+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "🏛️ SEC、暗号資産を扱う証券会社の顧客保護ルールを提案\n\nSECは2026年12月8日、トークン化証券と非証券暗号資産に金融責任ルールを適用する改正案を公表した。\n\n暗号資産を証券会社の管理下で扱う際の顧客保護基準が具体化し、参入条件の見通しが変わる。"
+    ],
+    "public_compact_post": "🏛️ SEC、暗号資産を扱う証券会社の顧客保護ルールを提案\n\nSECは2026年12月8日、トークン化証券と非証券暗号資産に金融責任ルールを適用する改正案を公表した。\n\n暗号資産を証券会社の管理下で扱う際の顧客保護基準が具体化し、参入条件の見通しが変わる。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,49 +24,113 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "regulatory_rule_change",
+    "selected_hook": "🏛️ SEC、暗号資産を扱う証券会社の顧客保護ルールを提案",
+    "verified_facts": [
+      "SECは2026年12月8日、トークン化証券と非証券暗号資産に金融責任ルールを適用する改正案を公表した。",
+      "改正案は、純資本、顧客資産保護、帳簿・記録、報告、通知、証券カウントを対象にする。非証券暗号資産の顧客保護に特化した新ルールも設ける。公開コメント期間はFederal Register掲載後60日間。"
+    ],
+    "market_or_user_impact": "暗号資産を証券会社が保管・取引する際、顧客資産の分別管理や報告基準がどう変わるかを早く把握できる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "Federal Register掲載後の60日間の意見募集と、SECが最終ルールを採択するかを追う。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "U.S. Securities and Exchange Commission",
+      "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+      "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 26,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 2,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 4,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 4,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "GameStopが全Bitcoin保有を売却、$150M超の損失",
+          "url": "https://x.com/WatcherGuru/status/2130445945179418941",
+          "published": "2026-12-08T23:34:29+00:00"
+        },
+        {
+          "title": "Bank of EnglandとFCAがUSDC/EURCのトークン証券決済テストを承認",
+          "url": "https://x.com/WatcherGuru/status/2130392357745185093",
+          "published": "2026-12-08T20:01:33+00:00"
+        }
+      ]
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "⚠️SEC、暗号資産カストディを明確化",
+        "published_at": "2026-12-08T00:00:00-05:00",
+        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+        "why_now": "2026年12月8日にSECが新ルール案を公表し、顧客保護と保管要件が具体化したため。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦Strategy、$BTCを500枚追加",
+        "published_at": "2026-12-07T00:00:00-05:00",
+        "source_url": "https://www.strategy.com/press/strategy-acquires-500-btc-and-repurchases-293-million-of-strc_12-07-2026",
+        "why_now": "過去24時間内に企業の$BTC取得と資本政策が同時に更新されたため。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "⚠️Microsoft、AI暗号解読に規制提言",
+        "published_at": "2026-12-08T00:00:00-08:00",
+        "source_url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait",
+        "why_now": "12月8日の公式ブログでAIと暗号解読リスクへの政策提言が公開されたため。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦FOMC、12月8〜9日に開催",
+        "published_at": "2026-12-09T00:00:00-05:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+        "why_now": "日本時間12月9日夜にFOMC会見を控え、暗号資産の流動性条件が変わる可能性があるため。"
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🏦Strategy、保有$BTCは853,000枚",
+        "published_at": "2026-12-07T23:27:00-05:00",
+        "source_url": "https://www.strategy.com",
+        "why_now": "公式ダッシュボードが12月7日夜時点の保有残高を更新しているため。"
+      },
+      {
+        "topic_type": "breaking_news",
+        "hook": "⚠️Bitcoin Coreにノード停止脆弱性",
+        "published_at": "2026-11-20T00:00:00+00:00",
+        "source_url": "https://bitcoincore.org/en/2026/11/20/disclose-orphan-inv-stall",
+        "why_now": "公式開示で影響版と修正版が明示され、運用者の更新判断に直結するため。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: 継続フォロー価値が公式発表の紹介だけになっています",
+      "一次探索2: 公開日時が未来です",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 数字・条件・決定など、読者が判断できる変化がありません",
+      "一次探索5: 403 Client Error: Forbidden for url: https://www.strategy.com/",
+      "一次探索6: この系統の鮮度上限を超えています"
+    ]
   }
 }
