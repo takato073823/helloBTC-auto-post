@@ -2824,7 +2824,22 @@
     "inu_auto_5de0fa0e13ff98",
     "inu_auto_44e199bd37b216"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-10-23-a",
+      "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-FIGHTUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:FIGHT-USD",
+      "reserved_at": "2026-12-10T14:14:09.669398+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-10T14:44:09.669398+00:00",
+      "content_fingerprint": "e78edb1bf2cdd22f5a0c8f7e46d58ebea5c83b4929238e4afad35900ce45e57c",
+      "event_fingerprint": "0fac45d3315ffde19cb14030853497c7760ccd30e48297e6e956d52fa11570fd"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6027,9 +6042,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-10T00:03:43.355289+00:00",
-      "count": 83446,
-      "fastest_fee": 2
+      "checked_at": "2026-12-10T14:14:09.669398+00:00",
+      "count": 84656,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -10821,6 +10836,36 @@
       "post_id": "inu_auto_44e199bd37b216",
       "caption_hash": "f56a21d05453bba40a870e94f4b2839ed458cbe0f01dbb9aed466422dcc2e9bb",
       "tweet_id": "2130816213697823199"
+    },
+    "2026-12-10-23-a": {
+      "slot": "2026-12-10-23-a",
+      "researched_at": "2026-12-10T14:14:09.669398+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
+      "caption_hash": "baa91163642a6b5fea6cc5f0e967c9b53a12864a3985b9261687a1acfdc091c1"
     }
   }
 }
