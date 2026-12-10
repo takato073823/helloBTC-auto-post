@@ -2646,6 +2646,22 @@
       "follow_value": "次回は金利先物と次回FOMC前のインフレ指標がこの見通しに追随するか確認する。",
       "content_fingerprint": "9974234c565b2bfdde60c3fa2d8541d77206b6d8c219a726f8fa839e9bb68557",
       "event_fingerprint": "6a7db40b20641d621aa0d81a61634927152dff778563a1aa9e4f72abecf6c688"
+    },
+    {
+      "slot": "2026-12-10-23-a",
+      "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
+      "tweet_id": "2131029791210193268",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:FIGHT-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-FIGHTUSD",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "posted_at": "2026-12-10T14:14:29.813932+00:00",
+      "hook": "📈 $FIGHT、24時間で+14.20％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "e78edb1bf2cdd22f5a0c8f7e46d58ebea5c83b4929238e4afad35900ce45e57c",
+      "event_fingerprint": "0fac45d3315ffde19cb14030853497c7760ccd30e48297e6e956d52fa11570fd"
     }
   ],
   "posted_ids": [
@@ -2822,24 +2838,10 @@
     "inu_market_2026_12_08_23_a_crypto-aave-usd",
     "inu_auto_3e7e146119944a",
     "inu_auto_5de0fa0e13ff98",
-    "inu_auto_44e199bd37b216"
+    "inu_auto_44e199bd37b216",
+    "inu_market_2026_12_10_23_a_crypto-fight-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-10-23-a",
-      "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-FIGHTUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:FIGHT-USD",
-      "reserved_at": "2026-12-10T14:14:09.669398+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-10T14:44:09.669398+00:00",
-      "content_fingerprint": "e78edb1bf2cdd22f5a0c8f7e46d58ebea5c83b4929238e4afad35900ce45e57c",
-      "event_fingerprint": "0fac45d3315ffde19cb14030853497c7760ccd30e48297e6e956d52fa11570fd"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5543,6 +5545,22 @@
       "follow_value": "次回は金利先物と次回FOMC前のインフレ指標がこの見通しに追随するか確認する。",
       "content_fingerprint": "9974234c565b2bfdde60c3fa2d8541d77206b6d8c219a726f8fa839e9bb68557",
       "event_fingerprint": "6a7db40b20641d621aa0d81a61634927152dff778563a1aa9e4f72abecf6c688"
+    },
+    {
+      "slot": "2026-12-10-23-a",
+      "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
+      "tweet_id": "2131029791210193268",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:FIGHT-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-FIGHTUSD",
+      "published_at": "2026-12-10T14:00:00+00:00",
+      "posted_at": "2026-12-10T14:14:29.813932+00:00",
+      "hook": "📈 $FIGHT、24時間で+14.20％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "e78edb1bf2cdd22f5a0c8f7e46d58ebea5c83b4929238e4afad35900ce45e57c",
+      "event_fingerprint": "0fac45d3315ffde19cb14030853497c7760ccd30e48297e6e956d52fa11570fd"
     }
   ],
   "scheduled_checks": [
@@ -10862,10 +10880,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
-      "caption_hash": "baa91163642a6b5fea6cc5f0e967c9b53a12864a3985b9261687a1acfdc091c1"
+      "caption_hash": "baa91163642a6b5fea6cc5f0e967c9b53a12864a3985b9261687a1acfdc091c1",
+      "tweet_id": "2131029791210193268"
     }
   }
 }
