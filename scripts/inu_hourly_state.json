@@ -2841,7 +2841,22 @@
     "inu_auto_44e199bd37b216",
     "inu_market_2026_12_10_23_a_crypto-fight-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-11-01-a",
+      "post_id": "inu_auto_5dbc6544d45160",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm?v=2",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-10T16:12:44.417653+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-10T16:42:44.417653+00:00",
+      "content_fingerprint": "326e4b826fdaf2f45895b294c6687040886b9197a3d712f1f6ba25070859cae7",
+      "event_fingerprint": "f2746668e6db6c1f7c63d387190cab61853f48b0b7003254660ed8935b2b46f6"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6060,9 +6075,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-10T14:14:09.669398+00:00",
-      "count": 84656,
-      "fastest_fee": 1
+      "checked_at": "2026-12-10T16:12:44.417653+00:00",
+      "count": 82619,
+      "fastest_fee": 3
     }
   },
   "delivery_failures": [
@@ -7343,44 +7358,24 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-10",
+    "jst_date": "2026-12-11",
     "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 4,
-      "grok_editorial": 2
+      "grok_x_search": 1,
+      "openai_web_search": 1,
+      "grok_editorial": 1
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2026-12-09T16:04:11.845056+00:00"
+        "claimed_at": "2026-12-10T16:12:44.417653+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-09T16:04:11.845056+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-09T16:04:11.845056+00:00"
+        "claimed_at": "2026-12-10T16:12:44.417653+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-09T16:04:11.845056+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-10T00:03:43.355289+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-10T00:03:43.355289+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-10T00:03:43.355289+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-10T00:03:43.355289+00:00"
+        "claimed_at": "2026-12-10T16:12:44.417653+00:00"
       }
     ]
   },
@@ -10885,6 +10880,36 @@
       "post_id": "inu_market_2026_12_10_23_a_crypto-fight-usd",
       "caption_hash": "baa91163642a6b5fea6cc5f0e967c9b53a12864a3985b9261687a1acfdc091c1",
       "tweet_id": "2131029791210193268"
+    },
+    "2026-12-11-01-a": {
+      "slot": "2026-12-11-01-a",
+      "researched_at": "2026-12-10T16:12:44.417653+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_5dbc6544d45160",
+      "caption_hash": "480b86b0d2acf9fe3fe56243da00350444826039591dac2f2ccd014ac6b3b5b7"
     }
   }
 }
