@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32583542678",
-      "started_at": "2026-08-22T16:03:41.557334+00:00",
-      "completed_at": "2026-08-22T16:05:38.489706+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-23-01-a",
-      "post_id": "inu_overseas_kol_2091156946720051468",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "0359851e307d014a1a66277ca29f926d68b53649a48028bdd50e8896e6b1759d",
-      "event_fingerprint": "8ad7a20d941f8367654a93c6a9d3bb665500df5a4803d16a57b0e974a5036ab8"
-    },
-    {
-      "run_id": "32583542678",
       "started_at": "2026-08-22T16:05:42.463094+00:00",
       "mode": "publish",
       "departments": {
@@ -5450,6 +5429,22 @@
       "topic_type": "policy_household",
       "content_fingerprint": "e9d3d3eb0e0bb1f8b75b5df863d2f88212fbff7d02c60caf584117ed1700a1a3",
       "event_fingerprint": "366f7ac92c75fe472618c5c349731f61605e5f9556edeff98ef4f56813700062"
+    },
+    {
+      "run_id": "48778776664",
+      "started_at": "2026-12-11T12:06:07.147536+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-11-21-a",
+      "post_id": "inu_auto_9f4055556fc3ae",
+      "topic_type": "policy_household",
+      "content_fingerprint": "e9d3d3eb0e0bb1f8b75b5df863d2f88212fbff7d02c60caf584117ed1700a1a3",
+      "event_fingerprint": "366f7ac92c75fe472618c5c349731f61605e5f9556edeff98ef4f56813700062",
+      "status": "published",
+      "completed_at": "2026-12-11T12:06:08.374836+00:00"
     }
   ]
 }

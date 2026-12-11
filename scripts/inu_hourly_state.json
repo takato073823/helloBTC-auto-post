@@ -2678,6 +2678,22 @@
       "follow_value": "米10年債利回りとETF純流入を次に確認する。",
       "content_fingerprint": "326e4b826fdaf2f45895b294c6687040886b9197a3d712f1f6ba25070859cae7",
       "event_fingerprint": "f2746668e6db6c1f7c63d387190cab61853f48b0b7003254660ed8935b2b46f6"
+    },
+    {
+      "slot": "2026-12-11-21-a",
+      "post_id": "inu_auto_9f4055556fc3ae",
+      "tweet_id": "2131359876689395796",
+      "topic_type": "policy_household",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "posted_at": "2026-12-11T12:06:08.356859+00:00",
+      "hook": "🇯🇵 日銀、上期の基調物価は2％前後まで上昇と報告",
+      "follow_value": "12月17〜18日の日銀金融政策決定会合と、会合後の短期金利誘導目標。",
+      "content_fingerprint": "e9d3d3eb0e0bb1f8b75b5df863d2f88212fbff7d02c60caf584117ed1700a1a3",
+      "event_fingerprint": "366f7ac92c75fe472618c5c349731f61605e5f9556edeff98ef4f56813700062"
     }
   ],
   "posted_ids": [
@@ -2856,24 +2872,10 @@
     "inu_auto_5de0fa0e13ff98",
     "inu_auto_44e199bd37b216",
     "inu_market_2026_12_10_23_a_crypto-fight-usd",
-    "inu_auto_5dbc6544d45160"
+    "inu_auto_5dbc6544d45160",
+    "inu_auto_9f4055556fc3ae"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-11-21-a",
-      "post_id": "inu_auto_9f4055556fc3ae",
-      "source_url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
-      "topic_type": "policy_household",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-11T12:04:05.537713+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-11T12:34:05.537713+00:00",
-      "content_fingerprint": "e9d3d3eb0e0bb1f8b75b5df863d2f88212fbff7d02c60caf584117ed1700a1a3",
-      "event_fingerprint": "366f7ac92c75fe472618c5c349731f61605e5f9556edeff98ef4f56813700062"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5609,6 +5611,22 @@
       "follow_value": "米10年債利回りとETF純流入を次に確認する。",
       "content_fingerprint": "326e4b826fdaf2f45895b294c6687040886b9197a3d712f1f6ba25070859cae7",
       "event_fingerprint": "f2746668e6db6c1f7c63d387190cab61853f48b0b7003254660ed8935b2b46f6"
+    },
+    {
+      "slot": "2026-12-11-21-a",
+      "post_id": "inu_auto_9f4055556fc3ae",
+      "tweet_id": "2131359876689395796",
+      "topic_type": "policy_household",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "published_at": "2026-12-11T00:00:00+09:00",
+      "posted_at": "2026-12-11T12:06:08.356859+00:00",
+      "hook": "🇯🇵 日銀、上期の基調物価は2％前後まで上昇と報告",
+      "follow_value": "12月17〜18日の日銀金融政策決定会合と、会合後の短期金利誘導目標。",
+      "content_fingerprint": "e9d3d3eb0e0bb1f8b75b5df863d2f88212fbff7d02c60caf584117ed1700a1a3",
+      "event_fingerprint": "366f7ac92c75fe472618c5c349731f61605e5f9556edeff98ef4f56813700062"
     }
   ],
   "scheduled_checks": [
@@ -10986,10 +11004,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_9f4055556fc3ae",
-      "caption_hash": "502a73fc936c4b2c41fbd2c03e091085df41924b96517c1753967baa8507feee"
+      "caption_hash": "502a73fc936c4b2c41fbd2c03e091085df41924b96517c1753967baa8507feee",
+      "tweet_id": "2131359876689395796"
     }
   }
 }
