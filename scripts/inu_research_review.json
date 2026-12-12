@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T06:14:35.629485+00:00",
-  "slot": "2026-12-12-15-a",
+  "generated_at": "2026-12-12T16:03:42.599333+00:00",
+  "slot": "2026-12-13-01-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-11T06:14:35.629485+00:00",
-    "to": "2026-12-12T06:14:35.629485+00:00"
+    "from": "2026-12-11T16:03:42.599333+00:00",
+    "to": "2026-12-12T16:03:42.599333+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "📉IBIT资产单日减少6.1亿美元\n\nBlackRock页面显示，IBIT净资产从12月10日337.3億ドル降至12月11日331.3億ドル。\n同期間に発行済み株式数は12.57億株から12.58億株へ増加。\n\n価格下落だけでなく、資金流入と基準価格の乖離を分けて読む局面です。"
+    ],
+    "public_compact_post": "📉IBIT资产单日减少6.1亿美元\n\nBlackRock页面显示，IBIT净资产从12月10日337.3億ドル降至12月11日331.3億ドル。\n同期間に発行済み株式数は12.57億株から12.58億株へ増加。\n\n価格下落だけでなく、資金流入と基準価格の乖離を分けて読む局面です。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,49 +24,104 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "etf_flow",
+    "selected_hook": "📉IBIT资产单日减少6.1亿美元",
+    "verified_facts": [
+      "BlackRock页面显示，IBIT净资产从12月10日337.3億ドル降至12月11日331.3億ドル。",
+      "同期間に発行済み株式数は12.57億株から12.58億株へ増加。"
+    ],
+    "market_or_user_impact": "$BTC連動商品の需給を資産額と株式数で確認できます。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "次回更新の純資産と発行済み株式数を確認。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "BlackRock iShares",
+      "url": "https://www.ishares.com/us/products/333011/ishares-spot-bitcoin-trust-etf",
+      "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 25,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 1,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 2,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 5,
+          "used": 1,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 5,
+          "used": 1,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "Bank of America、ベアマーケット警告サイン4つが赤点灯と指摘",
+          "url": "https://x.com/WatcherGuru/status/2131767468628570510",
+          "published": "2026-12-12T15:05:45+00:00"
+        }
+      ]
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉IBIT资产单日减少6.1亿美元",
+        "published_at": "2026-12-11T00:00:00-05:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-spot-bitcoin-trust-etf",
+        "why_now": "直近更新でIBITの純資産と株式数が同時に変化したため。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦FRB、政策金利を4.00〜4.25％へ",
+        "published_at": "2026-12-09T14:00:00-05:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "why_now": "直近24時間の市場材料として、利上げ後のリスク資産への影響が継続しているため。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Coinbase、12月12日は障害なし",
+        "published_at": "2026-12-12T23:59:00-08:00",
+        "source_url": "https://status.coinbase.com",
+        "why_now": "過去24時間の取引所障害有無を公式ステータスで確認できるため。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🏦BofA、追加利上げを予想",
+        "published_at": "2026-12-09T00:00:00-05:00",
+        "source_url": "https://www.privatebank.bankofamerica.com/articles/washington-update.html",
+        "why_now": "利上げ後も追加引き締め観測が残り、$BTCの流動性環境に影響するため。"
+      },
+      {
+        "topic_type": "onchain",
+        "hook": "🔎Bitcoin公式、ネットワーク警報なし",
+        "published_at": "2026-12-13T00:00:00+00:00",
+        "source_url": "https://bitcoin.org/en/alerts",
+        "why_now": "過去24時間のセキュリティ・プロトコルリスクを公式警報で確認できるため。"
+      },
+      {
+        "topic_type": "earnings",
+        "hook": "🤖NVIDIA、AIモデルを企業向け拡張",
+        "published_at": "2026-12-01T00:00:00-05:00",
+        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Open-Models-Advance-Frontier-for-Enterprises-and-Industries",
+        "why_now": "暗号資産マイナーのAI転換や電力需要を考える基礎材料が更新されているため。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索2: この系統の鮮度上限を超えています"
+    ]
   }
 }
