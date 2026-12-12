@@ -2710,6 +2710,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "16ea8b5c6e3102c5160c4e065941350623dd7cb38259b81271c0d4af2a7c1715",
       "event_fingerprint": "8cb76c6cab3de6d956c571e4100738429e9b6c70876e0d0c94c504ec4d03107d"
+    },
+    {
+      "slot": "2026-12-12-11-a",
+      "post_id": "inu_market_2026_12_12_11_a_crypto-pearl-usd",
+      "tweet_id": "2131572620961124598",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PEARL-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEARLUSD",
+      "published_at": "2026-12-12T02:00:00+00:00",
+      "posted_at": "2026-12-12T02:11:30.530122+00:00",
+      "hook": "📈 $PEARL、24時間で+11.96％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
+      "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf"
     }
   ],
   "posted_ids": [
@@ -2890,24 +2906,10 @@
     "inu_market_2026_12_10_23_a_crypto-fight-usd",
     "inu_auto_5dbc6544d45160",
     "inu_auto_9f4055556fc3ae",
-    "inu_market_2026_12_12_03_a_crypto-ltc-usd"
+    "inu_market_2026_12_12_03_a_crypto-ltc-usd",
+    "inu_market_2026_12_12_11_a_crypto-pearl-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-12-11-a",
-      "post_id": "inu_market_2026_12_12_11_a_crypto-pearl-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEARLUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:PEARL-USD",
-      "reserved_at": "2026-12-12T02:11:04.347308+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-12T02:41:04.347308+00:00",
-      "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
-      "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5675,6 +5677,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "16ea8b5c6e3102c5160c4e065941350623dd7cb38259b81271c0d4af2a7c1715",
       "event_fingerprint": "8cb76c6cab3de6d956c571e4100738429e9b6c70876e0d0c94c504ec4d03107d"
+    },
+    {
+      "slot": "2026-12-12-11-a",
+      "post_id": "inu_market_2026_12_12_11_a_crypto-pearl-usd",
+      "tweet_id": "2131572620961124598",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PEARL-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEARLUSD",
+      "published_at": "2026-12-12T02:00:00+00:00",
+      "posted_at": "2026-12-12T02:11:30.530122+00:00",
+      "hook": "📈 $PEARL、24時間で+11.96％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
+      "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf"
     }
   ],
   "scheduled_checks": [
@@ -11217,10 +11235,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_12_11_a_crypto-pearl-usd",
-      "caption_hash": "7769f1128e8c9b21afce9ce1a9f988278bf0504d53dae448495bf950aafd84ff"
+      "caption_hash": "7769f1128e8c9b21afce9ce1a9f988278bf0504d53dae448495bf950aafd84ff",
+      "tweet_id": "2131572620961124598"
     }
   }
 }

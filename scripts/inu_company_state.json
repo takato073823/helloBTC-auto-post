@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32586062534",
-      "started_at": "2026-08-22T16:54:04.452971+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-23-01-a",
-      "post_id": "inu_overseas_kol_2091172791563497594",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "f48968895fb5f280811c93d0bbf4b35ddc56d2f0b28bd513a5c8d4c0dbd39598",
-      "event_fingerprint": "6f4514e5905116bc1dae7304060dc99699852c637ceb7851943cd991b7a050ff",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-22T16:54:04.626949+00:00"
-    },
-    {
       "run_id": "32589579262",
       "started_at": "2026-08-22T18:03:36.596833+00:00",
       "completed_at": "2026-08-22T18:05:24.598094+00:00",
@@ -5437,6 +5420,22 @@
       "topic_type": "crypto_market",
       "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
       "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf"
+    },
+    {
+      "run_id": "48917526672",
+      "started_at": "2026-12-12T02:11:29.602606+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-12-11-a",
+      "post_id": "inu_market_2026_12_12_11_a_crypto-pearl-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
+      "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf",
+      "status": "published",
+      "completed_at": "2026-12-12T02:11:30.791618+00:00"
     }
   ]
 }
