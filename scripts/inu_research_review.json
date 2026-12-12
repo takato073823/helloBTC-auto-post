@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T22:06:04.624909+00:00",
-  "slot": "2026-12-12-07-a",
+  "generated_at": "2026-12-12T00:08:39.214547+00:00",
+  "slot": "2026-12-12-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-10T22:06:04.624909+00:00",
-    "to": "2026-12-11T22:06:04.624909+00:00"
+    "from": "2026-12-11T00:08:39.214547+00:00",
+    "to": "2026-12-12T00:08:39.214547+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -54,11 +54,11 @@
           "limit": 6
         },
         "grok_editorial": {
-          "used": 2,
+          "used": 4,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 3,
           "limit": 8
         }
       },
@@ -74,7 +74,11 @@
       }
     ],
     "rejected_reasons": [
-      "直接一次データ1: 数字・条件・決定など、読者が判断できる変化がありません"
+      "直接一次データ1: 数字・条件・決定など、読者が判断できる変化がありません",
+      "再探索1: 継続フォロー価値が公式発表の紹介だけになっています",
+      "再探索2: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索3: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/coinbase-secures-mica-license-from-luxembourg%20%E2%80%94%20Coinbase%20announcement%20of%20Luxembourg%20MiCA%20license,%202025",
+      "再探索4: 同じ一次資料は投稿済みまたは予約済みです"
     ]
   }
 }
