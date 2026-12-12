@@ -6205,14 +6205,20 @@
       "checked_at": "2026-12-12T00:08:39.214547+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-12-12-13-a",
+      "checked_at": "2026-12-12T04:11:38.452025+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-12T02:11:04.347308+00:00",
-      "count": 86176,
-      "fastest_fee": 3
+      "checked_at": "2026-12-12T04:11:38.452025+00:00",
+      "count": 82076,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -7495,9 +7501,9 @@
   "api_usage": {
     "jst_date": "2026-12-12",
     "counts": {
-      "grok_editorial": 4,
-      "grok_x_search": 1,
-      "openai_web_search": 3
+      "grok_editorial": 5,
+      "grok_x_search": 2,
+      "openai_web_search": 5
     },
     "claims": [
       {
@@ -7531,6 +7537,22 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-12T00:08:39.214547+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-12T04:11:38.452025+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-12T04:11:38.452025+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-12T04:11:38.452025+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-12T04:11:38.452025+00:00"
       }
     ]
   },
@@ -11240,6 +11262,33 @@
       "post_id": "inu_market_2026_12_12_11_a_crypto-pearl-usd",
       "caption_hash": "7769f1128e8c9b21afce9ce1a9f988278bf0504d53dae448495bf950aafd84ff",
       "tweet_id": "2131572620961124598"
+    },
+    "2026-12-12-13-a": {
+      "slot": "2026-12-12-13-a",
+      "researched_at": "2026-12-12T04:11:38.452025+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
     }
   }
 }
