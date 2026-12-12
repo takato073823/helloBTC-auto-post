@@ -2726,6 +2726,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
       "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf"
+    },
+    {
+      "slot": "2026-12-13-01-a",
+      "post_id": "inu_auto_53679cd00216cd",
+      "tweet_id": "2131782398568435927",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/333011/ishares-spot-bitcoin-trust-etf",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "posted_at": "2026-12-12T16:05:05.403976+00:00",
+      "hook": "📉IBIT资产单日减少6.1亿美元",
+      "follow_value": "次回更新の純資産と発行済み株式数を確認。",
+      "content_fingerprint": "bc72ee1f70e757ac08b48cfb4f773d7af69fded94634a5539a8cb00510654de9",
+      "event_fingerprint": "f1acab32b295f9eaaa7eff9d80c2ca7db3678d036a35e28e121f0cd7f28d19e7"
     }
   ],
   "posted_ids": [
@@ -2907,24 +2923,10 @@
     "inu_auto_5dbc6544d45160",
     "inu_auto_9f4055556fc3ae",
     "inu_market_2026_12_12_03_a_crypto-ltc-usd",
-    "inu_market_2026_12_12_11_a_crypto-pearl-usd"
+    "inu_market_2026_12_12_11_a_crypto-pearl-usd",
+    "inu_auto_53679cd00216cd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-13-01-a",
-      "post_id": "inu_auto_53679cd00216cd",
-      "source_url": "https://www.ishares.com/us/products/333011/ishares-spot-bitcoin-trust-etf",
-      "topic_type": "etf_flow",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-12T16:03:42.599333+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-12T16:33:42.599333+00:00",
-      "content_fingerprint": "bc72ee1f70e757ac08b48cfb4f773d7af69fded94634a5539a8cb00510654de9",
-      "event_fingerprint": "f1acab32b295f9eaaa7eff9d80c2ca7db3678d036a35e28e121f0cd7f28d19e7"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5708,6 +5710,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "dd7e051281f005cb7c5249a868edafd6fd735452cab55757fde9156ed964c95d",
       "event_fingerprint": "c5f755498a7d171a8f60884217954245ea8faa0d573b56ddbfb0e16fb83b22cf"
+    },
+    {
+      "slot": "2026-12-13-01-a",
+      "post_id": "inu_auto_53679cd00216cd",
+      "tweet_id": "2131782398568435927",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/333011/ishares-spot-bitcoin-trust-etf",
+      "published_at": "2026-12-11T00:00:00-05:00",
+      "posted_at": "2026-12-12T16:05:05.403976+00:00",
+      "hook": "📉IBIT资产单日减少6.1亿美元",
+      "follow_value": "次回更新の純資産と発行済み株式数を確認。",
+      "content_fingerprint": "bc72ee1f70e757ac08b48cfb4f773d7af69fded94634a5539a8cb00510654de9",
+      "event_fingerprint": "f1acab32b295f9eaaa7eff9d80c2ca7db3678d036a35e28e121f0cd7f28d19e7"
     }
   ],
   "scheduled_checks": [
@@ -11327,10 +11345,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_53679cd00216cd",
-      "caption_hash": "da4bf498a5307838c6221cd477ef9a4701eef32c9ac48fd18219aa0b12e14290"
+      "caption_hash": "da4bf498a5307838c6221cd477ef9a4701eef32c9ac48fd18219aa0b12e14290",
+      "tweet_id": "2131782398568435927"
     }
   }
 }
