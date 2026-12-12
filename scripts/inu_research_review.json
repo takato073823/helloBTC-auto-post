@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-12T04:11:38.452025+00:00",
-  "slot": "2026-12-12-13-a",
+  "generated_at": "2026-12-12T06:14:35.629485+00:00",
+  "slot": "2026-12-12-15-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-11T04:11:38.452025+00:00",
-    "to": "2026-12-12T04:11:38.452025+00:00"
+    "from": "2026-12-11T06:14:35.629485+00:00",
+    "to": "2026-12-12T06:14:35.629485+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,11 +34,11 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 1,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 1,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "hermes_packet": {
         "signal_count": 0,
@@ -62,29 +62,9 @@
           "limit": 8
         }
       },
-      "xai_signal_shortlist": [
-        {
-          "title": "OpenAI、最新最強AIモデルGPT-6.3 Astraを正式リリース",
-          "url": "https://x.com/WatcherGuru/status/2131464627846570403",
-          "published": "2026-12-11T19:02:22+00:00"
-        }
-      ]
+      "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "earnings",
-        "hook": "🤖 OpenAI、GPT-6.3 Astraを公開",
-        "published_at": "2026-12-11T00:00:00+00:00",
-        "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "why_now": "OpenAI公式が2026年12月11日に新モデルと新機能を発表した。"
-      }
-    ],
-    "rejected_reasons": [
-      "トレンド優先探索1: 決算実績・業績見通しの具体的根拠がないため自動投稿できません",
-      "再探索1: 独立した裏付けURLがWeb検索の参照元一覧にありません",
-      "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: HTTPSConnectionPool(host='node204.fmt.mempool.space', port=443): Max retries exceeded with url: /block/0000000000000000000133fdf91f2f099362785b6b063f23947aa08a54514866 (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] cert",
-      "再探索4: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
