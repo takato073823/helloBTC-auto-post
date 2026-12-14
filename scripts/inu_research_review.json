@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-13T22:03:43.068233+00:00",
-  "slot": "2026-12-14-07-a",
+  "generated_at": "2026-12-14T00:03:42.779796+00:00",
+  "slot": "2026-12-14-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-12T22:03:43.068233+00:00",
-    "to": "2026-12-13T22:03:43.068233+00:00"
+    "from": "2026-12-13T00:03:42.779796+00:00",
+    "to": "2026-12-14T00:03:42.779796+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,12 +45,12 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 0,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
@@ -58,13 +58,67 @@
           "limit": 12
         },
         "openai_web_search": {
-          "used": 0,
+          "used": 2,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Coinbase、今日から鍵更新",
+        "published_at": "2026-12-10T00:00:00+00:00",
+        "source_url": "https://www.coinbase.com/blog/coinbase-secures-mica-license-from-luxembourg%20%E2%80%94%20Coinbase%20announcement%20of%20Luxembourg%20MiCA%20license,%202025",
+        "why_now": "2026年12月14日から対象ネットワークの鍵更新が始まる。"
+      },
+      {
+        "topic_type": "market_microstructure",
+        "hook": "📊IBIT、純資産331億ドル",
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ibit-ishares-bitcoin-trust-etf",
+        "why_now": "直近公表値でETF残高と価格反応を同時に確認できる。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、次回会合は17〜18日",
+        "published_at": "2026-12-11T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en/about/calendar",
+        "why_now": "政策会合まで3日で、当日の短観も新たに公表予定。"
+      },
+      {
+        "topic_type": "adoption_kpi",
+        "hook": "🔐Solana、Passkey検証を準備",
+        "published_at": "2026-12-01T00:00:00+00:00",
+        "source_url": "https://solana.com/upgrades/passkeys-and-rsa-in-programs",
+        "why_now": "主ネット機能有効化の最短日が2026年12月14日。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏢Strategy、保有BTC85.3万枚",
+        "published_at": "2026-12-12T23:22:00+00:00",
+        "source_url": "https://www.strategy.com/pt",
+        "why_now": "最新更新で保有BTCと準備金が数値更新されている。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🤖AI企業、暗号技術移行を前倒し",
+        "published_at": "2026-12-05T00:00:00+00:00",
+        "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "why_now": "AI企業の公式声明が暗号資産各チェーンの移行議論を加速させている。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索2: この系統の鮮度上限を超えています",
+      "一次探索3: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/coinbase-secures-mica-license-from-luxembourg%20%E2%80%94%20Coinbase%20announcement%20of%20Luxembourg%20MiCA%20license,%202025",
+      "一次探索4: この系統の鮮度上限を超えています",
+      "一次探索5: この系統の鮮度上限を超えています",
+      "一次探索6: 独立した裏付けURLがWeb検索の参照元一覧にありません",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: 自動切り抜き可能な公式HTMLではありません",
+      "再探索3: 根拠原文が一次資料ページ内に確認できません",
+      "再探索4: 根拠原文が一次資料ページ内に確認できません"
+    ]
   }
 }
