@@ -2943,7 +2943,22 @@
     "inu_auto_53679cd00216cd",
     "inu_auto_856f666618078f"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-15-01-a",
+      "post_id": "inu_auto_3e1bb5d66ee5dd",
+      "source_url": "https://blog.kraken.com/product/borrow/introducing-onchain-borrow",
+      "topic_type": "market_microstructure",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-14T16:03:33.921610+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-14T16:33:33.921610+00:00",
+      "content_fingerprint": "0e47cfe24ad5f7725327fc7a4eb92e32a6aac3f097666c36ec9f60c8f0c29753",
+      "event_fingerprint": "c1ae299725f8c1f9412767c660e3a4200311a73459b9e4ef666e99e10afd9893"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6308,44 +6323,44 @@
       "candidate": {
         "has_candidate": true,
         "skip_reason": "",
-        "topic_type": "developing_story",
-        "hook": "⚠️Etherscanで重大な侵害調査",
+        "topic_type": "prediction_market_shift",
+        "hook": "📉予測市場、$BTCの46,000〜48,000ドルが49%",
         "facts": [
-          "公式ステータスは12月14日06:17 UTCに「Security Incident Disclosure」を掲載。影響範囲は調査中です。",
-          "ブロック閲覧・取引確認に依存する利用者は、表示情報だけで送金完了を判断しない注意が必要です。"
+          "Polymarketでは12月15日の$BTC価格帯で46,000〜48,000ドルが49%。",
+          "次点の48,000〜50,000ドルは24%で、取引量は約4.71万ドル。"
         ],
-        "opinion": "オンチェーン確認の入口自体が揺らぐため、復旧と影響範囲の確定が先です。",
-        "source_name": "Etherscan Status",
-        "source_url": "https://status.etherscan.io/",
-        "published_at": "2026-12-14T06:17:00+00:00",
-        "evidence_anchor": "Security Incident Disclosure",
-        "evidence_as_primary": false,
-        "visual_route": "official_text_crop",
+        "opinion": "短期参加者の中心レンジは下寄りですが、予測市場の確率であり確定情報ではありません。",
+        "source_name": "Polymarket",
+        "source_url": "https://polymarket.com/event/bitcoin-price-on-december-15-2026?marketSlug=will-the-price-of-bitcoin-be-between-48000-50000-on-december-15-2026&outcomeIndex=1",
+        "published_at": "2026-12-15T01:03:33+09:00",
+        "evidence_anchor": "46,000-48,000 at 49%",
+        "evidence_as_primary": true,
+        "visual_route": "official_data_crop",
         "tags": [
-          "Etherscan",
-          "security_risk"
+          "$BTC",
+          "予測市場"
         ],
-        "why_now": "過去24時間以内に未解決のセキュリティ事案が公式ステータスへ掲載されたため。",
-        "reader_interest": "取引確認の誤認やフィッシング誘導を避ける必要があります。",
-        "follow_value": "次は影響サービスと復旧完了時刻を確認します。",
+        "why_now": "12月15日の決済を前に、価格帯の中心確率が更新されています。",
+        "reader_interest": "市場参加者が想定する短期レンジを数字で把握できます。",
+        "follow_value": "次は決済時刻までの確率変化とBinance価格を確認します。",
         "is_primary_source": true,
         "corroborating_source_urls": [],
         "focus_signal_url": ""
       },
       "sources": [
         {
-          "url": "https://status.etherscan.io",
+          "url": "https://polymarket.com/event/bitcoin-price-on-december-15-2026?marketSlug=will-the-price-of-bitcoin-be-between-48000-50000-on-december-15-2026&outcomeIndex=1",
           "title": ""
         }
       ],
-      "queued_at": "2026-12-14T12:03:43.218873+00:00"
+      "queued_at": "2026-12-14T16:03:33.921610+00:00"
     }
   ],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-14T12:03:43.218873+00:00",
-      "count": 85644,
-      "fastest_fee": 2
+      "checked_at": "2026-12-14T16:03:33.921610+00:00",
+      "count": 86901,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -7626,36 +7641,24 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-14",
+    "jst_date": "2026-12-15",
     "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 3,
+      "grok_x_search": 1,
+      "openai_web_search": 1,
       "grok_editorial": 1
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2026-12-14T00:03:42.779796+00:00"
+        "claimed_at": "2026-12-14T16:03:33.921610+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-14T00:03:42.779796+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-14T00:03:42.779796+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-14T12:03:43.218873+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-14T12:03:43.218873+00:00"
+        "claimed_at": "2026-12-14T16:03:33.921610+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-14T12:03:43.218873+00:00"
+        "claimed_at": "2026-12-14T16:03:33.921610+00:00"
       }
     ]
   },
@@ -11562,6 +11565,36 @@
       "post_id": "inu_auto_856f666618078f",
       "caption_hash": "b12a65f890bd93f67ac21eb8ffb10ba84a68217f7fda0c670be385dce82fda8b",
       "tweet_id": "2132446833574080599"
+    },
+    "2026-12-15-01-a": {
+      "slot": "2026-12-15-01-a",
+      "researched_at": "2026-12-14T16:03:33.921610+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_3e1bb5d66ee5dd",
+      "caption_hash": "52bf287edabfd4e0ca6b432f702864d4af7895eb0c80bb71c486092eab8c3ba2"
     }
   }
 }
