@@ -2742,6 +2742,22 @@
       "follow_value": "次回更新の純資産と発行済み株式数を確認。",
       "content_fingerprint": "bc72ee1f70e757ac08b48cfb4f773d7af69fded94634a5539a8cb00510654de9",
       "event_fingerprint": "f1acab32b295f9eaaa7eff9d80c2ca7db3678d036a35e28e121f0cd7f28d19e7"
+    },
+    {
+      "slot": "2026-12-14-21-a",
+      "post_id": "inu_auto_856f666618078f",
+      "tweet_id": "2132446833574080599",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/about/calendar",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "posted_at": "2026-12-14T12:05:19.027447+00:00",
+      "hook": "🏦日銀、12月18日に政策判断",
+      "follow_value": "次は12月18日の政策金利と声明文を確認します。",
+      "content_fingerprint": "095e2ec3d30cedafea2a0ee39cb235a27b90c0b4dfa5e9b010a7649d1e7eb89b",
+      "event_fingerprint": "50a964e222c54ecc8c2b830b3902a8d809edb2b2a3cb0c60e5b5f5cb7917b184"
     }
   ],
   "posted_ids": [
@@ -2924,24 +2940,10 @@
     "inu_auto_9f4055556fc3ae",
     "inu_market_2026_12_12_03_a_crypto-ltc-usd",
     "inu_market_2026_12_12_11_a_crypto-pearl-usd",
-    "inu_auto_53679cd00216cd"
+    "inu_auto_53679cd00216cd",
+    "inu_auto_856f666618078f"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-14-21-a",
-      "post_id": "inu_auto_856f666618078f",
-      "source_url": "https://www.boj.or.jp/en/about/calendar",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-14T12:03:43.218873+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-14T12:33:43.218873+00:00",
-      "content_fingerprint": "095e2ec3d30cedafea2a0ee39cb235a27b90c0b4dfa5e9b010a7649d1e7eb89b",
-      "event_fingerprint": "50a964e222c54ecc8c2b830b3902a8d809edb2b2a3cb0c60e5b5f5cb7917b184"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5741,6 +5743,22 @@
       "follow_value": "次回更新の純資産と発行済み株式数を確認。",
       "content_fingerprint": "bc72ee1f70e757ac08b48cfb4f773d7af69fded94634a5539a8cb00510654de9",
       "event_fingerprint": "f1acab32b295f9eaaa7eff9d80c2ca7db3678d036a35e28e121f0cd7f28d19e7"
+    },
+    {
+      "slot": "2026-12-14-21-a",
+      "post_id": "inu_auto_856f666618078f",
+      "tweet_id": "2132446833574080599",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/about/calendar",
+      "published_at": "2026-12-14T00:00:00+09:00",
+      "posted_at": "2026-12-14T12:05:19.027447+00:00",
+      "hook": "🏦日銀、12月18日に政策判断",
+      "follow_value": "次は12月18日の政策金利と声明文を確認します。",
+      "content_fingerprint": "095e2ec3d30cedafea2a0ee39cb235a27b90c0b4dfa5e9b010a7649d1e7eb89b",
+      "event_fingerprint": "50a964e222c54ecc8c2b830b3902a8d809edb2b2a3cb0c60e5b5f5cb7917b184"
     }
   ],
   "scheduled_checks": [
@@ -11539,10 +11557,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_856f666618078f",
-      "caption_hash": "b12a65f890bd93f67ac21eb8ffb10ba84a68217f7fda0c670be385dce82fda8b"
+      "caption_hash": "b12a65f890bd93f67ac21eb8ffb10ba84a68217f7fda0c670be385dce82fda8b",
+      "tweet_id": "2132446833574080599"
     }
   }
 }
