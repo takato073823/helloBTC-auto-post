@@ -2943,22 +2943,7 @@
     "inu_auto_53679cd00216cd",
     "inu_auto_856f666618078f"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-15-01-a",
-      "post_id": "inu_auto_3e1bb5d66ee5dd",
-      "source_url": "https://blog.kraken.com/product/borrow/introducing-onchain-borrow",
-      "topic_type": "market_microstructure",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-14T16:03:33.921610+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-14T16:33:33.921610+00:00",
-      "content_fingerprint": "0e47cfe24ad5f7725327fc7a4eb92e32a6aac3f097666c36ec9f60c8f0c29753",
-      "event_fingerprint": "c1ae299725f8c1f9412767c660e3a4200311a73459b9e4ef666e99e10afd9893"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7635,6 +7620,13 @@
       "slot": "2026-11-28-13-a",
       "post_id": "inu_market_2026_11_28_13_a_crypto-grass-usd",
       "failed_at": "2026-11-28T04:05:53.677148+00:00",
+      "stage": "publish",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
+    },
+    {
+      "slot": "2026-12-15-01-a",
+      "post_id": "inu_auto_3e1bb5d66ee5dd",
+      "failed_at": "2026-12-14T16:04:56.500440+00:00",
       "stage": "publish",
       "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
     }
