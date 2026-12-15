@@ -1,19 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T20:12:38.647019+00:00",
-  "slot": "2026-12-16-05-a",
+  "generated_at": "2026-12-15T21:09:18.277292+00:00",
+  "slot": "2026-12-16-06-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-14T20:12:38.647019+00:00",
-    "to": "2026-12-15T20:12:38.647019+00:00"
+    "from": "2026-12-14T21:09:18.277292+00:00",
+    "to": "2026-12-15T21:09:18.277292+00:00"
   },
-  "status": "ready",
+  "status": "no_publishable_candidate",
   "draft": {
     "format": "single",
-    "posts": [
-      "📉 $PNUT、24時間で-36.13％"
-    ],
-    "public_compact_post": "📉 $PNUT、24時間で-36.13％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.0142。24時間で-36.13％の下落。\n3日高値0.0232、安値0.0141。レンジ内1％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
+    "posts": [],
+    "public_compact_post": ""
   },
   "internal_research_summary": {
     "scope": [
@@ -24,31 +22,31 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "crypto_market",
-    "selected_hook": "📉 $PNUT、24時間で-36.13％",
+    "selected_topic": "",
+    "selected_hook": "",
     "verified_facts": [],
-    "market_or_user_impact": "PNUTの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
+    "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+    "next_watch": "",
     "primary_source": {
       "name": "",
-      "url": "https://www.tradingview.com/symbols/COINBASE-PNUTUSD",
+      "url": "",
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 26,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 2,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -64,75 +62,9 @@
           "limit": 8
         }
       },
-      "xai_signal_shortlist": [
-        {
-          "title": "米上院議員、トランプ政権に国家安全保障脅威AIモデル阻止法案提出",
-          "url": "https://x.com/WatcherGuru/status/2132887561228136851",
-          "published": "2026-12-15T17:16:36+00:00"
-        },
-        {
-          "title": "トランプ大統領、G20でAI過剰規制に完全拒否表明",
-          "url": "https://x.com/WatcherGuru/status/2132879199220232679",
-          "published": "2026-12-15T16:43:22+00:00"
-        }
-      ]
+      "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "⚠️SEC、ETFのオンチェーン化を容認",
-        "published_at": "2026-12-15T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
-        "why_now": "12月15日にSECの公式ノーアクションレターが公開された。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "📉米PPI、11月は前月比0.1％低下",
-        "published_at": "2026-12-15T08:30:00-05:00",
-        "source_url": "https://www.bls.gov/news.release/ppi.htm",
-        "why_now": "12月15日8時30分ETに11月PPIが公表された。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🏦Ethereum、HoodiでGlamsterdam実装",
-        "published_at": "2026-12-01T00:00:00+00:00",
-        "source_url": "https://blog.ethereum.org/en/2026/12/01/glamsterdam-hoodi-reschedule",
-        "why_now": "Hoodiでの実装時刻が過去24時間内に到来し、テストネットの状態が変わった。"
-      },
-      {
-        "topic_type": "institutional_custody",
-        "hook": "⚠️Coinbase、BTCウォレット移行を開始",
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "source_url": "https://www.coinbase.com/en-gb/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
-        "why_now": "指定されたウォレット移行開始日が12月16日に到来した。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Kraken、Conflux入出金を一時停止",
-        "published_at": "2026-12-15T10:24:00+00:00",
-        "source_url": "https://status.kraken.com",
-        "why_now": "過去24時間内に入出金停止と復旧が公式ステータスへ記録された。"
-      },
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦Strategy、500BTC取得を公表",
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "source_url": "https://www.strategy.com/press/strategy-acquires-500-btc-repurchases-307-million-of-strc-increases-digital-credit-repurchase-program-by-1b",
-        "why_now": "過去24時間内に企業のBTC取得と資本政策変更が確認できる。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 403 Client Error: Forbidden for url: https://www.bls.gov/news.release/ppi.htm",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: 規制当局名・新ルール名・具体的な変更が不足しています",
-      "一次探索4: この系統の鮮度上限を超えています",
-      "一次探索5: この系統の鮮度上限を超えています",
-      "一次探索6: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索2: 根拠原文が一次資料ページ内に確認できません",
-      "再探索3: 公開時刻を一次資料のHTMLページで確認できないため、候補から除外。",
-      "再探索4: 規制当局名・新ルール名・具体的な変更が不足しています",
-      "再探索5: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
