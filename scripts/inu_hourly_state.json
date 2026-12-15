@@ -2774,6 +2774,22 @@
       "follow_value": "次は翌営業日の純資産と発行済み口数を確認する。",
       "content_fingerprint": "f4917daac052efa92fb69a69456799b49b159c441b6f483d4f963745485bbbce",
       "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66"
+    },
+    {
+      "slot": "2026-12-16-05-a",
+      "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
+      "tweet_id": "2132932370395263003",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PNUT-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PNUTUSD",
+      "published_at": "2026-12-15T20:00:00+00:00",
+      "posted_at": "2026-12-15T20:14:40.033848+00:00",
+      "hook": "📉 $PNUT、24時間で-36.13％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
+      "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
     }
   ],
   "posted_ids": [
@@ -2958,24 +2974,10 @@
     "inu_market_2026_12_12_11_a_crypto-pearl-usd",
     "inu_auto_53679cd00216cd",
     "inu_auto_856f666618078f",
-    "inu_auto_bdfb529901edb6"
+    "inu_auto_bdfb529901edb6",
+    "inu_market_2026_12_16_05_a_crypto-pnut-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-16-05-a",
-      "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-PNUTUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:PNUT-USD",
-      "reserved_at": "2026-12-15T20:12:38.647019+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-15T20:42:38.647019+00:00",
-      "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
-      "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5807,6 +5809,22 @@
       "follow_value": "次は翌営業日の純資産と発行済み口数を確認する。",
       "content_fingerprint": "f4917daac052efa92fb69a69456799b49b159c441b6f483d4f963745485bbbce",
       "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66"
+    },
+    {
+      "slot": "2026-12-16-05-a",
+      "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
+      "tweet_id": "2132932370395263003",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PNUT-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PNUTUSD",
+      "published_at": "2026-12-15T20:00:00+00:00",
+      "posted_at": "2026-12-15T20:14:40.033848+00:00",
+      "hook": "📉 $PNUT、24時間で-36.13％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
+      "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
     }
   ],
   "scheduled_checks": [
@@ -11663,10 +11681,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
-      "caption_hash": "cda4687565a36c1a8c960ac510189f9462b64fccd1372a38e89acf6a32bfca90"
+      "caption_hash": "cda4687565a36c1a8c960ac510189f9462b64fccd1372a38e89acf6a32bfca90",
+      "tweet_id": "2132932370395263003"
     }
   }
 }
