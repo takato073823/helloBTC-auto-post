@@ -2758,6 +2758,22 @@
       "follow_value": "次は12月18日の政策金利と声明文を確認します。",
       "content_fingerprint": "095e2ec3d30cedafea2a0ee39cb235a27b90c0b4dfa5e9b010a7649d1e7eb89b",
       "event_fingerprint": "50a964e222c54ecc8c2b830b3902a8d809edb2b2a3cb0c60e5b5f5cb7917b184"
+    },
+    {
+      "slot": "2026-12-15-17-a",
+      "post_id": "inu_auto_bdfb529901edb6",
+      "tweet_id": "2132748819469332794",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "posted_at": "2026-12-15T08:05:17.994005+00:00",
+      "hook": "📉IBIT純資産、330億ドル台へ",
+      "follow_value": "次は翌営業日の純資産と発行済み口数を確認する。",
+      "content_fingerprint": "f4917daac052efa92fb69a69456799b49b159c441b6f483d4f963745485bbbce",
+      "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66"
     }
   ],
   "posted_ids": [
@@ -2941,24 +2957,10 @@
     "inu_market_2026_12_12_03_a_crypto-ltc-usd",
     "inu_market_2026_12_12_11_a_crypto-pearl-usd",
     "inu_auto_53679cd00216cd",
-    "inu_auto_856f666618078f"
+    "inu_auto_856f666618078f",
+    "inu_auto_bdfb529901edb6"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-15-17-a",
-      "post_id": "inu_auto_bdfb529901edb6",
-      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011",
-      "topic_type": "etf_flow",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-15T08:03:47.303333+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-15T08:33:47.303333+00:00",
-      "content_fingerprint": "f4917daac052efa92fb69a69456799b49b159c441b6f483d4f963745485bbbce",
-      "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5774,6 +5776,22 @@
       "follow_value": "次は12月18日の政策金利と声明文を確認します。",
       "content_fingerprint": "095e2ec3d30cedafea2a0ee39cb235a27b90c0b4dfa5e9b010a7649d1e7eb89b",
       "event_fingerprint": "50a964e222c54ecc8c2b830b3902a8d809edb2b2a3cb0c60e5b5f5cb7917b184"
+    },
+    {
+      "slot": "2026-12-15-17-a",
+      "post_id": "inu_auto_bdfb529901edb6",
+      "tweet_id": "2132748819469332794",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011",
+      "published_at": "2026-12-14T00:00:00-05:00",
+      "posted_at": "2026-12-15T08:05:17.994005+00:00",
+      "hook": "📉IBIT純資産、330億ドル台へ",
+      "follow_value": "次は翌営業日の純資産と発行済み口数を確認する。",
+      "content_fingerprint": "f4917daac052efa92fb69a69456799b49b159c441b6f483d4f963745485bbbce",
+      "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66"
     }
   ],
   "scheduled_checks": [
@@ -11603,10 +11621,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_auto_bdfb529901edb6",
-      "caption_hash": "3b5c7031a20a43b12e0f2b7baaa4465e2c10ee017e88b7e592dbb729873452f6"
+      "caption_hash": "3b5c7031a20a43b12e0f2b7baaa4465e2c10ee017e88b7e592dbb729873452f6",
+      "tweet_id": "2132748819469332794"
     }
   }
 }
