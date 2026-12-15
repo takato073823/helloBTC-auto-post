@@ -2943,7 +2943,22 @@
     "inu_auto_53679cd00216cd",
     "inu_auto_856f666618078f"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-15-17-a",
+      "post_id": "inu_auto_bdfb529901edb6",
+      "source_url": "https://www.ishares.com/us/products/overview-v3-ishares-fund-data?portfolioId=333011",
+      "topic_type": "etf_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-15T08:03:47.303333+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-15T08:33:47.303333+00:00",
+      "content_fingerprint": "f4917daac052efa92fb69a69456799b49b159c441b6f483d4f963745485bbbce",
+      "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6303,48 +6318,11 @@
       "result": "no_verified_candidate"
     }
   ],
-  "research_queue": [
-    {
-      "candidate": {
-        "has_candidate": true,
-        "skip_reason": "",
-        "topic_type": "prediction_market_shift",
-        "hook": "📉予測市場、$BTCの46,000〜48,000ドルが49%",
-        "facts": [
-          "Polymarketでは12月15日の$BTC価格帯で46,000〜48,000ドルが49%。",
-          "次点の48,000〜50,000ドルは24%で、取引量は約4.71万ドル。"
-        ],
-        "opinion": "短期参加者の中心レンジは下寄りですが、予測市場の確率であり確定情報ではありません。",
-        "source_name": "Polymarket",
-        "source_url": "https://polymarket.com/event/bitcoin-price-on-december-15-2026?marketSlug=will-the-price-of-bitcoin-be-between-48000-50000-on-december-15-2026&outcomeIndex=1",
-        "published_at": "2026-12-15T01:03:33+09:00",
-        "evidence_anchor": "46,000-48,000 at 49%",
-        "evidence_as_primary": true,
-        "visual_route": "official_data_crop",
-        "tags": [
-          "$BTC",
-          "予測市場"
-        ],
-        "why_now": "12月15日の決済を前に、価格帯の中心確率が更新されています。",
-        "reader_interest": "市場参加者が想定する短期レンジを数字で把握できます。",
-        "follow_value": "次は決済時刻までの確率変化とBinance価格を確認します。",
-        "is_primary_source": true,
-        "corroborating_source_urls": [],
-        "focus_signal_url": ""
-      },
-      "sources": [
-        {
-          "url": "https://polymarket.com/event/bitcoin-price-on-december-15-2026?marketSlug=will-the-price-of-bitcoin-be-between-48000-50000-on-december-15-2026&outcomeIndex=1",
-          "title": ""
-        }
-      ],
-      "queued_at": "2026-12-14T16:03:33.921610+00:00"
-    }
-  ],
+  "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-14T16:03:33.921610+00:00",
-      "count": 86901,
+      "checked_at": "2026-12-15T08:03:47.303333+00:00",
+      "count": 85583,
       "fastest_fee": 1
     }
   },
@@ -7635,9 +7613,9 @@
   "api_usage": {
     "jst_date": "2026-12-15",
     "counts": {
-      "grok_x_search": 1,
-      "openai_web_search": 1,
-      "grok_editorial": 1
+      "grok_x_search": 2,
+      "openai_web_search": 2,
+      "grok_editorial": 2
     },
     "claims": [
       {
@@ -7651,6 +7629,18 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-14T16:03:33.921610+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-15T08:03:47.303333+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-15T08:03:47.303333+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-15T08:03:47.303333+00:00"
       }
     ]
   },
@@ -11587,6 +11577,36 @@
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_3e1bb5d66ee5dd",
       "caption_hash": "52bf287edabfd4e0ca6b432f702864d4af7895eb0c80bb71c486092eab8c3ba2"
+    },
+    "2026-12-15-17-a": {
+      "slot": "2026-12-15-17-a",
+      "researched_at": "2026-12-15T08:03:47.303333+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_auto_bdfb529901edb6",
+      "caption_hash": "3b5c7031a20a43b12e0f2b7baaa4465e2c10ee017e88b7e592dbb729873452f6"
     }
   }
 }
