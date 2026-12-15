@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32597899763",
-      "started_at": "2026-08-22T20:52:34.472716+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-23-05-a",
-      "post_id": "inu_overseas_kol_2091247785425375699",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "6038ac2355137417e3f217a1ffdc9394fc2b0d2c62f462f7b4a2afe75cf3b547",
-      "event_fingerprint": "6eb717be3fc35182316566137af5d852a10a070f751fa572b2a652be8c3eaa1a",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-22T20:52:34.611030+00:00"
-    },
-    {
       "run_id": "32601350401",
       "started_at": "2026-08-22T22:03:41.553189+00:00",
       "completed_at": "2026-08-22T22:04:10.788619+00:00",
@@ -5417,6 +5400,27 @@
       "event_fingerprint": "15d4add483700399cdf6d1c6ce7b98030e106feb0b16514f393c7ec3c3ac8e66",
       "status": "published",
       "completed_at": "2026-12-15T08:05:18.010785+00:00"
+    },
+    {
+      "run_id": "49636534925",
+      "started_at": "2026-12-15T20:12:38.640278+00:00",
+      "completed_at": "2026-12-15T20:14:35.020027+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-16-05-a",
+      "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
+      "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
     }
   ]
 }

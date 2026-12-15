@@ -2960,7 +2960,22 @@
     "inu_auto_856f666618078f",
     "inu_auto_bdfb529901edb6"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-16-05-a",
+      "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PNUTUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PNUT-USD",
+      "reserved_at": "2026-12-15T20:12:38.647019+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-15T20:42:38.647019+00:00",
+      "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
+      "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6339,9 +6354,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-15T08:03:47.303333+00:00",
-      "count": 85583,
-      "fastest_fee": 1
+      "checked_at": "2026-12-15T20:12:38.647019+00:00",
+      "count": 91314,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -7629,36 +7644,32 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-15",
+    "jst_date": "2026-12-16",
     "counts": {
-      "grok_x_search": 2,
+      "grok_x_search": 1,
       "openai_web_search": 2,
       "grok_editorial": 2
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2026-12-14T16:03:33.921610+00:00"
+        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-14T16:03:33.921610+00:00"
+        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-14T16:03:33.921610+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-15T08:03:47.303333+00:00"
+        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-15T08:03:47.303333+00:00"
+        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-15T08:03:47.303333+00:00"
+        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
       }
     ]
   },
@@ -11626,6 +11637,36 @@
       "post_id": "inu_auto_bdfb529901edb6",
       "caption_hash": "3b5c7031a20a43b12e0f2b7baaa4465e2c10ee017e88b7e592dbb729873452f6",
       "tweet_id": "2132748819469332794"
+    },
+    "2026-12-16-05-a": {
+      "slot": "2026-12-16-05-a",
+      "researched_at": "2026-12-15T20:12:38.647019+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_16_05_a_crypto-pnut-usd",
+      "caption_hash": "cda4687565a36c1a8c960ac510189f9462b64fccd1372a38e89acf6a32bfca90"
     }
   }
 }
