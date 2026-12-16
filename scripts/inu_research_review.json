@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-15T22:17:37.933193+00:00",
-  "slot": "2026-12-16-07-a",
+  "generated_at": "2026-12-16T00:13:12.695405+00:00",
+  "slot": "2026-12-16-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-14T22:17:37.933193+00:00",
-    "to": "2026-12-15T22:17:37.933193+00:00"
+    "from": "2026-12-15T00:13:12.695405+00:00",
+    "to": "2026-12-16T00:13:12.695405+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "🏦英中銀、ステーブルコイン最終枠\n\n英中銀がポンド建てシステミック型ステーブルコインの最終方針を公表した。\n保有者の額面償還権と準備資産保護を制度に組み込む。\n\nステーブルコインを決済インフラとして扱う基準が具体化しました。"
+    ],
+    "public_compact_post": "🏦英中銀、ステーブルコイン最終枠\n\n英中銀がポンド建てシステミック型ステーブルコインの最終方針を公表した。\n保有者の額面償還権と準備資産保護を制度に組み込む。\n\nステーブルコインを決済インフラとして扱う基準が具体化しました。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,49 +24,101 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "policy_household",
+    "selected_hook": "🏦英中銀、ステーブルコイン最終枠",
+    "verified_facts": [
+      "英中銀がポンド建てシステミック型ステーブルコインの最終方針を公表した。",
+      "保有者の額面償還権と準備資産保護を制度に組み込む。"
+    ],
+    "market_or_user_impact": "発行者の準備資産と償還条件が明文化された。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "2027年の英中銀・FCA共同文書を確認する。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "Bank of England",
+      "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+      "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 25,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 1,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 2,
+          "used": 3,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 3,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "OpenAIのGPT-6.3 Astraが破損文書を1スキャンで復元",
+          "url": "https://x.com/WatcherGuru/status/2132960939938894127",
+          "published": "2026-12-15T22:08:11+00:00"
+        }
+      ]
     },
-    "candidate_shortlist": [],
+    "candidate_shortlist": [
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "🏛️SEC、トークン化ETFを容認",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+        "why_now": "2026年12月15日にSECの方針が公開された。"
+      },
+      {
+        "topic_type": "institutional_custody",
+        "hook": "⚠️Coinbase、$BTC保管を量子対策",
+        "published_at": "2026-12-10T00:00:00+00:00",
+        "source_url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
+        "why_now": "追加ウォレットの移行開始日が2026年12月16日。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🏦英中銀、ステーブルコイン最終枠",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+        "why_now": "2026年12月15日に最終政策文書が公開された。"
+      },
+      {
+        "topic_type": "market_microstructure",
+        "hook": "📊$BTC、低手数料ブロック続く",
+        "published_at": "2026-12-15T08:58:41+00:00",
+        "source_url": "https://luminex.mempool.space/block/00000000000000000000b17c19971550c73438a5fb46bb1650acef8312b08301",
+        "why_now": "直近24時間内のブロック実測値でネットワーク混雑を確認できる。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉IBIT純資産、330億ドル規模",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-spot-bitcoin-trust-etf",
+        "why_now": "12月14日時点の公式残高が更新されている。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "📉FRB、政策金利4〜4.25％を維持",
+        "published_at": "2026-12-09T19:00:00+00:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm",
+        "why_now": "直近24時間ではないため速報扱いせず、現在の価格環境を支える政策要因として採用。"
+      }
+    ],
     "rejected_reasons": []
   }
 }
