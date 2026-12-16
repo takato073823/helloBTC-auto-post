@@ -2806,6 +2806,22 @@
       "follow_value": "2027年の英中銀・FCA共同文書を確認する。",
       "content_fingerprint": "db2b4d66eb4a3306607f51e0c88b240bb760a3a0961de19834a410d670e9e5c6",
       "event_fingerprint": "6bbedfccddaec06b66e32f09c10b86b14ec4158f4d142cc5db5813f41db749a7"
+    },
+    {
+      "slot": "2026-12-16-13-a",
+      "post_id": "inu_auto_2b5de224876412",
+      "tweet_id": "2133050829317738640",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "posted_at": "2026-12-16T04:05:22.829555+00:00",
+      "hook": "🏦日銀、17〜18日に政策会合",
+      "follow_value": "次は政策金利の変更有無と声明文です。",
+      "content_fingerprint": "17cef2300e8131af662e5215e86f94f06b42a41b4449c9e48d0e5af6038d0e37",
+      "event_fingerprint": "afccc921363609b685a81421a69f99ba32ce80bd2962d6ad2b3c34668cd6c70c"
     }
   ],
   "posted_ids": [
@@ -2992,24 +3008,10 @@
     "inu_auto_856f666618078f",
     "inu_auto_bdfb529901edb6",
     "inu_market_2026_12_16_05_a_crypto-pnut-usd",
-    "inu_auto_7a74a8da240051"
+    "inu_auto_7a74a8da240051",
+    "inu_auto_2b5de224876412"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-16-13-a",
-      "post_id": "inu_auto_2b5de224876412",
-      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-16T04:03:41.949370+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-16T04:33:41.949370+00:00",
-      "content_fingerprint": "17cef2300e8131af662e5215e86f94f06b42a41b4449c9e48d0e5af6038d0e37",
-      "event_fingerprint": "afccc921363609b685a81421a69f99ba32ce80bd2962d6ad2b3c34668cd6c70c"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5873,6 +5875,22 @@
       "follow_value": "2027年の英中銀・FCA共同文書を確認する。",
       "content_fingerprint": "db2b4d66eb4a3306607f51e0c88b240bb760a3a0961de19834a410d670e9e5c6",
       "event_fingerprint": "6bbedfccddaec06b66e32f09c10b86b14ec4158f4d142cc5db5813f41db749a7"
+    },
+    {
+      "slot": "2026-12-16-13-a",
+      "post_id": "inu_auto_2b5de224876412",
+      "tweet_id": "2133050829317738640",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu",
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "posted_at": "2026-12-16T04:05:22.829555+00:00",
+      "hook": "🏦日銀、17〜18日に政策会合",
+      "follow_value": "次は政策金利の変更有無と声明文です。",
+      "content_fingerprint": "17cef2300e8131af662e5215e86f94f06b42a41b4449c9e48d0e5af6038d0e37",
+      "event_fingerprint": "afccc921363609b685a81421a69f99ba32ce80bd2962d6ad2b3c34668cd6c70c"
     }
   ],
   "scheduled_checks": [
@@ -11922,10 +11940,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_2b5de224876412",
-      "caption_hash": "e73554b255ac969e8a17e429b40fd66eb83425d10a1c5952627e36d65d9b377a"
+      "caption_hash": "e73554b255ac969e8a17e429b40fd66eb83425d10a1c5952627e36d65d9b377a",
+      "tweet_id": "2133050829317738640"
     }
   }
 }
