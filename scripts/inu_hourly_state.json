@@ -2790,6 +2790,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
       "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
+    },
+    {
+      "slot": "2026-12-16-09-a",
+      "post_id": "inu_auto_7a74a8da240051",
+      "tweet_id": "2132992723292668327",
+      "topic_type": "policy_household",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "posted_at": "2026-12-16T00:14:29.229087+00:00",
+      "hook": "🏦英中銀、ステーブルコイン最終枠",
+      "follow_value": "2027年の英中銀・FCA共同文書を確認する。",
+      "content_fingerprint": "db2b4d66eb4a3306607f51e0c88b240bb760a3a0961de19834a410d670e9e5c6",
+      "event_fingerprint": "6bbedfccddaec06b66e32f09c10b86b14ec4158f4d142cc5db5813f41db749a7"
     }
   ],
   "posted_ids": [
@@ -2975,24 +2991,10 @@
     "inu_auto_53679cd00216cd",
     "inu_auto_856f666618078f",
     "inu_auto_bdfb529901edb6",
-    "inu_market_2026_12_16_05_a_crypto-pnut-usd"
+    "inu_market_2026_12_16_05_a_crypto-pnut-usd",
+    "inu_auto_7a74a8da240051"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-16-09-a",
-      "post_id": "inu_auto_7a74a8da240051",
-      "source_url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
-      "topic_type": "policy_household",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-16T00:13:12.695405+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-16T00:43:12.695405+00:00",
-      "content_fingerprint": "db2b4d66eb4a3306607f51e0c88b240bb760a3a0961de19834a410d670e9e5c6",
-      "event_fingerprint": "6bbedfccddaec06b66e32f09c10b86b14ec4158f4d142cc5db5813f41db749a7"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5840,6 +5842,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "1afcffc798fb44ebc818f80e668ad45e540d8c107f9347de84b50f5152636acb",
       "event_fingerprint": "96e3bd7ce31d9eadc67d407910c8cd655ed5ddb230ececb2356588a32f22e93b"
+    },
+    {
+      "slot": "2026-12-16-09-a",
+      "post_id": "inu_auto_7a74a8da240051",
+      "tweet_id": "2132992723292668327",
+      "topic_type": "policy_household",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "posted_at": "2026-12-16T00:14:29.229087+00:00",
+      "hook": "🏦英中銀、ステーブルコイン最終枠",
+      "follow_value": "2027年の英中銀・FCA共同文書を確認する。",
+      "content_fingerprint": "db2b4d66eb4a3306607f51e0c88b240bb760a3a0961de19834a410d670e9e5c6",
+      "event_fingerprint": "6bbedfccddaec06b66e32f09c10b86b14ec4158f4d142cc5db5813f41db749a7"
     }
   ],
   "scheduled_checks": [
@@ -11805,10 +11823,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_7a74a8da240051",
-      "caption_hash": "acc662cbd22f8bd6d0b3566e132fad0d7a13877a5ad1d80f6f8699e920016b66"
+      "caption_hash": "acc662cbd22f8bd6d0b3566e132fad0d7a13877a5ad1d80f6f8699e920016b66",
+      "tweet_id": "2132992723292668327"
     }
   }
 }
