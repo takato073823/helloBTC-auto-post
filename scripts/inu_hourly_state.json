@@ -2854,6 +2854,22 @@
       "follow_value": "次は1月に予定される最初の3案件の企業名、募集条件、投資家適格性を確認する。",
       "content_fingerprint": "fb36240a020b34ca3f35a1bc69f55b127cb8a57aa16dd85e9b0d6bf4409edf92",
       "event_fingerprint": "5edac21258f514ee51c70931b1f50a4861d054e2d1d7cc4697d575b3ee7fbaeb"
+    },
+    {
+      "slot": "2026-12-18-05-a",
+      "post_id": "inu_auto_1e8d460fbed68b",
+      "tweet_id": "2133657089494987166",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.base.org/blog/post-quantum-working-group",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "posted_at": "2026-12-17T20:14:26.503055+00:00",
+      "hook": "📈Base、量子耐性対応を2027年へ",
+      "follow_value": "次はBaseテストネットの対応ウォレット数を確認する。",
+      "content_fingerprint": "185d82780d623cb73e7fe5e2e78a4900ac1c3a906a059cfffc5421135c1f2c02",
+      "event_fingerprint": "5dcba3e3a88404a790eb68d4772f8ad64138182c1b7c748877295125d16eba30"
     }
   ],
   "posted_ids": [
@@ -3043,24 +3059,10 @@
     "inu_auto_7a74a8da240051",
     "inu_auto_2b5de224876412",
     "inu_market_2026_12_17_15_a_crypto-pepe-usd",
-    "inu_auto_f627b41a8acc9d"
+    "inu_auto_f627b41a8acc9d",
+    "inu_auto_1e8d460fbed68b"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-18-05-a",
-      "post_id": "inu_auto_1e8d460fbed68b",
-      "source_url": "https://www.base.org/blog/post-quantum-working-group",
-      "topic_type": "adoption_kpi",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-17T20:13:14.034734+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-17T20:43:14.034734+00:00",
-      "content_fingerprint": "185d82780d623cb73e7fe5e2e78a4900ac1c3a906a059cfffc5421135c1f2c02",
-      "event_fingerprint": "5dcba3e3a88404a790eb68d4772f8ad64138182c1b7c748877295125d16eba30"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5972,6 +5974,22 @@
       "follow_value": "次は1月に予定される最初の3案件の企業名、募集条件、投資家適格性を確認する。",
       "content_fingerprint": "fb36240a020b34ca3f35a1bc69f55b127cb8a57aa16dd85e9b0d6bf4409edf92",
       "event_fingerprint": "5edac21258f514ee51c70931b1f50a4861d054e2d1d7cc4697d575b3ee7fbaeb"
+    },
+    {
+      "slot": "2026-12-18-05-a",
+      "post_id": "inu_auto_1e8d460fbed68b",
+      "tweet_id": "2133657089494987166",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.base.org/blog/post-quantum-working-group",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "posted_at": "2026-12-17T20:14:26.503055+00:00",
+      "hook": "📈Base、量子耐性対応を2027年へ",
+      "follow_value": "次はBaseテストネットの対応ウォレット数を確認する。",
+      "content_fingerprint": "185d82780d623cb73e7fe5e2e78a4900ac1c3a906a059cfffc5421135c1f2c02",
+      "event_fingerprint": "5dcba3e3a88404a790eb68d4772f8ad64138182c1b7c748877295125d16eba30"
     }
   ],
   "scheduled_checks": [
@@ -12197,10 +12215,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_1e8d460fbed68b",
-      "caption_hash": "6534d3a07713a7df031750956d861eefed93b559bd233bfd8af1f298e82ee97a"
+      "caption_hash": "6534d3a07713a7df031750956d861eefed93b559bd233bfd8af1f298e82ee97a",
+      "tweet_id": "2133657089494987166"
     }
   }
 }
