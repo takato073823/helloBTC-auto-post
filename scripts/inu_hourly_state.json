@@ -2822,6 +2822,22 @@
       "follow_value": "次は政策金利の変更有無と声明文です。",
       "content_fingerprint": "17cef2300e8131af662e5215e86f94f06b42a41b4449c9e48d0e5af6038d0e37",
       "event_fingerprint": "afccc921363609b685a81421a69f99ba32ce80bd2962d6ad2b3c34668cd6c70c"
+    },
+    {
+      "slot": "2026-12-17-15-a",
+      "post_id": "inu_market_2026_12_17_15_a_crypto-pepe-usd",
+      "tweet_id": "2133443047882948781",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PEPE-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEPEUSD",
+      "published_at": "2026-12-17T06:00:00+00:00",
+      "posted_at": "2026-12-17T06:03:55.072819+00:00",
+      "hook": "📈 $PEPE、24時間で+9.38％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "960ccf3cf54ae1483cf5f9a82bf83693a09e7bd5430cec17b1d4c077c3bbcfd4",
+      "event_fingerprint": "8d2a0a277ccdd2b375cc33e542a1e84bb429273d3dda6c83547d7cc316a547c4"
     }
   ],
   "posted_ids": [
@@ -3009,24 +3025,10 @@
     "inu_auto_bdfb529901edb6",
     "inu_market_2026_12_16_05_a_crypto-pnut-usd",
     "inu_auto_7a74a8da240051",
-    "inu_auto_2b5de224876412"
+    "inu_auto_2b5de224876412",
+    "inu_market_2026_12_17_15_a_crypto-pepe-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-17-15-a",
-      "post_id": "inu_market_2026_12_17_15_a_crypto-pepe-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEPEUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:PEPE-USD",
-      "reserved_at": "2026-12-17T06:03:39.147726+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-17T06:33:39.147726+00:00",
-      "content_fingerprint": "960ccf3cf54ae1483cf5f9a82bf83693a09e7bd5430cec17b1d4c077c3bbcfd4",
-      "event_fingerprint": "8d2a0a277ccdd2b375cc33e542a1e84bb429273d3dda6c83547d7cc316a547c4"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -5906,6 +5908,22 @@
       "follow_value": "次は政策金利の変更有無と声明文です。",
       "content_fingerprint": "17cef2300e8131af662e5215e86f94f06b42a41b4449c9e48d0e5af6038d0e37",
       "event_fingerprint": "afccc921363609b685a81421a69f99ba32ce80bd2962d6ad2b3c34668cd6c70c"
+    },
+    {
+      "slot": "2026-12-17-15-a",
+      "post_id": "inu_market_2026_12_17_15_a_crypto-pepe-usd",
+      "tweet_id": "2133443047882948781",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PEPE-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEPEUSD",
+      "published_at": "2026-12-17T06:00:00+00:00",
+      "posted_at": "2026-12-17T06:03:55.072819+00:00",
+      "hook": "📈 $PEPE、24時間で+9.38％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "960ccf3cf54ae1483cf5f9a82bf83693a09e7bd5430cec17b1d4c077c3bbcfd4",
+      "event_fingerprint": "8d2a0a277ccdd2b375cc33e542a1e84bb429273d3dda6c83547d7cc316a547c4"
     }
   ],
   "scheduled_checks": [
@@ -11896,10 +11914,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_17_15_a_crypto-pepe-usd",
-      "caption_hash": "821842497b43cae981fad4f6d2ef8f102d48fb34acdd01d7964831764ff23ab6"
+      "caption_hash": "821842497b43cae981fad4f6d2ef8f102d48fb34acdd01d7964831764ff23ab6",
+      "tweet_id": "2133443047882948781"
     }
   }
 }
