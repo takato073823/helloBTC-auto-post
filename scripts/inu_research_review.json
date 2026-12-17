@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T12:03:46.325397+00:00",
-  "slot": "2026-12-17-21-a",
+  "generated_at": "2026-12-17T16:07:58.285266+00:00",
+  "slot": "2026-12-18-01-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-16T12:03:46.325397+00:00",
-    "to": "2026-12-17T12:03:46.325397+00:00"
+    "from": "2026-12-16T16:07:58.285266+00:00",
+    "to": "2026-12-17T16:07:58.285266+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "🏦 Payward、未上場株の資金調達・二次取引をオンチェーン化するxPOを開始\n\nPaywardは12月17日、未上場企業の株式をトークン化し、オンチェーンで資金調達と二次取引を行うxPOを開始した。\n\n未上場株の流動性を暗号資産インフラへ接続する大型構想が始まった。"
+    ],
+    "public_compact_post": "🏦 Payward、未上場株の資金調達・二次取引をオンチェーン化するxPOを開始\n\nPaywardは12月17日、未上場企業の株式をトークン化し、オンチェーンで資金調達と二次取引を行うxPOを開始した。\n\n未上場株の流動性を暗号資産インフラへ接続する大型構想が始まった。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,16 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "institutional_flow",
+    "selected_hook": "🏦 Payward、未上場株の資金調達・二次取引をオンチェーン化するxPOを開始",
+    "verified_facts": [
+      "Paywardは12月17日、未上場企業の株式をトークン化し、オンチェーンで資金調達と二次取引を行うxPOを開始した。",
+      "最初の3社は2027年1月に発行予定で、初回販売による調達額は合計10億ドル超を目標としている。トークンは基礎株式に1対1で裏付けられるが、IPOではなく、米国および米国人には提供されない。"
+    ],
+    "market_or_user_impact": "IPO前の企業株に連動する新商品が、どのような権利と制限を持つかを早期に理解できる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "次は1月に予定される最初の3案件の企業名、募集条件、投資家適格性を確認する。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "Payward",
+      "url": "https://www.payward.com/press-release/payward-launches-xpo",
+      "verified": true
     },
     "corroborating_sources": [],
     "x_discovery_signal_count": 24,
@@ -50,15 +55,15 @@
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 2,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 2,
+          "used": 3,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 4,
+          "used": 2,
           "limit": 8
         }
       },
@@ -66,59 +71,57 @@
     },
     "candidate_shortlist": [
       {
-        "topic_type": "developing_story",
-        "hook": "⚠️Kraken APIが部分障害",
-        "published_at": "2026-12-17T03:49:25+00:00",
-        "source_url": "https://status.kraken.com/api",
-        "why_now": "公式ステータスが過去24時間内に部分障害を示し、API利用者の注文・監視に直結するため。"
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、18日に政策判断",
+        "published_at": "2026-12-17T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en/about/calendar",
+        "why_now": "会合2日目で、12月18日の声明公表が予定されています。"
       },
       {
-        "topic_type": "whale_treasury",
-        "hook": "🏦MetaplanetがBTC保有を継続",
-        "published_at": "2026-12-17T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/en?lang=ja",
-        "why_now": "公式ダッシュボードが当日更新され、保有量と取得単価を同時に確認できるため。"
+        "topic_type": "supply_event",
+        "hook": "💵USDC流通額は683億ドル",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "source_url": "https://www.circle.com/usdc",
+        "why_now": "公式表示の最新流通額が確認でき、需給の土台を数値で把握できます。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Krakenで取引系メンテ実施",
+        "published_at": "2026-12-17T10:00:00+00:00",
+        "source_url": "https://status.kraken.com/history",
+        "why_now": "過去24時間に注文・デリバティブ関連の公式メンテナンスが記録されています。"
       },
       {
         "topic_type": "adoption_kpi",
-        "hook": "🏦USDC準備金を12月14日時点で更新",
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "source_url": "https://www.circle.com/transparency",
-        "why_now": "過去24時間内に公式透明性ページが取得され、最新の発行・償還指標を確認できるため。"
+        "hook": "📊USDC決済、累計50兆ドル超",
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "source_url": "https://www.circle.com/reports/internet-financial-system/usdc-and-circle-digital-assets",
+        "why_now": "公式レポートが決済累計と市場シェアを更新しています。"
       },
       {
-        "topic_type": "regulatory_rule_change",
-        "hook": "🏛️SECがオンチェーン融資を説明",
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/newsroom/whats-new?page=0&type=news",
-        "why_now": "SEC公式のWhat's Newに12月16日付の暗号資産関連文書が掲載されたため。"
+        "topic_type": "market_microstructure",
+        "hook": "⚠️Krakenのデリバティブを一時制限",
+        "published_at": "2026-12-17T08:16:00+00:00",
+        "source_url": "https://status.kraken.com/history",
+        "why_now": "過去24時間にデリバティブ取引の公式制限が発生しました。"
       },
       {
-        "topic_type": "macro_event",
-        "hook": "🏦FRBは政策金利4〜4.25％を維持",
-        "published_at": "2026-12-09T19:00:00+00:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
-        "why_now": "過去24時間の市場上昇報道がある中、現在の金利水準を確認する基準として有効なため。"
-      },
-      {
-        "topic_type": "policy_household",
-        "hook": "🤖OpenAIがAI利用拡大を報告",
-        "published_at": "2026-12-15T00:00:00+00:00",
-        "source_url": "https://openai.com/news/company-announcements?display=list",
-        "why_now": "米国企業の公式発表で、AI利用規模の新しい定量情報が確認できるため。"
+        "topic_type": "earnings",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
       }
     ],
     "rejected_reasons": [
-      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
       "一次探索2: この系統の鮮度上限を超えています",
       "一次探索3: この系統の鮮度上限を超えています",
       "一次探索4: 公式ページの説明だけでは自動投稿できません",
-      "一次探索5: この系統の鮮度上限を超えています",
-      "一次探索6: この系統の鮮度上限を超えています",
+      "一次探索5: HTTPSConnectionPool(host='status.kraken.com', port=443): Read timed out. (read timeout=12)",
+      "一次探索6: 米国企業IR・AI、日本企業IR、X話題の公式発表、ETFフローについて、過去24時間以内かつログイン不要の一次HTMLで、投稿に足る新規の数値・決定を確認できなかった。",
       "再探索1: 公表予定だけで具体的な変化がないため自動投稿できません",
-      "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索4: この系統の鮮度上限を超えています"
+      "再探索2: この系統の鮮度上限を超えています"
     ]
   }
 }
