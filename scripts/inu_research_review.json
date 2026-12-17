@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T10:03:43.982189+00:00",
-  "slot": "2026-12-17-19-a",
+  "generated_at": "2026-12-17T12:03:46.325397+00:00",
+  "slot": "2026-12-17-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-16T10:03:43.982189+00:00",
-    "to": "2026-12-17T10:03:43.982189+00:00"
+    "from": "2026-12-16T12:03:46.325397+00:00",
+    "to": "2026-12-17T12:03:46.325397+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +45,80 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 0,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 4,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken APIが部分障害",
+        "published_at": "2026-12-17T03:49:25+00:00",
+        "source_url": "https://status.kraken.com/api",
+        "why_now": "公式ステータスが過去24時間内に部分障害を示し、API利用者の注文・監視に直結するため。"
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🏦MetaplanetがBTC保有を継続",
+        "published_at": "2026-12-17T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/en?lang=ja",
+        "why_now": "公式ダッシュボードが当日更新され、保有量と取得単価を同時に確認できるため。"
+      },
+      {
+        "topic_type": "adoption_kpi",
+        "hook": "🏦USDC準備金を12月14日時点で更新",
+        "published_at": "2026-12-14T00:00:00+00:00",
+        "source_url": "https://www.circle.com/transparency",
+        "why_now": "過去24時間内に公式透明性ページが取得され、最新の発行・償還指標を確認できるため。"
+      },
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "🏛️SECがオンチェーン融資を説明",
+        "published_at": "2026-12-16T00:00:00+00:00",
+        "source_url": "https://www.sec.gov/newsroom/whats-new?page=0&type=news",
+        "why_now": "SEC公式のWhat's Newに12月16日付の暗号資産関連文書が掲載されたため。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦FRBは政策金利4〜4.25％を維持",
+        "published_at": "2026-12-09T19:00:00+00:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
+        "why_now": "過去24時間の市場上昇報道がある中、現在の金利水準を確認する基準として有効なため。"
+      },
+      {
+        "topic_type": "policy_household",
+        "hook": "🤖OpenAIがAI利用拡大を報告",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_url": "https://openai.com/news/company-announcements?display=list",
+        "why_now": "米国企業の公式発表で、AI利用規模の新しい定量情報が確認できるため。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索2: この系統の鮮度上限を超えています",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 公式ページの説明だけでは自動投稿できません",
+      "一次探索5: この系統の鮮度上限を超えています",
+      "一次探索6: この系統の鮮度上限を超えています",
+      "再探索1: 公表予定だけで具体的な変化がないため自動投稿できません",
+      "再探索2: この系統の鮮度上限を超えています",
+      "再探索3: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索4: この系統の鮮度上限を超えています"
+    ]
   }
 }
