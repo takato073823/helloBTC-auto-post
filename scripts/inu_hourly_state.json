@@ -3045,7 +3045,22 @@
     "inu_market_2026_12_17_15_a_crypto-pepe-usd",
     "inu_auto_f627b41a8acc9d"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-18-05-a",
+      "post_id": "inu_auto_1e8d460fbed68b",
+      "source_url": "https://www.base.org/blog/post-quantum-working-group",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-17T20:13:14.034734+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-17T20:43:14.034734+00:00",
+      "content_fingerprint": "185d82780d623cb73e7fe5e2e78a4900ac1c3a906a059cfffc5421135c1f2c02",
+      "event_fingerprint": "5dcba3e3a88404a790eb68d4772f8ad64138182c1b7c748877295125d16eba30"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6540,9 +6555,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-17T16:07:58.285266+00:00",
-      "count": 111911,
-      "fastest_fee": 1
+      "checked_at": "2026-12-17T20:13:14.034734+00:00",
+      "count": 117031,
+      "fastest_fee": 4
     }
   },
   "delivery_failures": [
@@ -7832,9 +7847,9 @@
   "api_usage": {
     "jst_date": "2026-12-18",
     "counts": {
-      "grok_x_search": 1,
-      "openai_web_search": 2,
-      "grok_editorial": 3
+      "grok_x_search": 2,
+      "openai_web_search": 3,
+      "grok_editorial": 4
     },
     "claims": [
       {
@@ -7860,6 +7875,18 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-17T16:07:58.285266+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-17T20:13:14.034734+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-17T20:13:14.034734+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-17T20:13:14.034734+00:00"
       }
     ]
   },
@@ -12144,6 +12171,36 @@
       "post_id": "inu_auto_f627b41a8acc9d",
       "caption_hash": "399e560796386593024dc2740160ea56b9ce75b87d4992ed1c00edea5d66d3c5",
       "tweet_id": "2133595730728366465"
+    },
+    "2026-12-18-05-a": {
+      "slot": "2026-12-18-05-a",
+      "researched_at": "2026-12-17T20:13:14.034734+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_1e8d460fbed68b",
+      "caption_hash": "6534d3a07713a7df031750956d861eefed93b559bd233bfd8af1f298e82ee97a"
     }
   }
 }
