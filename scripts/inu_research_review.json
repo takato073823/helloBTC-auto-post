@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-16T04:03:41.949370+00:00",
-  "slot": "2026-12-16-13-a",
+  "generated_at": "2026-12-17T06:03:39.147726+00:00",
+  "slot": "2026-12-17-15-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-15T04:03:41.949370+00:00",
-    "to": "2026-12-16T04:03:41.949370+00:00"
+    "from": "2026-12-16T06:03:39.147726+00:00",
+    "to": "2026-12-17T06:03:39.147726+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦日銀、17〜18日に政策会合\n\n日銀の次回金融政策決定会合は12月17〜18日に開催予定。\n現在の無担保コール翌日物金利の誘導目標は約1.25％。\n\n円金利と為替の変動が暗号資産のリスク選好を左右します。"
+      "📈 $PEPE、24時間で+9.38％"
     ],
-    "public_compact_post": "🏦日銀、17〜18日に政策会合\n\n日銀の次回金融政策決定会合は12月17〜18日に開催予定。\n現在の無担保コール翌日物金利の誘導目標は約1.25％。\n\n円金利と為替の変動が暗号資産のリスク選好を左右します。"
+    "public_compact_post": "📈 $PEPE、24時間で+9.38％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.000004。24時間で+9.38％の上昇。\n3日高値0.000004、安値0.000003。レンジ内98％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,22 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "macro_event",
-    "selected_hook": "🏦日銀、17〜18日に政策会合",
-    "verified_facts": [
-      "日銀の次回金融政策決定会合は12月17〜18日に開催予定。",
-      "現在の無担保コール翌日物金利の誘導目標は約1.25％。"
-    ],
-    "market_or_user_impact": "日銀の決定や総裁発言が円相場を通じて$BTCの値動きに波及します。",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $PEPE、24時間で+9.38％",
+    "verified_facts": [],
+    "market_or_user_impact": "PEPEの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は政策金利の変更有無と声明文です。",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
-      "name": "日本銀行",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu",
-      "verified": true
+      "name": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-PEPEUSD",
+      "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -50,74 +47,26 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 3,
+          "used": 0,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 5,
+          "used": 0,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 4,
+          "used": 0,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "⚠️SEC、トークン化ETFを容認",
-        "published_at": "2026-12-15T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
-        "why_now": "従来型ETFとブロックチェーン上の保有記録を同一商品で併用できる判断が出たため。"
-      },
-      {
-        "topic_type": "whale_treasury",
-        "hook": "⚠️メタプラネット、BTC売却を明記",
-        "published_at": "2026-12-04T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/en/disclosures",
-        "why_now": "企業の保有方針と購入目標が変わり、機関需要の見方を修正する材料になるため。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "🏦Circle、USDC残高を週次開示",
-        "published_at": "2026-12-14T00:00:00+00:00",
-        "source_url": "https://www.circle.com/transparency",
-        "why_now": "過去7日・30日の発行と償還の変化を確認でき、市場流動性の変化を測れるため。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦日銀、17〜18日に政策会合",
-        "published_at": "2026-12-16T00:00:00+09:00",
-        "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu",
-        "why_now": "日本時間12月17〜18日の政策判断を目前に控え、円金利と市場ポジションへの影響が出やすいため。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "📊Bitcoin、未確認取引が8.8万件",
-        "published_at": "2026-12-16T13:03:41+09:00",
-        "source_url": "https://mempool.space",
-        "why_now": "現在のネットワーク混雑と手数料をリアルタイムで確認できるため。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Coinbaseの先物取引障害は解消",
-        "published_at": "2026-12-15T05:52:00+00:00",
-        "source_url": "https://status.coinbase.com/history",
-        "why_now": "過去24時間内に更新された取引所障害履歴として、利用者の執行リスクを確認できるため。"
-      }
-    ],
-    "rejected_reasons": [
-      "トレンド優先探索1: 根拠原文が一次資料ページ内に確認できません",
-      "トレンド優先探索2: 規制当局名・新ルール名・具体的な変更が不足しています",
-      "トレンド優先探索3: 同じ一次資料は投稿済みまたは予約済みです",
-      "トレンド優先探索4: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }

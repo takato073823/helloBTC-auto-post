@@ -3011,7 +3011,22 @@
     "inu_auto_7a74a8da240051",
     "inu_auto_2b5de224876412"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-17-15-a",
+      "post_id": "inu_market_2026_12_17_15_a_crypto-pepe-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-PEPEUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:PEPE-USD",
+      "reserved_at": "2026-12-17T06:03:39.147726+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-17T06:33:39.147726+00:00",
+      "content_fingerprint": "960ccf3cf54ae1483cf5f9a82bf83693a09e7bd5430cec17b1d4c077c3bbcfd4",
+      "event_fingerprint": "8d2a0a277ccdd2b375cc33e542a1e84bb429273d3dda6c83547d7cc316a547c4"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6447,49 +6462,12 @@
       "result": "no_verified_candidate"
     }
   ],
-  "research_queue": [
-    {
-      "candidate": {
-        "has_candidate": true,
-        "skip_reason": "",
-        "topic_type": "onchain",
-        "hook": "📊Bitcoin、未確認取引が8.8万件",
-        "facts": [
-          "mempool.spaceでは未確認トランザクションが約88,052件。",
-          "高優先手数料は約2 sat/vBで、平均ブロック時間は約9.5分。"
-        ],
-        "opinion": "混雑は見られる一方、手数料急騰を伴う局面ではありません。",
-        "source_name": "mempool.space",
-        "source_url": "https://mempool.space/",
-        "published_at": "2026-12-16T13:03:41+09:00",
-        "evidence_anchor": "Unconfirmed 88,052 TXs",
-        "evidence_as_primary": true,
-        "visual_route": "official_data_crop",
-        "tags": [
-          "Bitcoin",
-          "mempool\",\"onchain\",\"fees\"],"
-        ],
-        "why_now": "現在のネットワーク混雑と手数料をリアルタイムで確認できるため。",
-        "reader_interest": "送金詰まりや手数料上昇の有無を、価格ニュースとは別に判断できます。",
-        "follow_value": "次は未確認件数と高優先手数料の1時間変化です。",
-        "is_primary_source": true,
-        "corroborating_source_urls": [],
-        "focus_signal_url": ""
-      },
-      "sources": [
-        {
-          "url": "https://mempool.space",
-          "title": ""
-        }
-      ],
-      "queued_at": "2026-12-16T04:03:41.949370+00:00"
-    }
-  ],
+  "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-16T04:03:41.949370+00:00",
-      "count": 89315,
-      "fastest_fee": 1
+      "checked_at": "2026-12-17T06:03:39.147726+00:00",
+      "count": 108049,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -7777,62 +7755,9 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-16",
-    "counts": {
-      "grok_x_search": 3,
-      "openai_web_search": 4,
-      "grok_editorial": 5
-    },
-    "claims": [
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-15T20:12:38.647019+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-16T00:13:12.695405+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-16T00:13:12.695405+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-16T00:13:12.695405+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-16T04:03:41.949370+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-16T04:03:41.949370+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-16T04:03:41.949370+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-16T04:03:41.949370+00:00"
-      }
-    ]
+    "jst_date": "2026-12-17",
+    "counts": {},
+    "claims": []
   },
   "success_case_audit": {
     "2026-11-18-17-a": {
@@ -11945,6 +11870,36 @@
       "post_id": "inu_auto_2b5de224876412",
       "caption_hash": "e73554b255ac969e8a17e429b40fd66eb83425d10a1c5952627e36d65d9b377a",
       "tweet_id": "2133050829317738640"
+    },
+    "2026-12-17-15-a": {
+      "slot": "2026-12-17-15-a",
+      "researched_at": "2026-12-17T06:03:39.147726+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_17_15_a_crypto-pepe-usd",
+      "caption_hash": "821842497b43cae981fad4f6d2ef8f102d48fb34acdd01d7964831764ff23ab6"
     }
   }
 }
