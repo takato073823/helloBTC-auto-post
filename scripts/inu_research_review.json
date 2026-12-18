@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T04:03:49.557945+00:00",
-  "slot": "2026-12-18-13-a",
+  "generated_at": "2026-12-18T08:02:49.314729+00:00",
+  "slot": "2026-12-18-17-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-17T04:03:49.557945+00:00",
-    "to": "2026-12-18T04:03:49.557945+00:00"
+    "from": "2026-12-17T08:02:49.314729+00:00",
+    "to": "2026-12-18T08:02:49.314729+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🌐 Circle、$USDCの累計オンチェーン決済額が50兆ドル超と報告\n\nCircleの公式レポートは、$USDCが累計で50兆ドル超のオンチェーン決済を支えたと記載している。\n\n規制対応型ステーブルコインが決済インフラとして拡大していることを示す数字です。"
+      "📈 $EGLD、24時間で+37.91％"
     ],
-    "public_compact_post": "🌐 Circle、$USDCの累計オンチェーン決済額が50兆ドル超と報告\n\nCircleの公式レポートは、$USDCが累計で50兆ドル超のオンチェーン決済を支えたと記載している。\n\n規制対応型ステーブルコインが決済インフラとして拡大していることを示す数字です。"
+    "public_compact_post": "📈 $EGLD、24時間で+37.91％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 2.520。24時間で+37.91％の上昇。\n3日高値2.860、安値1.744。レンジ内70％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,26 +24,23 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "adoption_kpi",
-    "selected_hook": "🌐 Circle、USDCの累計オンチェーン決済額が50兆ドル超と報告",
-    "verified_facts": [
-      "Circleの公式レポートは、USDCが累計で50兆ドル超のオンチェーン決済を支えたと記載している。",
-      "同レポートでは、USDCがステーブルコイン流通量の29％、取引量の40％を占めると説明している。"
-    ],
-    "market_or_user_impact": "価格ではなく、暗号資産が実際の決済・資金移動でどれだけ使われているかを数字で把握できます。",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $EGLD、24時間で+37.91％",
+    "verified_facts": [],
+    "market_or_user_impact": "EGLDの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次に確認する対象は、USDCの流通量とオンチェーン取引量が次回更新で増減するかどうか。",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
-      "name": "Circle",
-      "url": "https://www.circle.com/reports/internet-financial-system/usdc-and-circle-digital-assets",
-      "verified": true
+      "name": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-EGLDUSD",
+      "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 1,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 1,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "hermes_packet": {
         "signal_count": 0,
@@ -67,19 +64,9 @@
           "limit": 8
         }
       },
-      "xai_signal_shortlist": [
-        {
-          "title": "日銀、政策金利を0.25％引き上げ1.50％に",
-          "url": "https://x.com/WatcherGuru/status/2133759460539609361",
-          "published": "2026-12-18T03:01:13+00:00"
-        }
-      ]
+      "xai_signal_shortlist": []
     },
     "candidate_shortlist": [],
-    "rejected_reasons": [
-      "再探索1: 24時間以内の新しい一次資料で、上記3件と異なる発表主体・テーマを追加確認できなかった。",
-      "再探索2: 根拠原文が一次資料ページ内に確認できません",
-      "再探索3: 需給イベントの数量・金額・比率が不足しています"
-    ]
+    "rejected_reasons": []
   }
 }
