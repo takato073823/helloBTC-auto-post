@@ -2870,6 +2870,22 @@
       "follow_value": "次はBaseテストネットの対応ウォレット数を確認する。",
       "content_fingerprint": "185d82780d623cb73e7fe5e2e78a4900ac1c3a906a059cfffc5421135c1f2c02",
       "event_fingerprint": "5dcba3e3a88404a790eb68d4772f8ad64138182c1b7c748877295125d16eba30"
+    },
+    {
+      "slot": "2026-12-18-09-a",
+      "post_id": "inu_auto_583cbe71877ab5",
+      "tweet_id": "2133718555506221528",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "posted_at": "2026-12-18T00:18:41.146003+00:00",
+      "hook": "🏦 日銀会合、12月18日に終了",
+      "follow_value": "次は声明文の金利水準と投票結果を確認します。",
+      "content_fingerprint": "882ce9c0c874d09f5e98034a71a60ff7dff20a675df37f6899858970281d0698",
+      "event_fingerprint": "fe490995657cd84903cad6be3612b95134212a44bcb5755ab047a6fedd9cd7a8"
     }
   ],
   "posted_ids": [
@@ -3060,24 +3076,10 @@
     "inu_auto_2b5de224876412",
     "inu_market_2026_12_17_15_a_crypto-pepe-usd",
     "inu_auto_f627b41a8acc9d",
-    "inu_auto_1e8d460fbed68b"
+    "inu_auto_1e8d460fbed68b",
+    "inu_auto_583cbe71877ab5"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-18-09-a",
-      "post_id": "inu_auto_583cbe71877ab5",
-      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-18T00:17:25.970539+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-18T00:47:25.970539+00:00",
-      "content_fingerprint": "882ce9c0c874d09f5e98034a71a60ff7dff20a675df37f6899858970281d0698",
-      "event_fingerprint": "fe490995657cd84903cad6be3612b95134212a44bcb5755ab047a6fedd9cd7a8"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6005,6 +6007,22 @@
       "follow_value": "次はBaseテストネットの対応ウォレット数を確認する。",
       "content_fingerprint": "185d82780d623cb73e7fe5e2e78a4900ac1c3a906a059cfffc5421135c1f2c02",
       "event_fingerprint": "5dcba3e3a88404a790eb68d4772f8ad64138182c1b7c748877295125d16eba30"
+    },
+    {
+      "slot": "2026-12-18-09-a",
+      "post_id": "inu_auto_583cbe71877ab5",
+      "tweet_id": "2133718555506221528",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "posted_at": "2026-12-18T00:18:41.146003+00:00",
+      "hook": "🏦 日銀会合、12月18日に終了",
+      "follow_value": "次は声明文の金利水準と投票結果を確認します。",
+      "content_fingerprint": "882ce9c0c874d09f5e98034a71a60ff7dff20a675df37f6899858970281d0698",
+      "event_fingerprint": "fe490995657cd84903cad6be3612b95134212a44bcb5755ab047a6fedd9cd7a8"
     }
   ],
   "scheduled_checks": [
@@ -12273,10 +12291,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_583cbe71877ab5",
-      "caption_hash": "61e4de2113c23df5d2dc4278c6bfc075ff18707c68ddf42154cb3f43115d4a9a"
+      "caption_hash": "61e4de2113c23df5d2dc4278c6bfc075ff18707c68ddf42154cb3f43115d4a9a",
+      "tweet_id": "2133718555506221528"
     }
   }
 }
