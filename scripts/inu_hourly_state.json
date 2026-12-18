@@ -2902,6 +2902,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "b636b8349f62d99cdef807488070df919cd1d4e211ed5b559e43a6a03b779754",
       "event_fingerprint": "b3439b689adf8058382e6ff8585c49ccb943f8b19a080ff289f3b9080b047b29"
+    },
+    {
+      "slot": "2026-12-19-05-a",
+      "post_id": "inu_auto_85405be89572e8",
+      "tweet_id": "2134021525585944654",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://openai.com/news/product-releases",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "posted_at": "2026-12-18T20:22:34.854670+00:00",
+      "hook": "🤖OpenAI、動画対応を開始",
+      "follow_value": "次はAPI提供範囲と企業導入事例を確認します。",
+      "content_fingerprint": "9fde953bac0ddb63b775ca86ae63a2493fdfe86bb49500a36f78306886f377de",
+      "event_fingerprint": "bc5fca17160f15b88baebac64066e5f6e072bf37565ea3b34021b1ddc68a4776"
     }
   ],
   "posted_ids": [
@@ -3094,24 +3110,10 @@
     "inu_auto_f627b41a8acc9d",
     "inu_auto_1e8d460fbed68b",
     "inu_auto_583cbe71877ab5",
-    "inu_market_2026_12_18_17_a_crypto-egld-usd"
+    "inu_market_2026_12_18_17_a_crypto-egld-usd",
+    "inu_auto_85405be89572e8"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-19-05-a",
-      "post_id": "inu_auto_85405be89572e8",
-      "source_url": "https://openai.com/news/product-releases",
-      "topic_type": "adoption_kpi",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-18T20:21:17.808196+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-18T20:51:17.808196+00:00",
-      "content_fingerprint": "9fde953bac0ddb63b775ca86ae63a2493fdfe86bb49500a36f78306886f377de",
-      "event_fingerprint": "bc5fca17160f15b88baebac64066e5f6e072bf37565ea3b34021b1ddc68a4776"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6071,6 +6073,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "b636b8349f62d99cdef807488070df919cd1d4e211ed5b559e43a6a03b779754",
       "event_fingerprint": "b3439b689adf8058382e6ff8585c49ccb943f8b19a080ff289f3b9080b047b29"
+    },
+    {
+      "slot": "2026-12-19-05-a",
+      "post_id": "inu_auto_85405be89572e8",
+      "tweet_id": "2134021525585944654",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://openai.com/news/product-releases",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "posted_at": "2026-12-18T20:22:34.854670+00:00",
+      "hook": "🤖OpenAI、動画対応を開始",
+      "follow_value": "次はAPI提供範囲と企業導入事例を確認します。",
+      "content_fingerprint": "9fde953bac0ddb63b775ca86ae63a2493fdfe86bb49500a36f78306886f377de",
+      "event_fingerprint": "bc5fca17160f15b88baebac64066e5f6e072bf37565ea3b34021b1ddc68a4776"
     }
   ],
   "scheduled_checks": [
@@ -12505,10 +12523,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_85405be89572e8",
-      "caption_hash": "21d69d2b0f190bfa22b99a40c59e40350c78e5c85ee6ca26797e856aa091d07f"
+      "caption_hash": "21d69d2b0f190bfa22b99a40c59e40350c78e5c85ee6ca26797e856aa091d07f",
+      "tweet_id": "2134021525585944654"
     }
   }
 }

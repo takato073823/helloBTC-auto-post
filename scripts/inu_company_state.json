@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32628153048",
-      "started_at": "2026-08-23T08:24:27.377019+00:00",
-      "completed_at": "2026-08-23T08:24:27.381320+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "not_started",
-        "quality": "not_started",
-        "distribution": "not_started",
-        "reliability": "observed"
-      },
-      "status": "no_publishable_candidate"
-    },
-    {
       "run_id": "32632693845",
       "started_at": "2026-08-23T10:03:43.887771+00:00",
       "completed_at": "2026-08-23T10:04:14.911217+00:00",
@@ -5385,6 +5369,22 @@
       "topic_type": "adoption_kpi",
       "content_fingerprint": "9fde953bac0ddb63b775ca86ae63a2493fdfe86bb49500a36f78306886f377de",
       "event_fingerprint": "bc5fca17160f15b88baebac64066e5f6e072bf37565ea3b34021b1ddc68a4776"
+    },
+    {
+      "run_id": "50380098154",
+      "started_at": "2026-12-18T20:22:33.880447+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-19-05-a",
+      "post_id": "inu_auto_85405be89572e8",
+      "topic_type": "adoption_kpi",
+      "content_fingerprint": "9fde953bac0ddb63b775ca86ae63a2493fdfe86bb49500a36f78306886f377de",
+      "event_fingerprint": "bc5fca17160f15b88baebac64066e5f6e072bf37565ea3b34021b1ddc68a4776",
+      "status": "published",
+      "completed_at": "2026-12-18T20:22:34.872822+00:00"
     }
   ]
 }
