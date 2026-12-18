@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T10:03:54.562737+00:00",
-  "slot": "2026-12-18-19-a",
+  "generated_at": "2026-12-18T12:03:38.666776+00:00",
+  "slot": "2026-12-18-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-17T10:03:54.562737+00:00",
-    "to": "2026-12-18T10:03:54.562737+00:00"
+    "from": "2026-12-17T12:03:38.666776+00:00",
+    "to": "2026-12-18T12:03:38.666776+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +45,80 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 4,
+          "used": 5,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 7,
+          "used": 8,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 6,
+          "used": 8,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、政策金利1.25％を維持",
+        "published_at": "2026-12-18T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en",
+        "why_now": "12月18日に金融政策関連の公式更新があり、円金利の変化が$BTCの流動性環境に直結するため。"
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🇯🇵メタプラネット、臨時総会を延期",
+        "published_at": "2026-12-18T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/en/disclosures",
+        "why_now": "12月18日付の新規IRで、日本の上場企業による$BTC関連資本政策の日程が変わったため。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📊IBIT純資産は330億ドル台",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
+        "why_now": "公式データが12月15日まで更新され、機関投資家経由の$BTC保有規模を確認できるため。"
+      },
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "⚖️Polymarket、米国商品を18日以降に上場",
+        "published_at": "2026-12-04T00:00:00+00:00",
+        "source_url": "https://www.cftc.gov/filings/orgrules/rules12042662561.pdf",
+        "why_now": "12月18日が提出書類で示された最短上場日で、米国規制市場への展開時期に当たるため。"
+      },
+      {
+        "topic_type": "supply_event",
+        "hook": "🔐BIP361、量子対策案はDraft",
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "source_url": "https://github.com/bitcoin/bips",
+        "why_now": "公式BIP一覧が12月17日更新で、量子対策提案の現在ステータスを直接確認できるため。"
+      },
+      {
+        "topic_type": "earnings",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索2: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索3: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索4: この系統の鮮度上限を超えています",
+      "一次探索5: この系統の鮮度上限を超えています",
+      "一次探索6: 米国企業IR・AI分野で、過去24時間以内に$BTC・主要暗号資産の価格変動要因として採用できる、ログイン不要の公式HTML一次資料を確認できなかった。",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: この系統の鮮度上限を超えています",
+      "再探索3: 404 Client Error: Not Found for url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.htm",
+      "再探索4: 数字・条件・決定など、読者が判断できる変化がありません"
+    ]
   }
 }
