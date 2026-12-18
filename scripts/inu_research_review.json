@@ -1,19 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T08:02:49.314729+00:00",
-  "slot": "2026-12-18-17-a",
+  "generated_at": "2026-12-18T10:03:54.562737+00:00",
+  "slot": "2026-12-18-19-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-17T08:02:49.314729+00:00",
-    "to": "2026-12-18T08:02:49.314729+00:00"
+    "from": "2026-12-17T10:03:54.562737+00:00",
+    "to": "2026-12-18T10:03:54.562737+00:00"
   },
-  "status": "ready",
+  "status": "no_publishable_candidate",
   "draft": {
     "format": "single",
-    "posts": [
-      "📈 $EGLD、24時間で+37.91％"
-    ],
-    "public_compact_post": "📈 $EGLD、24時間で+37.91％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 2.520。24時間で+37.91％の上昇。\n3日高値2.860、安値1.744。レンジ内70％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
+    "posts": [],
+    "public_compact_post": ""
   },
   "internal_research_summary": {
     "scope": [
@@ -24,15 +22,15 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "crypto_market",
-    "selected_hook": "📈 $EGLD、24時間で+37.91％",
+    "selected_topic": "",
+    "selected_hook": "",
     "verified_facts": [],
-    "market_or_user_impact": "EGLDの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
+    "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+    "next_watch": "",
     "primary_source": {
       "name": "",
-      "url": "https://www.tradingview.com/symbols/COINBASE-EGLDUSD",
+      "url": "",
       "verified": false
     },
     "corroborating_sources": [],
