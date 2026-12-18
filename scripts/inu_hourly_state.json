@@ -3062,7 +3062,22 @@
     "inu_auto_f627b41a8acc9d",
     "inu_auto_1e8d460fbed68b"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-18-09-a",
+      "post_id": "inu_auto_583cbe71877ab5",
+      "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-18T00:17:25.970539+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-18T00:47:25.970539+00:00",
+      "content_fingerprint": "882ce9c0c874d09f5e98034a71a60ff7dff20a675df37f6899858970281d0698",
+      "event_fingerprint": "fe490995657cd84903cad6be3612b95134212a44bcb5755ab047a6fedd9cd7a8"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6573,9 +6588,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-17T20:13:14.034734+00:00",
-      "count": 117031,
-      "fastest_fee": 4
+      "checked_at": "2026-12-18T00:17:25.970539+00:00",
+      "count": 112227,
+      "fastest_fee": 6
     }
   },
   "delivery_failures": [
@@ -7865,9 +7880,9 @@
   "api_usage": {
     "jst_date": "2026-12-18",
     "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 3,
-      "grok_editorial": 4
+      "grok_x_search": 3,
+      "openai_web_search": 4,
+      "grok_editorial": 5
     },
     "claims": [
       {
@@ -7905,6 +7920,18 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-17T20:13:14.034734+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-18T00:17:25.970539+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-18T00:17:25.970539+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-18T00:17:25.970539+00:00"
       }
     ]
   },
@@ -12220,6 +12247,36 @@
       "post_id": "inu_auto_1e8d460fbed68b",
       "caption_hash": "6534d3a07713a7df031750956d861eefed93b559bd233bfd8af1f298e82ee97a",
       "tweet_id": "2133657089494987166"
+    },
+    "2026-12-18-09-a": {
+      "slot": "2026-12-18-09-a",
+      "researched_at": "2026-12-18T00:17:25.970539+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
+      "post_id": "inu_auto_583cbe71877ab5",
+      "caption_hash": "61e4de2113c23df5d2dc4278c6bfc075ff18707c68ddf42154cb3f43115d4a9a"
     }
   }
 }

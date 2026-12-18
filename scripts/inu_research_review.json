@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-17T20:13:14.034734+00:00",
-  "slot": "2026-12-18-05-a",
+  "generated_at": "2026-12-18T00:17:25.970539+00:00",
+  "slot": "2026-12-18-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-16T20:13:14.034734+00:00",
-    "to": "2026-12-17T20:13:14.034734+00:00"
+    "from": "2026-12-17T00:17:25.970539+00:00",
+    "to": "2026-12-18T00:17:25.970539+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "📈Base、量子耐性対応を2027年へ\n\nBaseはアカウント署名やコントラクト検証を横断して移行準備を開始。\n作業部会は1月に始動し、テストネットで実取引に近い検証を行う。\n\n暗号資産の安全性は、署名方式だけでなくアプリ全体の互換性が焦点になる。"
+      "🏦 日銀会合、12月18日に終了\n\n日銀の金融政策決定会合は12月17〜18日に開催予定です。政策文書の公表は公式一覧で未確認です。\n前回10月会合では短期金利を1.25％程度に維持しました。\n\n結果公表前は、円金利とリスク資産の反応を先回りして断定できません。"
     ],
-    "public_compact_post": "📈Base、量子耐性対応を2027年へ\n\nBaseはアカウント署名やコントラクト検証を横断して移行準備を開始。\n作業部会は1月に始動し、テストネットで実取引に近い検証を行う。\n\n暗号資産の安全性は、署名方式だけでなくアプリ全体の互換性が焦点になる。"
+    "public_compact_post": "🏦 日銀会合、12月18日に終了\n\n日銀の金融政策決定会合は12月17〜18日に開催予定です。政策文書の公表は公式一覧で未確認です。\n前回10月会合では短期金利を1.25％程度に維持しました。\n\n結果公表前は、円金利とリスク資産の反応を先回りして断定できません。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,27 +24,22 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "adoption_kpi",
-    "selected_hook": "📈Base、量子耐性対応を2027年へ",
+    "selected_topic": "macro_event",
+    "selected_hook": "🏦 日銀会合、12月18日に終了",
     "verified_facts": [
-      "Baseはアカウント署名やコントラクト検証を横断して移行準備を開始。",
-      "作業部会は1月に始動し、テストネットで実取引に近い検証を行う。"
+      "日銀の金融政策決定会合は12月17〜18日に開催予定です。政策文書の公表は公式一覧で未確認です。",
+      "前回10月会合では短期金利を1.25％程度に維持しました。"
     ],
-    "market_or_user_impact": "利用者が資産移動を急がず、公式移行案内を確認すべき背景が分かる。",
+    "market_or_user_impact": "政策変更の有無が円と暗号資産の流動性に影響します。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次はBaseテストネットの対応ウォレット数を確認する。",
+    "next_watch": "次は声明文の金利水準と投票結果を確認します。",
     "primary_source": {
-      "name": "Base",
-      "url": "https://www.base.org/blog/post-quantum-working-group",
+      "name": "日本銀行",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
       "verified": true
     },
-    "corroborating_sources": [
-      {
-        "title": "",
-        "url": "https://www.binance.com/en/square/post/399898253736974"
-      }
-    ],
-    "x_discovery_signal_count": 25,
+    "corroborating_sources": [],
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -55,20 +50,20 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 25,
+        "signal_count": 24,
         "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 2,
+          "used": 3,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 4,
+          "used": 5,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 3,
+          "used": 4,
           "limit": 8
         }
       },
@@ -77,41 +72,41 @@
     "candidate_shortlist": [
       {
         "topic_type": "developing_story",
-        "hook": "⚠️Binance、量子対策を前倒し",
+        "hook": "⚠️ Binance、量子対策を具体化",
         "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://www.binance.com/en/square/post/399898253736974",
-        "why_now": "12月17日に進捗と期限を更新し、主要資産の保管運用が具体化した。"
+        "source_url": "https://www.binance.com/en/blog/security/768346706624897972",
+        "why_now": "12月17日公開の公式ロードマップで、$BTCを含む主要資産の保管運用に具体的な期限が示されたため。"
       },
       {
-        "topic_type": "breaking_news",
-        "hook": "⚠️Base、量子耐性WGを始動",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://www.base.org/blog/post-quantum-working-group",
-        "why_now": "12月17日に33組織の参加と2027年第1四半期の目標が公表された。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦ECB、政策金利を0.25％引き上げ",
-        "published_at": "2026-12-17T14:15:00+01:00",
-        "source_url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.pl.html",
-        "why_now": "12月17日に利上げとインフレ見通しの上方修正が同時に決定された。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "📈Base、量子耐性対応を2027年へ",
+        "topic_type": "onchain",
+        "hook": "⚠️ Base、33社で量子対策",
         "published_at": "2026-12-17T00:00:00+00:00",
         "source_url": "https://www.base.org/blog/post-quantum-working-group",
-        "why_now": "公式発表で1月の作業開始とテストネット検証の手順が具体化した。"
+        "why_now": "12月17日の公式発表で、量子耐性対応の参加企業数と2027年第1四半期の目標が明示されたため。"
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🏦 Metaplanet、臨時総会を開催",
+        "published_at": "2026-12-18T10:00:00+09:00",
+        "source_url": "https://metaplanet.jp/en/events/egm-dec-2026",
+        "why_now": "日本時間12月18日10時から開催され、現在時刻時点で決議内容を確認できるイベントだから。"
       },
       {
         "topic_type": "etf_flow",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
+        "hook": "📊 IBIT、保有データを更新",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
+        "why_now": "公式ファンドデータが12月15日時点に更新され、ETFの保有量と口数を直接確認できるため。"
       },
       {
-        "topic_type": "institutional_flow",
+        "topic_type": "macro_event",
+        "hook": "🏦 日銀会合、12月18日に終了",
+        "published_at": "2026-12-18T00:00:00+00:00",
+        "source_url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm",
+        "why_now": "会合最終日で、決定内容の公表待ちという市場イベントが進行中だから。"
+      },
+      {
+        "topic_type": "earnings",
         "hook": "",
         "published_at": "",
         "source_url": "",
@@ -119,9 +114,7 @@
       }
     ],
     "rejected_reasons": [
-      "一次探索1: この系統の鮮度上限を超えています",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: 根拠原文が一次資料ページ内に確認できません"
+      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです"
     ]
   }
 }
