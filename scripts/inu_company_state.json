@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32623243497",
-      "started_at": "2026-08-23T06:34:29.365200+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-23-15-a",
-      "post_id": "inu_overseas_kol_2091405885952450728",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "c697919a7249fdcf1d33f8702bd2b58e1b04581015ae4a6d77856c8b1dbcb0f3",
-      "event_fingerprint": "f5fa574b1decef3657c02c011ef31022f7da36e87c3637204f882930585c89eb",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-23T06:34:29.554853+00:00"
-    },
-    {
       "run_id": "32624113701",
       "started_at": "2026-08-23T06:54:17.139107+00:00",
       "completed_at": "2026-08-23T06:54:26.907580+00:00",
@@ -5392,6 +5375,22 @@
       "topic_type": "crypto_market",
       "content_fingerprint": "b636b8349f62d99cdef807488070df919cd1d4e211ed5b559e43a6a03b779754",
       "event_fingerprint": "b3439b689adf8058382e6ff8585c49ccb943f8b19a080ff289f3b9080b047b29"
+    },
+    {
+      "run_id": "50253049381",
+      "started_at": "2026-12-18T08:03:20.378873+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-18-17-a",
+      "post_id": "inu_market_2026_12_18_17_a_crypto-egld-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "b636b8349f62d99cdef807488070df919cd1d4e211ed5b559e43a6a03b779754",
+      "event_fingerprint": "b3439b689adf8058382e6ff8585c49ccb943f8b19a080ff289f3b9080b047b29",
+      "status": "published",
+      "completed_at": "2026-12-18T08:03:21.066214+00:00"
     }
   ]
 }
