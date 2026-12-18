@@ -3079,7 +3079,22 @@
     "inu_auto_1e8d460fbed68b",
     "inu_auto_583cbe71877ab5"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-18-13-a",
+      "post_id": "inu_auto_54ce669d305723",
+      "source_url": "https://www.circle.com/reports/internet-financial-system/usdc-and-circle-digital-assets",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-18T04:03:49.557945+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-18T04:33:49.557945+00:00",
+      "content_fingerprint": "c77ae5ed1f539d4958235c53f8cd3f67846eb34d6c3780535298b4bc018034b5",
+      "event_fingerprint": "0d8225fdedbb6549c151b5074bbb935b52ded62eea5881625ad6de2a2e2244f8"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6606,9 +6621,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-18T00:17:25.970539+00:00",
-      "count": 112227,
-      "fastest_fee": 6
+      "checked_at": "2026-12-18T04:03:49.557945+00:00",
+      "count": 110276,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -7898,9 +7913,9 @@
   "api_usage": {
     "jst_date": "2026-12-18",
     "counts": {
-      "grok_x_search": 3,
-      "openai_web_search": 4,
-      "grok_editorial": 5
+      "grok_x_search": 4,
+      "openai_web_search": 6,
+      "grok_editorial": 7
     },
     "claims": [
       {
@@ -7950,6 +7965,26 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-18T00:17:25.970539+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-18T04:03:49.557945+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-18T04:03:49.557945+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-18T04:03:49.557945+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-18T04:03:49.557945+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-18T04:03:49.557945+00:00"
       }
     ]
   },
@@ -12296,6 +12331,36 @@
       "post_id": "inu_auto_583cbe71877ab5",
       "caption_hash": "61e4de2113c23df5d2dc4278c6bfc075ff18707c68ddf42154cb3f43115d4a9a",
       "tweet_id": "2133718555506221528"
+    },
+    "2026-12-18-13-a": {
+      "slot": "2026-12-18-13-a",
+      "researched_at": "2026-12-18T04:03:49.557945+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_54ce669d305723",
+      "caption_hash": "6a58f23d75fcd9e232f4ca59976e0389658b84f34e5c3f8a41447e6d8888d7bd"
     }
   }
 }
