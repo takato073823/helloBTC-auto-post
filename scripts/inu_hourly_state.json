@@ -2934,6 +2934,22 @@
       "follow_value": "Federal Registerへの掲載日と、SECが示す発効日を確認します。",
       "content_fingerprint": "7a74a983059e95cc091a5001e41663bad0622b78763840d252ff6e626bb7f6d7",
       "event_fingerprint": "a422b1963ece9023c61e55d2ca901cf9354cc40fe76357e21d331d6ae701b33c"
+    },
+    {
+      "slot": "2026-12-20-05-a",
+      "post_id": "inu_market_2026_12_20_05_a_crypto-morpho-usd",
+      "tweet_id": "2134379690056130868",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:MORPHO-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-MORPHOUSD",
+      "published_at": "2026-12-19T20:00:00+00:00",
+      "posted_at": "2026-12-19T20:05:47.888785+00:00",
+      "hook": "📈 $MORPHO、24時間で+16.00％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "550d1fb84d2e54c980a55aa073474798113c31fbe3be696c6760a0486dd03ff5",
+      "event_fingerprint": "1d65c14bf4a288937d6e38bb3da2d446adc811df2ed6b7e3b672e0e927aca507"
     }
   ],
   "posted_ids": [
@@ -3128,24 +3144,10 @@
     "inu_auto_583cbe71877ab5",
     "inu_market_2026_12_18_17_a_crypto-egld-usd",
     "inu_auto_85405be89572e8",
-    "inu_auto_1d74641189744e"
+    "inu_auto_1d74641189744e",
+    "inu_market_2026_12_20_05_a_crypto-morpho-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-20-05-a",
-      "post_id": "inu_market_2026_12_20_05_a_crypto-morpho-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-MORPHOUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:MORPHO-USD",
-      "reserved_at": "2026-12-19T20:03:56.840346+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-19T20:33:56.840346+00:00",
-      "content_fingerprint": "550d1fb84d2e54c980a55aa073474798113c31fbe3be696c6760a0486dd03ff5",
-      "event_fingerprint": "1d65c14bf4a288937d6e38bb3da2d446adc811df2ed6b7e3b672e0e927aca507"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6137,6 +6139,22 @@
       "follow_value": "Federal Registerへの掲載日と、SECが示す発効日を確認します。",
       "content_fingerprint": "7a74a983059e95cc091a5001e41663bad0622b78763840d252ff6e626bb7f6d7",
       "event_fingerprint": "a422b1963ece9023c61e55d2ca901cf9354cc40fe76357e21d331d6ae701b33c"
+    },
+    {
+      "slot": "2026-12-20-05-a",
+      "post_id": "inu_market_2026_12_20_05_a_crypto-morpho-usd",
+      "tweet_id": "2134379690056130868",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:MORPHO-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-MORPHOUSD",
+      "published_at": "2026-12-19T20:00:00+00:00",
+      "posted_at": "2026-12-19T20:05:47.888785+00:00",
+      "hook": "📈 $MORPHO、24時間で+16.00％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "550d1fb84d2e54c980a55aa073474798113c31fbe3be696c6760a0486dd03ff5",
+      "event_fingerprint": "1d65c14bf4a288937d6e38bb3da2d446adc811df2ed6b7e3b672e0e927aca507"
     }
   ],
   "scheduled_checks": [
@@ -12727,10 +12745,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_20_05_a_crypto-morpho-usd",
-      "caption_hash": "2bad1bfc37d176cfca18d3d88b3624d50572d442f1ab0958c08e3ee66cde6678"
+      "caption_hash": "2bad1bfc37d176cfca18d3d88b3624d50572d442f1ab0958c08e3ee66cde6678",
+      "tweet_id": "2134379690056130868"
     }
   }
 }
