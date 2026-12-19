@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32632693845",
-      "started_at": "2026-08-23T10:04:18.886039+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-08-23-19-a",
-      "post_id": "inu_market_2026_08_23_19_a_crypto-align-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "12f44aad0fdf20be779c2e5a69edbc34ebfec7668c3f4cbc505b832d209f0531",
-      "event_fingerprint": "bfe48cef7b5633279b0d92327e2d48d7989ac4368437a09adee92d070407b082",
-      "status": "published",
-      "completed_at": "2026-08-23T10:04:19.703539+00:00"
-    },
-    {
       "run_id": "32633416868",
       "started_at": "2026-08-23T10:19:34.235861+00:00",
       "completed_at": "2026-08-23T10:19:34.241158+00:00",
@@ -5385,6 +5369,23 @@
       "topic_type": "supply_event",
       "content_fingerprint": "9250b4e89fb0c0b35eb57febdfea98f4e5bbe727f1d73ff1792bf6c81f918e43",
       "event_fingerprint": "a16d2f3b49e1a0e0112d0247c067a7bfca284803aaf8cbace50671605f15462a"
+    },
+    {
+      "run_id": "50422035507",
+      "started_at": "2026-12-19T01:02:26.095246+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "failed_released"
+      },
+      "slot": "2026-12-19-09-a",
+      "post_id": "inu_auto_f981316ecc33ca",
+      "topic_type": "supply_event",
+      "content_fingerprint": "9250b4e89fb0c0b35eb57febdfea98f4e5bbe727f1d73ff1792bf6c81f918e43",
+      "event_fingerprint": "a16d2f3b49e1a0e0112d0247c067a7bfca284803aaf8cbace50671605f15462a",
+      "status": "retryable_delivery_failure",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません",
+      "completed_at": "2026-12-19T01:02:26.701252+00:00"
     }
   ]
 }
