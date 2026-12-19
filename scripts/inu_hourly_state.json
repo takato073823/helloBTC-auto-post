@@ -3130,22 +3130,7 @@
     "inu_auto_85405be89572e8",
     "inu_auto_1d74641189744e"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-20-01-a",
-      "post_id": "inu_auto_108096d88f6022",
-      "source_url": "https://www.circle.com/usdc",
-      "topic_type": "adoption_kpi",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-19T16:03:44.462499+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-19T16:33:44.462499+00:00",
-      "content_fingerprint": "e7e5672e9085cffb8b9ca27643ad05bf3c8af6c21db206ed9e40404d69ce1807",
-      "event_fingerprint": "e10af01347896800e66737c676b1c4eba2a7eb825ef4dce6a27ab589a07a64cf"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -8067,6 +8052,13 @@
       "slot": "2026-12-19-09-a",
       "post_id": "inu_auto_f981316ecc33ca",
       "failed_at": "2026-12-19T01:02:26.689714+00:00",
+      "stage": "publish",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
+    },
+    {
+      "slot": "2026-12-20-01-a",
+      "post_id": "inu_auto_108096d88f6022",
+      "failed_at": "2026-12-19T16:06:36.531813+00:00",
       "stage": "publish",
       "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
     }
