@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32633416868",
-      "started_at": "2026-08-23T10:19:34.235861+00:00",
-      "completed_at": "2026-08-23T10:19:34.241158+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "not_started",
-        "quality": "not_started",
-        "distribution": "not_started",
-        "reliability": "observed"
-      },
-      "status": "no_publishable_candidate"
-    },
-    {
       "run_id": "32638285445",
       "started_at": "2026-08-23T12:03:49.459097+00:00",
       "completed_at": "2026-08-23T12:04:11.302907+00:00",
@@ -5386,6 +5370,27 @@
       "status": "retryable_delivery_failure",
       "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません",
       "completed_at": "2026-12-19T01:02:26.701252+00:00"
+    },
+    {
+      "run_id": "50442015983",
+      "started_at": "2026-12-19T04:14:01.048641+00:00",
+      "completed_at": "2026-12-19T04:16:05.931813+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-19-13-a",
+      "post_id": "inu_auto_1d74641189744e",
+      "topic_type": "regulatory_rule_change",
+      "content_fingerprint": "7a74a983059e95cc091a5001e41663bad0622b78763840d252ff6e626bb7f6d7",
+      "event_fingerprint": "a422b1963ece9023c61e55d2ca901cf9354cc40fe76357e21d331d6ae701b33c"
     }
   ]
 }
