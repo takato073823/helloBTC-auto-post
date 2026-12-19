@@ -1,19 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T20:03:56.840346+00:00",
-  "slot": "2026-12-20-05-a",
+  "generated_at": "2026-12-19T21:02:48.221147+00:00",
+  "slot": "2026-12-20-06-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-18T20:03:56.840346+00:00",
-    "to": "2026-12-19T20:03:56.840346+00:00"
+    "from": "2026-12-18T21:02:48.221147+00:00",
+    "to": "2026-12-19T21:02:48.221147+00:00"
   },
-  "status": "ready",
+  "status": "no_publishable_candidate",
   "draft": {
     "format": "single",
-    "posts": [
-      "📈 $MORPHO、24時間で+16.00％"
-    ],
-    "public_compact_post": "📈 $MORPHO、24時間で+16.00％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 1.728。24時間で+16.00％の上昇。\n3日高値1.738、安値1.326。レンジ内98％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
+    "posts": [],
+    "public_compact_post": ""
   },
   "internal_research_summary": {
     "scope": [
@@ -24,19 +22,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "crypto_market",
-    "selected_hook": "📈 $MORPHO、24時間で+16.00％",
+    "selected_topic": "",
+    "selected_hook": "",
     "verified_facts": [],
-    "market_or_user_impact": "MORPHOの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
+    "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+    "next_watch": "",
     "primary_source": {
       "name": "",
-      "url": "https://www.tradingview.com/symbols/COINBASE-MORPHOUSD",
+      "url": "",
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -47,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -66,62 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦Strategy、500$BTCを追加取得",
-        "published_at": "2026-12-14T00:00:00-05:00",
-        "source_url": "https://www.strategy.com/press/strategy-acquires-500-btc-repurchases-307-million-of-strc-increases-digital-credit-repurchase-program-by-1b",
-        "why_now": "過去24時間外だが、機関フローを示す直近企業IRとして継続影響があるため。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "📊IBIT純資産、319億ドル",
-        "published_at": "2026-12-18T00:00:00-05:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
-        "why_now": "12月18日更新のETF公式データが確認できるため。"
-      },
-      {
-        "topic_type": "supply_event",
-        "hook": "💵USDC、12月17日時点の準備金を更新",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://www.circle.com/transparency",
-        "why_now": "過去24時間内に公式透明性ページが更新され、需給データが確認できるため。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Coinbase、19日は障害なし",
-        "published_at": "2026-12-19T00:00:00-08:00",
-        "source_url": "https://status.coinbase.com",
-        "why_now": "12月19日の公式ステータスが更新され、当日障害なしを確認できるため。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🔧Bitcoin Core v33.0、12月18日に更新継続",
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "source_url": "https://github.com/bitcoin/bitcoin/milestone/86",
-        "why_now": "12月18日に公式マイルストーンの進捗が更新されたため。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "🏛️金融庁、オンチェーン金融を検討",
-        "published_at": "2026-12-18T00:00:00+09:00",
-        "source_url": "https://www.fsa.go.jp/singi/digital_2026/index.html",
-        "why_now": "12月18日の第4回会合で制度検討が更新されたため。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索4: この系統の鮮度上限を超えています",
-      "一次探索5: この系統の鮮度上限を超えています",
-      "一次探索6: この系統の鮮度上限を超えています",
-      "再探索1: この系統の鮮度上限を超えています",
-      "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: この系統の鮮度上限を超えています",
-      "再探索4: この系統の鮮度上限を超えています",
-      "再探索5: 429 Client Error: Too Many Requests for url: https://explorer.solana.com/?network=mainnet"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
