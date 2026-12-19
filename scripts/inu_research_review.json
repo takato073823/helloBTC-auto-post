@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T20:21:17.808196+00:00",
-  "slot": "2026-12-19-05-a",
+  "generated_at": "2026-12-19T00:59:55.689841+00:00",
+  "slot": "2026-12-19-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-17T20:21:17.808196+00:00",
-    "to": "2026-12-18T20:21:17.808196+00:00"
+    "from": "2026-12-18T00:59:55.689841+00:00",
+    "to": "2026-12-19T00:59:55.689841+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🤖OpenAI、動画対応を開始\n\nOpenAIは12月18日、GPT-Live-1.2を発表。\nChatGPTとAPIで、映像を見ながらリアルタイム応答に対応します。\n\nAIの常時対話化は、暗号資産サービスの監視や顧客対応にも波及し得ます。"
+      "💵 Circle、$USDCの対応チェーンを39本に拡大\n\nCircleは2026年12月18日時点で、$USDCが39のブロックチェーンにネイティブ対応していると更新した。\n\n対応網の拡大は、$USDC決済を使う市場インフラの選択肢を増やします。"
     ],
-    "public_compact_post": "🤖OpenAI、動画対応を開始\n\nOpenAIは12月18日、GPT-Live-1.2を発表。\nChatGPTとAPIで、映像を見ながらリアルタイム応答に対応します。\n\nAIの常時対話化は、暗号資産サービスの監視や顧客対応にも波及し得ます。"
+    "public_compact_post": "💵 Circle、$USDCの対応チェーンを39本に拡大\n\nCircleは2026年12月18日時点で、$USDCが39のブロックチェーンにネイティブ対応していると更新した。\n\n対応網の拡大は、$USDC決済を使う市場インフラの選択肢を増やします。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,18 +24,18 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "adoption_kpi",
-    "selected_hook": "🤖OpenAI、動画対応を開始",
+    "selected_topic": "supply_event",
+    "selected_hook": "💵 Circle、USDCの対応チェーンを39本に拡大",
     "verified_facts": [
-      "OpenAIは12月18日、GPT-Live-1.2を発表。",
-      "ChatGPTとAPIで、映像を見ながらリアルタイム応答に対応します。"
+      "Circleは2026年12月18日時点で、USDCが39のブロックチェーンにネイティブ対応していると更新した。",
+      "CircleはUSDCについて、流通量以上の高流動性資産で100%裏付け、1ドルで償還可能としている。"
     ],
-    "market_or_user_impact": "取引所やウォレットのAI活用余地を測る材料です。",
+    "market_or_user_impact": "ステーブルコインの送金・決済先が増え、取引所やアプリの接続範囲を判断しやすくなる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次はAPI提供範囲と企業導入事例を確認します。",
+    "next_watch": "追加されたチェーンごとの実際の発行量、流通量、取引所対応を確認する。",
     "primary_source": {
-      "name": "OpenAI",
-      "url": "https://openai.com/news/product-releases",
+      "name": "Circle",
+      "url": "https://www.circle.com/usdc",
       "verified": true
     },
     "corroborating_sources": [],
@@ -55,15 +55,15 @@
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 4,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 3,
           "limit": 8
         }
       },
@@ -71,50 +71,59 @@
     },
     "candidate_shortlist": [
       {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、政策金利を1.5％へ",
+        "published_at": "2026-12-18T11:56:00+09:00",
+        "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "why_now": "12月18日の政策変更が12月21日から適用されるため。"
+      },
+      {
         "topic_type": "developing_story",
-        "hook": "⚠️Binance、量子対策を前倒し",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://www.binance.com/en/blog/security/768346706624897972",
-        "why_now": "主要取引所が量子耐性対応の進捗と期限を初めて具体化しました。"
+        "hook": "⚠️ Binance、KuCoin取引を制限",
+        "published_at": "2026-12-18T15:57:00+08:00",
+        "source_url": "https://www.binance.com/en/support/announcement/detail/bc7d0069ec434881806e3bdd7582063c",
+        "why_now": "12月18日から制限が発効し、送金実務に影響するため。"
       },
       {
         "topic_type": "institutional_flow",
-        "hook": "🏦Metaplanet、総会を延期",
-        "published_at": "2026-12-18T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/en/disclosures",
-        "why_now": "日本の主要$BTC保有企業が株主総会日程を変更しました。"
+        "hook": "📊 Strategy、BTC保有は55.3万枚",
+        "published_at": "2026-12-18T18:10:00+00:00",
+        "source_url": "https://www.strategy.com/btc",
+        "why_now": "12月18日更新の保有データが確認できるため。"
       },
       {
-        "topic_type": "institutional_custody",
-        "hook": "🏦SEC、暗号資産貸付を整理",
-        "published_at": "2026-12-16T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/featured-topics/crypto-task-force/cryptosec",
-        "why_now": "SECが暗号資産貸付プールに関する最新のスタッフ見解を追加しました。"
+        "topic_type": "prediction_market_shift",
+        "hook": "📈予測市場、$BTCは4.4万ドル台",
+        "published_at": "2026-12-19T09:59:00+09:00",
+        "source_url": "https://polymarket.com/event/bitcoin-price-on-december-19-2026",
+        "why_now": "12月19日決済予定の価格帯確率が更新されているため。"
       },
       {
-        "topic_type": "macro_event",
-        "hook": "🏦FRB高官、金融規制を議論",
-        "published_at": "2026-12-18T11:00:00-05:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/speech/files/bowman20261218a.pdf",
-        "why_now": "12月18日にFRB高官の金融政策・監督発言が公開されました。"
+        "topic_type": "regulatory_rule_change",
+        "hook": "🏛️ SEC、暗号資産カストディ枠を提案",
+        "published_at": "2026-12-08T00:00:00-05:00",
+        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+        "why_now": "過去24時間外だが、12月18日時点でも暗号資産制度の基盤となる提案が有効。"
       },
       {
         "topic_type": "adoption_kpi",
-        "hook": "🤖OpenAI、動画対応を開始",
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "source_url": "https://openai.com/news/product-releases",
-        "why_now": "主要AI企業がリアルタイム映像対応を正式発表しました。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Coinbase、Base取引を調査中",
-        "published_at": "2026-12-18T04:58:00-08:00",
-        "source_url": "https://status.coinbase.com",
-        "why_now": "Coinbase公式ステータスでBase関連サービスの障害調査が進行中です。"
+        "hook": "💵 USDC流通量、680億ドル",
+        "published_at": "2026-12-17T19:00:00+00:00",
+        "source_url": "https://www.circle.com/usdc",
+        "why_now": "12月17日時点の流通量と対応チェーン数が更新されたため。"
       }
     ],
     "rejected_reasons": [
-      "一次探索1: 自動切り抜き可能な公式HTMLではありません"
+      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索2: 自動切り抜き可能な公式HTMLではありません",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 403 Client Error: Forbidden for url: https://www.strategy.com/btc",
+      "一次探索5: 継続フォローする具体的な価値が不足しています",
+      "一次探索6: この系統の鮮度上限を超えています",
+      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索2: 根拠原文が一次資料ページ内に確認できません",
+      "再探索3: 規制変更の背景と投資家・事業者への影響が不足しています",
+      "再探索4: この系統の鮮度上限を超えています"
     ]
   }
 }
