@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-19T04:14:01.053459+00:00",
-  "slot": "2026-12-19-13-a",
+  "generated_at": "2026-12-19T16:03:44.462499+00:00",
+  "slot": "2026-12-20-01-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-18T04:14:01.053459+00:00",
-    "to": "2026-12-19T04:14:01.053459+00:00"
+    "from": "2026-12-18T16:03:44.462499+00:00",
+    "to": "2026-12-19T16:03:44.462499+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏛️ SEC、株式市場の「取引通過」規則を撤回\n\nSECは2026年12月18日、Regulation NMSのRule 611とRule 610(e)を撤回する改正を採択した。\n\n株式市場の注文執行や流動性競争の設計が変わる転換点です。"
+      "💵Circle、$USDCを39ブロックチェーンでネイティブ対応\n\nCircleは$USDCが2026年12月18日時点で39のブロックチェーンにネイティブ対応していると更新した。\n\n対応チェーンの拡大は、$USDCの決済・担保利用先を広げます。"
     ],
-    "public_compact_post": "🏛️ SEC、株式市場の「取引通過」規則を撤回\n\nSECは2026年12月18日、Regulation NMSのRule 611とRule 610(e)を撤回する改正を採択した。\n\n株式市場の注文執行や流動性競争の設計が変わる転換点です。"
+    "public_compact_post": "💵Circle、$USDCを39ブロックチェーンでネイティブ対応\n\nCircleは$USDCが2026年12月18日時点で39のブロックチェーンにネイティブ対応していると更新した。\n\n対応チェーンの拡大は、$USDCの決済・担保利用先を広げます。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,22 +24,22 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "regulatory_rule_change",
-    "selected_hook": "🏛️ SEC、株式市場の「取引通過」規則を撤回",
+    "selected_topic": "adoption_kpi",
+    "selected_hook": "💵Circle、USDCを39ブロックチェーンでネイティブ対応",
     "verified_facts": [
-      "SECは2026年12月18日、Regulation NMSのRule 611とRule 610(e)を撤回する改正を採択した。",
-      "Rule 611は取引通過禁止、Rule 610(e)は気配値のロック・クロス制限を定めていた。改正はFederal Register掲載後180日で発効する。"
+      "CircleはUSDCが2026年12月18日時点で39のブロックチェーンにネイティブ対応していると更新した。",
+      "CircleはUSDCを100%の高流動性現金・現金同等資産で裏付け、米ドルと1対1で償還できると説明している。"
     ],
-    "market_or_user_impact": "普段の株式注文がどの市場で執行されるかを左右する基礎ルールの変更です。",
+    "market_or_user_impact": "USDCを移動・利用する際に、対応ネットワークの選択肢と誤送金リスクを確認できる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "Federal Registerへの掲載日と、SECが示す発効日を確認します。",
+    "next_watch": "39チェーンごとの流通残高と、今後追加されるネイティブ対応先を追う。",
     "primary_source": {
-      "name": "U.S. Securities and Exchange Commission",
-      "url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "name": "Circle",
+      "url": "https://www.circle.com/usdc",
       "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 1,
+    "x_discovery_signal_count": 20,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 1,
@@ -50,44 +50,84 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 19,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 3,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 6,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 5,
+          "used": 2,
           "limit": 8
         }
       },
       "xai_signal_shortlist": [
         {
-          "title": "SECが21年ルール撤回",
-          "url": "https://x.com/WatcherGuru/status/2134069192890470432",
-          "published": "2026-12-18T23:31:59+00:00"
+          "title": "インド国営Bank of Maharashtraがサイバー攻撃を受ける",
+          "url": "https://x.com/WatcherGuru/status/2134262810171334824",
+          "published": "2026-12-19T12:21:21+00:00"
         }
       ]
     },
     "candidate_shortlist": [
       {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、政策金利を1.5％へ",
+        "published_at": "2026-12-18T00:00:00+00:00",
+        "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+        "why_now": "12月21日の適用開始を前に、円金利の変更が確定したため。"
+      },
+      {
+        "topic_type": "adoption_kpi",
+        "hook": "💵USDC流通量、680億ドル",
+        "published_at": "2026-12-17T19:00:00+00:00",
+        "source_url": "https://www.circle.com/usdc",
+        "why_now": "12月17日時点の流通量と対応チェーン数が更新されたため。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📊IBIT純資産、330億ドル",
+        "published_at": "2026-12-15T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
+        "why_now": "公式ページで最新の純資産とバスケット情報が更新されているため。"
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🇯🇵メタプラネット、総会を延期",
+        "published_at": "2026-12-19T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/en/events/egm-dec-2026",
+        "why_now": "12月30日の延期総会が決まり、資本政策の判断が先送りされたため。"
+      },
+      {
+        "topic_type": "prediction_market_shift",
+        "hook": "📉Polymarket、$BTC予想は4.2万〜4.4万ドル",
+        "published_at": "2026-12-19T00:00:00+00:00",
+        "source_url": "https://polymarket.com/event/bitcoin-price-on-december-19-2026?marketSlug=will-the-price-of-bitcoin-be-between-42000-44000-on-december-19-2026&outcomeIndex=1",
+        "why_now": "12月19日終了の市場で、レンジ確率と取引量が確認できるため。"
+      },
+      {
         "topic_type": "regulatory_rule_change",
-        "hook": "🏦 SEC、20年超の注文保護ルールを撤回",
-        "published_at": "2026-12-18T00:00:00-05:00",
-        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
-        "why_now": "SECが12月18日に最終決定し、制度変更が公式確定したためです。"
+        "hook": "⚠️Binance、EU制裁で送受金を制限",
+        "published_at": "2026-12-18T15:57:00+00:00",
+        "source_url": "https://www.binance.com/en/support/announcement/detail/bc7d0069ec434881806e3bdd7582063c",
+        "why_now": "12月18日から制限が発効し、送受金実務に影響するため。"
       }
     ],
     "rejected_reasons": [
-      "トレンド優先探索1: 継続フォロー価値が公式発表の紹介だけになっています",
-      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索2: 同じ一次資料は投稿済みまたは予約済みです"
+      "一次探索1: 公表予定だけで具体的な変化がないため自動投稿できません",
+      "一次探索2: この系統の鮮度上限を超えています",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索5: この系統の鮮度上限を超えています",
+      "一次探索6: この系統の鮮度上限を超えています",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: この系統の鮮度上限を超えています"
     ]
   }
 }
