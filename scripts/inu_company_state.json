@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32638285445",
-      "started_at": "2026-08-23T12:03:49.459097+00:00",
-      "completed_at": "2026-08-23T12:04:11.302907+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-23-21-a",
-      "post_id": "inu_overseas_kol_2091481452915609886",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "762c6cd5debbe332858e453da8e82d1cf73cba5a4f7f75c7c6993cfa6c5e0998",
-      "event_fingerprint": "3e5e244b503fd22acd6ff4df314e3ffe70c387522a6ffa6feb874392713788ec"
-    },
-    {
-      "run_id": "32638285445",
       "started_at": "2026-08-23T12:04:15.863770+00:00",
       "mode": "publish",
       "departments": {
@@ -5391,6 +5370,22 @@
       "topic_type": "regulatory_rule_change",
       "content_fingerprint": "7a74a983059e95cc091a5001e41663bad0622b78763840d252ff6e626bb7f6d7",
       "event_fingerprint": "a422b1963ece9023c61e55d2ca901cf9354cc40fe76357e21d331d6ae701b33c"
+    },
+    {
+      "run_id": "50442015983",
+      "started_at": "2026-12-19T04:16:09.571435+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-19-13-a",
+      "post_id": "inu_auto_1d74641189744e",
+      "topic_type": "regulatory_rule_change",
+      "content_fingerprint": "7a74a983059e95cc091a5001e41663bad0622b78763840d252ff6e626bb7f6d7",
+      "event_fingerprint": "a422b1963ece9023c61e55d2ca901cf9354cc40fe76357e21d331d6ae701b33c",
+      "status": "published",
+      "completed_at": "2026-12-19T04:16:11.453060+00:00"
     }
   ]
 }
