@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T00:24:17.064037+00:00",
-  "slot": "2026-12-20-09-a",
+  "generated_at": "2026-12-20T02:03:42.596171+00:00",
+  "slot": "2026-12-20-11-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-19T00:24:17.064037+00:00",
-    "to": "2026-12-20T00:24:17.064037+00:00"
+    "from": "2026-12-19T02:03:42.596171+00:00",
+    "to": "2026-12-20T02:03:42.596171+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -65,11 +65,6 @@
       "xai_signal_shortlist": []
     },
     "candidate_shortlist": [],
-    "rejected_reasons": [
-      "再探索1: 403 Client Error: Forbidden for url: https://www.cmegroup.com/markets/cryptocurrencies",
-      "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索4: 24時間以内に発表された、URL・時刻・原文をHTMLページで十分に確認できる独立した一次資料を3件以上確保できたため、4件目は品質基準を満たす候補として採用しなかった。"
-    ]
+    "rejected_reasons": []
   }
 }
