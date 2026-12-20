@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T12:03:45.162351+00:00",
-  "slot": "2026-12-20-21-a",
+  "generated_at": "2026-12-20T14:01:46.909358+00:00",
+  "slot": "2026-12-20-23-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-19T12:03:45.162351+00:00",
-    "to": "2026-12-20T12:03:45.162351+00:00"
+    "from": "2026-12-19T14:01:46.909358+00:00",
+    "to": "2026-12-20T14:01:46.909358+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
