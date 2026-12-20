@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32651302888",
-      "started_at": "2026-08-23T16:19:54.179959+00:00",
-      "completed_at": "2026-08-23T16:19:54.185453+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "not_started",
-        "quality": "not_started",
-        "distribution": "not_started",
-        "reliability": "observed"
-      },
-      "status": "no_publishable_candidate"
-    },
-    {
       "run_id": "32656804987",
       "started_at": "2026-08-23T18:03:47.303701+00:00",
       "completed_at": "2026-08-23T18:05:26.760880+00:00",
@@ -5350,6 +5334,22 @@
       "run_id": "50634835754",
       "started_at": "2026-12-20T14:03:38.225084+00:00",
       "completed_at": "2026-12-20T14:03:38.985397+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "50636852964",
+      "started_at": "2026-12-20T14:22:51.178148+00:00",
+      "completed_at": "2026-12-20T14:22:52.217672+00:00",
       "mode": "prepare",
       "departments": {
         "research": "completed",
