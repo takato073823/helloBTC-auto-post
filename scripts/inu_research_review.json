@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T02:03:42.596171+00:00",
-  "slot": "2026-12-20-11-a",
+  "generated_at": "2026-12-20T10:03:42.154940+00:00",
+  "slot": "2026-12-20-19-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-19T02:03:42.596171+00:00",
-    "to": "2026-12-20T02:03:42.596171+00:00"
+    "from": "2026-12-19T10:03:42.154940+00:00",
+    "to": "2026-12-20T10:03:42.154940+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "📈 $VET、24時間で+5.13％"
+    ],
+    "public_compact_post": "📈 $VET、24時間で+5.13％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.004532。24時間で+5.13％の上昇。\n3日高値0.005146、安値0.003866。レンジ内52％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,15 +24,15 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $VET、24時間で+5.13％",
     "verified_facts": [],
-    "market_or_user_impact": "",
+    "market_or_user_impact": "VETの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
       "name": "",
-      "url": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-VETUSD",
       "verified": false
     },
     "corroborating_sources": [],

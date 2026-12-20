@@ -3147,7 +3147,22 @@
     "inu_auto_1d74641189744e",
     "inu_market_2026_12_20_05_a_crypto-morpho-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-20-19-a",
+      "post_id": "inu_market_2026_12_20_19_a_crypto-vet-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-VETUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:VET-USD",
+      "reserved_at": "2026-12-20T10:03:42.154940+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-20T10:33:42.154940+00:00",
+      "content_fingerprint": "673d8ec61b046fd38f97be0b669798fb3e4f8b69f978c8654e5ff4d77d6d5103",
+      "event_fingerprint": "21ec1b82363f9b0833e82a50f374d6987e88793ba43c9359bf62b9930735c89f"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6786,8 +6801,8 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-20T02:03:42.596171+00:00",
-      "count": 116030,
+      "checked_at": "2026-12-20T10:03:42.154940+00:00",
+      "count": 106663,
       "fastest_fee": 3
     }
   },
@@ -12881,6 +12896,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-20-19-a": {
+      "slot": "2026-12-20-19-a",
+      "researched_at": "2026-12-20T10:03:42.154940+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_20_19_a_crypto-vet-usd",
+      "caption_hash": "e2c3430e889c4a4eda0bf6f0b3208ad223e380cc42b8594ef1889d358b58260d"
     }
   }
 }
