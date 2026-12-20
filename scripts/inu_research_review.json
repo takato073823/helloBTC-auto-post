@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T00:03:44.784985+00:00",
+  "generated_at": "2026-12-20T00:24:17.064037+00:00",
   "slot": "2026-12-20-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-19T00:03:44.784985+00:00",
-    "to": "2026-12-20T00:03:44.784985+00:00"
+    "from": "2026-12-19T00:24:17.064037+00:00",
+    "to": "2026-12-20T00:24:17.064037+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -50,7 +50,7 @@
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 3,
+          "used": 4,
           "limit": 6
         },
         "grok_editorial": {
@@ -58,68 +58,18 @@
           "limit": 12
         },
         "openai_web_search": {
-          "used": 6,
+          "used": 8,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "institutional_custody",
-        "hook": "🏦Citi、$BTCカストディを年内開始",
-        "published_at": "2026-08-18T00:00:00+00:00",
-        "source_url": "https://www.citigroup.com/global/news/press-release/2026/citi-custody-plus-suite-near-real-time-custody-solutions",
-        "why_now": "Citiの公式発表が、年内の$BTCカストディ開始計画を明示している。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "🏛️SEC、暗号資産カストディ案を提示",
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-        "why_now": "暗号資産の保管・顧客資産保護を対象にしたSEC公式提案が継続中。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "💵USDC流通額、680億ドル",
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "source_url": "https://www.circle.com/usdc",
-        "why_now": "12月17日時点の流通額が公式データページで更新されている。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Kraken、GALA入金遅延を調査",
-        "published_at": "2026-12-19T00:45:00+00:00",
-        "source_url": "https://status.kraken.com/history",
-        "why_now": "過去24時間内に公式ステータスでGALA入金障害が記録された。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "📊FRB、政策金利4〜4.25％を維持",
-        "published_at": "2026-12-09T14:00:00-05:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
-        "why_now": "直近の政策決定が市場の年末流動性と金利感応度に影響し続けている。"
-      },
-      {
-        "topic_type": "policy_household",
-        "hook": "🇯🇵金融庁、オンチェーン金融を検討",
-        "published_at": "2026-12-18T00:00:00+09:00",
-        "source_url": "https://www.fsa.go.jp/singi/digital_2026/index.html",
-        "why_now": "12月18日開催の公式研究会資料が公開され、制度対象が具体化している。"
-      }
-    ],
+    "candidate_shortlist": [],
     "rejected_reasons": [
-      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: この系統の鮮度上限を超えています",
-      "一次探索4: この系統の鮮度上限を超えています",
-      "一次探索5: この系統の鮮度上限を超えています",
-      "一次探索6: この系統の鮮度上限を超えています",
-      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索1: 403 Client Error: Forbidden for url: https://www.cmegroup.com/markets/cryptocurrencies",
       "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: 403 Client Error: Forbidden for url: https://newsroom.paypal-corp.com/news-cryptocurrency",
-      "再探索4: この系統の鮮度上限を超えています",
-      "再探索5: この系統の鮮度上限を超えています"
+      "再探索3: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索4: 24時間以内に発表された、URL・時刻・原文をHTMLページで十分に確認できる独立した一次資料を3件以上確保できたため、4件目は品質基準を満たす候補として採用しなかった。"
     ]
   }
 }

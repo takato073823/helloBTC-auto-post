@@ -6769,14 +6769,20 @@
       "checked_at": "2026-12-20T00:03:44.784985+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-12-20-09-a",
+      "checked_at": "2026-12-20T00:24:17.064037+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-20T00:03:44.784985+00:00",
-      "count": 111514,
-      "fastest_fee": 2
+      "checked_at": "2026-12-20T00:24:17.064037+00:00",
+      "count": 111639,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -8087,8 +8093,8 @@
   "api_usage": {
     "jst_date": "2026-12-20",
     "counts": {
-      "grok_x_search": 3,
-      "openai_web_search": 6,
+      "grok_x_search": 4,
+      "openai_web_search": 8,
       "grok_editorial": 2
     },
     "claims": [
@@ -8135,6 +8141,18 @@
       {
         "action": "openai_web_search",
         "claimed_at": "2026-12-20T00:03:44.784985+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-20T00:24:17.064037+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-20T00:24:17.064037+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-20T00:24:17.064037+00:00"
       }
     ]
   },
@@ -12806,7 +12824,7 @@
     },
     "2026-12-20-09-a": {
       "slot": "2026-12-20-09-a",
-      "researched_at": "2026-12-20T00:03:44.784985+00:00",
+      "researched_at": "2026-12-20T00:24:17.064037+00:00",
       "goal": "通常",
       "compared": 2,
       "references": [
