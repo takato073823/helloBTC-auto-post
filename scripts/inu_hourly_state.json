@@ -6838,14 +6838,20 @@
       "checked_at": "2026-12-20T14:22:51.185331+00:00",
       "kind": "watchdog",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-12-21-01-a",
+      "checked_at": "2026-12-20T16:03:44.793020+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-20T14:22:51.185331+00:00",
-      "count": 104820,
-      "fastest_fee": 2
+      "checked_at": "2026-12-20T16:03:44.793020+00:00",
+      "count": 100259,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -8154,72 +8160,28 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-20",
+    "jst_date": "2026-12-21",
     "counts": {
-      "grok_x_search": 5,
-      "openai_web_search": 8,
-      "grok_editorial": 2
+      "grok_x_search": 1,
+      "openai_web_search": 2,
+      "grok_editorial": 1
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2026-12-19T16:03:44.462499+00:00"
+        "claimed_at": "2026-12-20T16:03:44.793020+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2026-12-19T16:03:44.462499+00:00"
+        "claimed_at": "2026-12-20T16:03:44.793020+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-20T16:03:44.793020+00:00"
       },
       {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-19T16:03:44.462499+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-19T16:03:44.462499+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-19T16:03:44.462499+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-19T20:03:56.840346+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-19T20:03:56.840346+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-19T20:03:56.840346+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-20T00:03:44.784985+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-20T00:03:44.784985+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-20T00:03:44.784985+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-20T00:24:17.064037+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-20T00:24:17.064037+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-20T00:24:17.064037+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-20T12:03:45.162351+00:00"
+        "claimed_at": "2026-12-20T16:03:44.793020+00:00"
       }
     ]
   },
@@ -13004,6 +12966,33 @@
     "2026-12-20-23-a": {
       "slot": "2026-12-20-23-a",
       "researched_at": "2026-12-20T14:22:51.185331+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
+    },
+    "2026-12-21-01-a": {
+      "slot": "2026-12-21-01-a",
+      "researched_at": "2026-12-20T16:03:44.793020+00:00",
       "goal": "通常",
       "compared": 2,
       "references": [
