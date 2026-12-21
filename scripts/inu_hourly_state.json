@@ -2966,6 +2966,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "673d8ec61b046fd38f97be0b669798fb3e4f8b69f978c8654e5ff4d77d6d5103",
       "event_fingerprint": "21ec1b82363f9b0833e82a50f374d6987e88793ba43c9359bf62b9930735c89f"
+    },
+    {
+      "slot": "2026-12-21-19-a",
+      "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
+      "tweet_id": "2134953015920463899",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:AIOZ-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-AIOZUSD",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "posted_at": "2026-12-21T10:03:59.508832+00:00",
+      "hook": "📈 $AIOZ、24時間で+28.91％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
+      "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
     }
   ],
   "posted_ids": [
@@ -3162,24 +3178,10 @@
     "inu_auto_85405be89572e8",
     "inu_auto_1d74641189744e",
     "inu_market_2026_12_20_05_a_crypto-morpho-usd",
-    "inu_market_2026_12_20_19_a_crypto-vet-usd"
+    "inu_market_2026_12_20_19_a_crypto-vet-usd",
+    "inu_market_2026_12_21_19_a_crypto-aioz-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-21-19-a",
-      "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-AIOZUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:AIOZ-USD",
-      "reserved_at": "2026-12-21T10:03:38.229698+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-21T10:33:38.229698+00:00",
-      "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
-      "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6203,6 +6205,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "673d8ec61b046fd38f97be0b669798fb3e4f8b69f978c8654e5ff4d77d6d5103",
       "event_fingerprint": "21ec1b82363f9b0833e82a50f374d6987e88793ba43c9359bf62b9930735c89f"
+    },
+    {
+      "slot": "2026-12-21-19-a",
+      "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
+      "tweet_id": "2134953015920463899",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:AIOZ-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-AIOZUSD",
+      "published_at": "2026-12-21T10:00:00+00:00",
+      "posted_at": "2026-12-21T10:03:59.508832+00:00",
+      "hook": "📈 $AIOZ、24時間で+28.91％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
+      "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
     }
   ],
   "scheduled_checks": [
@@ -13057,10 +13075,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
-      "caption_hash": "af7463ed984ed7759a64f93b1ce9549deb2862770603443a3068eb5a10a5be88"
+      "caption_hash": "af7463ed984ed7759a64f93b1ce9549deb2862770603443a3068eb5a10a5be88",
+      "tweet_id": "2134953015920463899"
     }
   }
 }
