@@ -3198,7 +3198,22 @@
     "inu_market_2026_12_21_19_a_crypto-aioz-usd",
     "inu_auto_6ea79bb77ebbb8"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-22-05-a",
+      "post_id": "inu_auto_54178ba051f574",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226057580/ex99-1.htm",
+      "topic_type": "institutional_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-21T20:10:52.222470+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-21T20:40:52.222470+00:00",
+      "content_fingerprint": "61d1c5c0d1182ef5ce37116c6aec68bda01469543ef965ef467070aad8520ad1",
+      "event_fingerprint": "dd2451cb9bc4de72882ae1feaa3550d79ddc38f43bff56b0d2e202ac8edccebf"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6933,9 +6948,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-21T16:08:32.995838+00:00",
-      "count": 79418,
-      "fastest_fee": 1
+      "checked_at": "2026-12-21T20:10:52.222470+00:00",
+      "count": 87151,
+      "fastest_fee": 3
     }
   },
   "delivery_failures": [
@@ -8246,9 +8261,9 @@
   "api_usage": {
     "jst_date": "2026-12-22",
     "counts": {
-      "grok_x_search": 1,
-      "openai_web_search": 2,
-      "grok_editorial": 1
+      "grok_x_search": 2,
+      "openai_web_search": 3,
+      "grok_editorial": 2
     },
     "claims": [
       {
@@ -8266,6 +8281,18 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-21T16:08:32.995838+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-21T20:10:52.222470+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-21T20:10:52.222470+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-21T20:10:52.222470+00:00"
       }
     ]
   },
@@ -13243,6 +13270,36 @@
       "post_id": "inu_auto_6ea79bb77ebbb8",
       "caption_hash": "3d7d62e6af358f623e1c563992d80872698b7b114e173011556d8e9ee309eaec",
       "tweet_id": "2135045270748467344"
+    },
+    "2026-12-22-05-a": {
+      "slot": "2026-12-22-05-a",
+      "researched_at": "2026-12-21T20:10:52.222470+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
+      "post_id": "inu_auto_54178ba051f574",
+      "caption_hash": "c5267001b7b177f80db21679c9639d05be4780130ca6d62eae12c13f88884136"
     }
   }
 }
