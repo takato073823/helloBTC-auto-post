@@ -3164,7 +3164,22 @@
     "inu_market_2026_12_20_05_a_crypto-morpho-usd",
     "inu_market_2026_12_20_19_a_crypto-vet-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-21-19-a",
+      "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-AIOZUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:AIOZ-USD",
+      "reserved_at": "2026-12-21T10:03:38.229698+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-21T10:33:38.229698+00:00",
+      "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
+      "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6849,8 +6864,8 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-20T16:03:44.793020+00:00",
-      "count": 100259,
+      "checked_at": "2026-12-21T10:03:38.229698+00:00",
+      "count": 80759,
       "fastest_fee": 1
     }
   },
@@ -13016,6 +13031,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-21-19-a": {
+      "slot": "2026-12-21-19-a",
+      "researched_at": "2026-12-21T10:03:38.229698+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
+      "caption_hash": "af7463ed984ed7759a64f93b1ce9549deb2862770603443a3068eb5a10a5be88"
     }
   }
 }

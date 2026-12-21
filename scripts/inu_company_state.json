@@ -2,23 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "32656804987",
-      "started_at": "2026-08-23T18:05:31.634383+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "failed_released"
-      },
-      "slot": "2026-08-24-03-a",
-      "post_id": "inu_overseas_kol_2091565378250084485",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "8e1b597f278dc7b52a4b90184a5ad2db68cd39411ed0559d6f99275aaa5acb59",
-      "event_fingerprint": "ccdfee7c0691cada3d83b2b1b7f259c1e6f79985238cb6c9f8bf47143a22a320",
-      "status": "retryable_delivery_failure",
-      "reason": "INU投稿を公開できませんでした。文字だけの代替投稿は行いません",
-      "completed_at": "2026-08-23T18:05:31.822353+00:00"
-    },
-    {
       "run_id": "32657816693",
       "started_at": "2026-08-23T18:22:48.560415+00:00",
       "completed_at": "2026-08-23T18:23:00.723178+00:00",
@@ -5356,6 +5339,27 @@
         "reliability": "observed"
       },
       "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "50776110023",
+      "started_at": "2026-12-21T10:03:38.224340+00:00",
+      "completed_at": "2026-12-21T10:03:55.106634+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-21-19-a",
+      "post_id": "inu_market_2026_12_21_19_a_crypto-aioz-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
+      "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
     }
   ]
 }

@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-20T16:03:44.793020+00:00",
-  "slot": "2026-12-21-01-a",
+  "generated_at": "2026-12-21T10:03:38.229698+00:00",
+  "slot": "2026-12-21-19-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-19T16:03:44.793020+00:00",
-    "to": "2026-12-20T16:03:44.793020+00:00"
+    "from": "2026-12-20T10:03:38.229698+00:00",
+    "to": "2026-12-21T10:03:38.229698+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "📈 $AIOZ、24時間で+28.91％"
+    ],
+    "public_compact_post": "📈 $AIOZ、24時間で+28.91％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.0708。24時間で+28.91％の上昇。\n3日高値0.0956、安値0.0528。レンジ内42％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,19 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $AIOZ、24時間で+28.91％",
     "verified_facts": [],
-    "market_or_user_impact": "",
+    "market_or_user_impact": "AIOZの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
       "name": "",
-      "url": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-AIOZUSD",
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +47,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -64,62 +66,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦Metaplanet、総会を12月30日に延期",
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "source_url": "https://metaplanet.jp/en/events/egm-dec-2026",
-        "why_now": "$BTC保有企業の資本政策に関する最新の決定変更です。"
-      },
-      {
-        "topic_type": "institutional_custody",
-        "hook": "⚠️Binance、量子対策を2027年3月までに実施",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://www.binance.com/en/blog/security/768346706624897972",
-        "why_now": "主要取引所が保管方式と期限を具体化しました。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "💵Circle、USDCを39チェーンへ拡大",
-        "published_at": "2026-12-18T19:00:00+00:00",
-        "source_url": "https://www.circle.com/usdc",
-        "why_now": "対応網と流通量という実測KPIが更新されました。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🔐Arkham、公開鍵露出は610万BTC",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://arkm.com/insights/quantum-risk",
-        "why_now": "公開鍵露出量を示す最新のオンチェーン集計です。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "🤖Microsoft、量子暗号移行を2027年末へ前倒し",
-        "published_at": "2026-12-18T09:17:00+00:00",
-        "source_url": "https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline",
-        "why_now": "AIを理由に暗号移行期限が2年前倒しされました。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦FRB、政策金利は4〜4.25％を維持",
-        "published_at": "2026-12-09T00:00:00+00:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm?v=2",
-        "why_now": "過去24時間内の新規発表ではないため、定期枠の補助候補です。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: この系統の鮮度上限を超えています",
-      "一次探索2: この系統の鮮度上限を超えています",
-      "一次探索3: この系統の鮮度上限を超えています",
-      "一次探索4: この系統の鮮度上限を超えています",
-      "一次探索5: この系統の鮮度上限を超えています",
-      "一次探索6: この系統の鮮度上限を超えています",
-      "再探索1: 規制当局名・新ルール名・具体的な変更が不足しています",
-      "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: 根拠原文が一次資料ページ内に確認できません",
-      "再探索4: この系統の鮮度上限を超えています",
-      "再探索5: 発表から24時間以内という条件を満たす、別発表主体の確認可能なHTML一次資料を追加で確保できなかったため。"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
