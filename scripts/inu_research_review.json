@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-21T12:03:57.649893+00:00",
-  "slot": "2026-12-21-21-a",
+  "generated_at": "2026-12-21T14:03:43.143218+00:00",
+  "slot": "2026-12-21-23-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-20T12:03:57.649893+00:00",
-    "to": "2026-12-21T12:03:57.649893+00:00"
+    "from": "2026-12-20T14:03:43.143218+00:00",
+    "to": "2026-12-21T14:03:43.143218+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -64,61 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "onchain",
-        "hook": "⚠️Base、量子耐性準備を本格化",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://www.base.org/blog/post-quantum-working-group",
-        "why_now": "取引所・ウォレット・DeFiを含む33組織が参加し、2027年対応の共同準備に進んだ。"
-      },
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦メタプラネット、議決権行使を更新",
-        "published_at": "2026-12-21T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/en/disclosures",
-        "why_now": "12月18日の総会が定足数不足で延期され、12月21日に事前行使方法が更新された。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "📉IBIT、純資産は319億ドル",
-        "published_at": "2026-12-18T00:00:00+00:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf",
-        "why_now": "公式データでETF規模とNAVの最新更新値を確認でき、$BTC需給の基準になる。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "🛡️Binance、TradFi先物を追加",
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "source_url": "https://www.binance.com/en/support/announcement",
-        "why_now": "12月21日付の公式告知で新たな無期限先物の開始が示された。"
-      },
-      {
-        "topic_type": "market_microstructure",
-        "hook": "🛡️Kraken、21日は障害なし",
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "source_url": "https://status.kraken.com",
-        "why_now": "12月21日時点の公式稼働状況で、当日の障害有無を確認できる。"
-      },
-      {
-        "topic_type": "earnings",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索2: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索3: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索4: 根拠原文が一次資料ページ内に確認できません",
-      "一次探索5: 根拠原文が一次資料ページ内に確認できません",
-      "一次探索6: 米国企業IR・AI、日本の規制当局、中央銀行、X話題の公式発表は、過去24時間内に本文を取得できる一次資料で市場影響を具体化できる候補を確認できなかった。",
-      "再探索1: 根拠原文が一次資料ページ内に確認できません",
-      "再探索2: この系統の鮮度上限を超えています",
-      "再探索3: この系統の鮮度上限を超えています",
-      "再探索4: 同じ一次資料は投稿済みまたは予約済みです"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
