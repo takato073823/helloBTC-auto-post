@@ -2982,6 +2982,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
       "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
+    },
+    {
+      "slot": "2026-12-22-01-a",
+      "post_id": "inu_auto_6ea79bb77ebbb8",
+      "tweet_id": "2135045270748467344",
+      "topic_type": "onchain",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://governance.aptosfoundation.org/proposal/208?votesPage=0",
+      "published_at": "2026-12-21T15:22:44+00:00",
+      "posted_at": "2026-12-21T16:10:34.738343+00:00",
+      "hook": "🛡️Aptos、量子耐性署名AIP-137を実行済みに更新",
+      "follow_value": "公式SDKとウォレットでSLH-DSA-SHA2-128sが実際に利用可能になる時期を追えます。",
+      "content_fingerprint": "fdb771dd88bf8fde6f6869d8151a9016752c7919a2784e7df10f8d52ee225366",
+      "event_fingerprint": "bc66e05d58429df964dfdffbc7476db4da7bf6ce29ee56508dd51fe43be88fb0"
     }
   ],
   "posted_ids": [
@@ -3179,24 +3195,10 @@
     "inu_auto_1d74641189744e",
     "inu_market_2026_12_20_05_a_crypto-morpho-usd",
     "inu_market_2026_12_20_19_a_crypto-vet-usd",
-    "inu_market_2026_12_21_19_a_crypto-aioz-usd"
+    "inu_market_2026_12_21_19_a_crypto-aioz-usd",
+    "inu_auto_6ea79bb77ebbb8"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-22-01-a",
-      "post_id": "inu_auto_6ea79bb77ebbb8",
-      "source_url": "https://governance.aptosfoundation.org/proposal/208?votesPage=0",
-      "topic_type": "onchain",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-21T16:08:32.995838+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-21T16:38:32.995838+00:00",
-      "content_fingerprint": "fdb771dd88bf8fde6f6869d8151a9016752c7919a2784e7df10f8d52ee225366",
-      "event_fingerprint": "bc66e05d58429df964dfdffbc7476db4da7bf6ce29ee56508dd51fe43be88fb0"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6236,6 +6238,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "37755c92a24c2035dfee44bb4ae22c0dd94e2591b2087e734ed37b2fc27c8a43",
       "event_fingerprint": "0bf61e51f0850955ce9fd45d230383b51cd902f6be3409c3d32b3f4b07516f5a"
+    },
+    {
+      "slot": "2026-12-22-01-a",
+      "post_id": "inu_auto_6ea79bb77ebbb8",
+      "tweet_id": "2135045270748467344",
+      "topic_type": "onchain",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://governance.aptosfoundation.org/proposal/208?votesPage=0",
+      "published_at": "2026-12-21T15:22:44+00:00",
+      "posted_at": "2026-12-21T16:10:34.738343+00:00",
+      "hook": "🛡️Aptos、量子耐性署名AIP-137を実行済みに更新",
+      "follow_value": "公式SDKとウォレットでSLH-DSA-SHA2-128sが実際に利用可能になる時期を追えます。",
+      "content_fingerprint": "fdb771dd88bf8fde6f6869d8151a9016752c7919a2784e7df10f8d52ee225366",
+      "event_fingerprint": "bc66e05d58429df964dfdffbc7476db4da7bf6ce29ee56508dd51fe43be88fb0"
     }
   ],
   "scheduled_checks": [
@@ -13220,10 +13238,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_6ea79bb77ebbb8",
-      "caption_hash": "3d7d62e6af358f623e1c563992d80872698b7b114e173011556d8e9ee309eaec"
+      "caption_hash": "3d7d62e6af358f623e1c563992d80872698b7b114e173011556d8e9ee309eaec",
+      "tweet_id": "2135045270748467344"
     }
   }
 }
