@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T08:03:57.758254+00:00",
-  "slot": "2026-12-22-17-a",
+  "generated_at": "2026-12-22T10:03:46.622332+00:00",
+  "slot": "2026-12-22-19-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-21T08:03:57.758254+00:00",
-    "to": "2026-12-22T08:03:57.758254+00:00"
+    "from": "2026-12-21T10:03:46.622332+00:00",
+    "to": "2026-12-22T10:03:46.622332+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 19,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 19,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -64,61 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦Strategy、$BTC保有を継続",
-        "published_at": "2026-12-22T06:15:00-05:00",
-        "source_url": "https://www.strategy.com",
-        "why_now": "公式ダッシュボードが12月21日市場データを更新。"
-      },
-      {
-        "topic_type": "institutional_custody",
-        "hook": "⚠️Coinbase、量子耐性化を前倒し",
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "source_url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates?country=US&currency=USD&japan_bespoke_content=false&logged_in=false&mobile=false&null=",
-        "why_now": "12月16日開始の追加ウォレット移行が1月19日完了予定。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "📉GBTC、12月21日も2.11％下落",
-        "published_at": "2026-12-22T00:00:00+00:00",
-        "source_url": "https://etfs.grayscale.com/gbtc?search=3",
-        "why_now": "12月21日分の公式日次データが更新済み。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "💳Visa、ステーブルコイン決済を拡大",
-        "published_at": "2026-10-01T00:00:00+00:00",
-        "source_url": "https://corporate.visa.com/en/sites/visa-perspectives/newsroom/stablecoins-gain-traction-business-payments.html",
-        "why_now": "直近24時間の新規発表ではないため、定期枠の補助候補です。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
-      }
-    ],
-    "rejected_reasons": [
-      "トレンド優先探索1: 429 Client Error: Too Many Requests for url: https://etfs.grayscale.com/gbtc?search=3",
-      "トレンド優先探索2: この系統の鮮度上限を超えています",
-      "トレンド優先探索3: 403 Client Error: Forbidden for url: https://www.strategy.com/",
-      "トレンド優先探索4: この系統の鮮度上限を超えています",
-      "トレンド優先探索5: 一次資料で過去24時間以内の新規発表時刻を確認できず、固定探索先の既存情報は再利用・24時間超のため除外。",
-      "トレンド優先探索6: SEC、CFTC、金融庁、FRB、日銀の検索結果では、2026年12月22日に公開された暗号資産関連の新規一次発表を確認できず除外。",
-      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索2: 公式ページの説明だけでは自動投稿できません",
-      "再探索3: この系統の鮮度上限を超えています",
-      "再探索4: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
