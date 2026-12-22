@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T04:03:52.342083+00:00",
-  "slot": "2026-12-22-13-a",
+  "generated_at": "2026-12-22T06:03:48.052767+00:00",
+  "slot": "2026-12-22-15-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-21T04:03:52.342083+00:00",
-    "to": "2026-12-22T04:03:52.342083+00:00"
+    "from": "2026-12-21T06:03:48.052767+00:00",
+    "to": "2026-12-22T06:03:48.052767+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🤖Anthropic、Claude 5.6を投入\n\nOpus 5.6とSonnet 5.6を12月21日に提供開始。\n新憲法v2で自律・AI協働の行動原則を追加。\n\n高性能化と安全策を同時に進め、企業AI導入の前提を変えます。"
+      "📈 $HOME、24時間で+113.71％"
     ],
-    "public_compact_post": "🤖Anthropic、Claude 5.6を投入\n\nOpus 5.6とSonnet 5.6を12月21日に提供開始。\n新憲法v2で自律・AI協働の行動原則を追加。\n\n高性能化と安全策を同時に進め、企業AI導入の前提を変えます。"
+    "public_compact_post": "📈 $HOME、24時間で+113.71％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.006558。24時間で+113.71％の上昇。\n3日高値0.008167、安値0.003000。レンジ内69％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,26 +24,23 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "adoption_kpi",
-    "selected_hook": "🤖Anthropic、Claude 5.6を投入",
-    "verified_facts": [
-      "Opus 5.6とSonnet 5.6を12月21日に提供開始。",
-      "新憲法v2で自律・AI協働の行動原則を追加。"
-    ],
-    "market_or_user_impact": "AI導入の性能と利用制限が同時に変わったため",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $HOME、24時間で+113.71％",
+    "verified_facts": [],
+    "market_or_user_impact": "HOMEの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次はAPI利用量と高リスク分野の制限範囲を確認",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
-      "name": "Anthropic",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "verified": true
+      "name": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-HOMEUSD",
+      "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 1,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 1,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "hermes_packet": {
         "signal_count": 0,
@@ -67,23 +64,9 @@
           "limit": 8
         }
       },
-      "xai_signal_shortlist": [
-        {
-          "title": "Anthropic、Claude新モデルOpus & Sonnet 5.6をリリースし憲法を更新",
-          "url": "https://x.com/WatcherGuru/status/2135103830115377208",
-          "published": "2026-12-21T20:03:16+00:00"
-        }
-      ]
+      "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "🤖Anthropic、Claude 5.6を投入",
-        "published_at": "2026-12-21T00:00:00-08:00",
-        "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-        "why_now": "12月21日に新モデルと憲法v2が同時公開され、企業向けAIの性能と安全条件が更新されたため。"
-      }
-    ],
+    "candidate_shortlist": [],
     "rejected_reasons": []
   }
 }

@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "32669386772",
-      "started_at": "2026-08-23T22:03:50.225408+00:00",
-      "completed_at": "2026-08-23T22:04:16.224300+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-08-24-07-a",
-      "post_id": "inu_overseas_kol_2091609670297485728",
-      "topic_type": "x_reaction",
-      "content_fingerprint": "5620981c1591f81d0ec3a0d0c87665b7e7888d778fc8292bae7b91fdefe00e4c",
-      "event_fingerprint": "e3c550c12c0edee830f79c450322b0f67f65523aeb4356ba5e6f01bf0ab12bc3"
-    },
-    {
-      "run_id": "32669386772",
       "started_at": "2026-08-23T22:04:19.926871+00:00",
       "mode": "publish",
       "departments": {
@@ -5346,6 +5325,27 @@
       "event_fingerprint": "21ed50058a8e2a484c3284cb02c19fa688adf02084005e2e1353fc7c369f219a",
       "status": "published",
       "completed_at": "2026-12-22T04:04:47.578792+00:00"
+    },
+    {
+      "run_id": "50986519409",
+      "started_at": "2026-12-22T06:03:48.045361+00:00",
+      "completed_at": "2026-12-22T06:03:58.922913+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-22-15-a",
+      "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "89fb87010e27e6713335a906b74d78f5a2c2f907afb7ec2f6137404032b8c006",
+      "event_fingerprint": "aa8cd9e7fef9bf255a380f892ca4608a7f8db80b36f3e132ec8aa4c9c3c49411"
     }
   ]
 }

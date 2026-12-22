@@ -3215,7 +3215,22 @@
     "inu_auto_6ea79bb77ebbb8",
     "inu_auto_05eb723f624ec2"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-22-15-a",
+      "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-HOMEUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:HOME-USD",
+      "reserved_at": "2026-12-22T06:03:48.052767+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-22T06:33:48.052767+00:00",
+      "content_fingerprint": "89fb87010e27e6713335a906b74d78f5a2c2f907afb7ec2f6137404032b8c006",
+      "event_fingerprint": "aa8cd9e7fef9bf255a380f892ca4608a7f8db80b36f3e132ec8aa4c9c3c49411"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6966,9 +6981,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-22T04:03:52.342083+00:00",
-      "count": 97701,
-      "fastest_fee": 4
+      "checked_at": "2026-12-22T06:03:48.052767+00:00",
+      "count": 94277,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -13368,6 +13383,36 @@
       "post_id": "inu_auto_05eb723f624ec2",
       "caption_hash": "a6336c5b082c125c5853cfb2d3eba6d832eae8de6d99e63c56bfa1ec5ac4f27b",
       "tweet_id": "2135225008821874756"
+    },
+    "2026-12-22-15-a": {
+      "slot": "2026-12-22-15-a",
+      "researched_at": "2026-12-22T06:03:48.052767+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
+      "caption_hash": "dcaaff0e541fdc8d817eddd0a84cfc230e8208efc281661508cf8aaccccc1f68"
     }
   }
 }
