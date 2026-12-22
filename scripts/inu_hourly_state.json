@@ -2998,6 +2998,22 @@
       "follow_value": "公式SDKとウォレットでSLH-DSA-SHA2-128sが実際に利用可能になる時期を追えます。",
       "content_fingerprint": "fdb771dd88bf8fde6f6869d8151a9016752c7919a2784e7df10f8d52ee225366",
       "event_fingerprint": "bc66e05d58429df964dfdffbc7476db4da7bf6ce29ee56508dd51fe43be88fb0"
+    },
+    {
+      "slot": "2026-12-22-13-a",
+      "post_id": "inu_auto_05eb723f624ec2",
+      "tweet_id": "2135225008821874756",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T00:00:00-08:00",
+      "posted_at": "2026-12-22T04:04:47.555859+00:00",
+      "hook": "🤖Anthropic、Claude 5.6を投入",
+      "follow_value": "次はAPI利用量と高リスク分野の制限範囲を確認",
+      "content_fingerprint": "086aaf7438c81166c1f0a51ab721bbc8f7fbc5794ccbfdf51971ef85b7ccff97",
+      "event_fingerprint": "21ed50058a8e2a484c3284cb02c19fa688adf02084005e2e1353fc7c369f219a"
     }
   ],
   "posted_ids": [
@@ -3196,24 +3212,10 @@
     "inu_market_2026_12_20_05_a_crypto-morpho-usd",
     "inu_market_2026_12_20_19_a_crypto-vet-usd",
     "inu_market_2026_12_21_19_a_crypto-aioz-usd",
-    "inu_auto_6ea79bb77ebbb8"
+    "inu_auto_6ea79bb77ebbb8",
+    "inu_auto_05eb723f624ec2"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-22-13-a",
-      "post_id": "inu_auto_05eb723f624ec2",
-      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "topic_type": "adoption_kpi",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-22T04:03:52.342083+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-22T04:33:52.342083+00:00",
-      "content_fingerprint": "086aaf7438c81166c1f0a51ab721bbc8f7fbc5794ccbfdf51971ef85b7ccff97",
-      "event_fingerprint": "21ed50058a8e2a484c3284cb02c19fa688adf02084005e2e1353fc7c369f219a"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6269,6 +6271,22 @@
       "follow_value": "公式SDKとウォレットでSLH-DSA-SHA2-128sが実際に利用可能になる時期を追えます。",
       "content_fingerprint": "fdb771dd88bf8fde6f6869d8151a9016752c7919a2784e7df10f8d52ee225366",
       "event_fingerprint": "bc66e05d58429df964dfdffbc7476db4da7bf6ce29ee56508dd51fe43be88fb0"
+    },
+    {
+      "slot": "2026-12-22-13-a",
+      "post_id": "inu_auto_05eb723f624ec2",
+      "tweet_id": "2135225008821874756",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published_at": "2026-12-21T00:00:00-08:00",
+      "posted_at": "2026-12-22T04:04:47.555859+00:00",
+      "hook": "🤖Anthropic、Claude 5.6を投入",
+      "follow_value": "次はAPI利用量と高リスク分野の制限範囲を確認",
+      "content_fingerprint": "086aaf7438c81166c1f0a51ab721bbc8f7fbc5794ccbfdf51971ef85b7ccff97",
+      "event_fingerprint": "21ed50058a8e2a484c3284cb02c19fa688adf02084005e2e1353fc7c369f219a"
     }
   ],
   "scheduled_checks": [
@@ -13345,10 +13363,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_05eb723f624ec2",
-      "caption_hash": "a6336c5b082c125c5853cfb2d3eba6d832eae8de6d99e63c56bfa1ec5ac4f27b"
+      "caption_hash": "a6336c5b082c125c5853cfb2d3eba6d832eae8de6d99e63c56bfa1ec5ac4f27b",
+      "tweet_id": "2135225008821874756"
     }
   }
 }
