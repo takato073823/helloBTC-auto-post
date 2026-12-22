@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-22T10:58:28.591163+00:00",
-  "slot": "2026-12-22-19-a",
+  "generated_at": "2026-12-22T12:03:35.661141+00:00",
+  "slot": "2026-12-22-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-21T10:58:28.591163+00:00",
-    "to": "2026-12-22T10:58:28.591163+00:00"
+    "from": "2026-12-21T12:03:35.661141+00:00",
+    "to": "2026-12-22T12:03:35.661141+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 25,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +45,80 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 25,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 4,
+          "used": 5,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 4,
+          "used": 5,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 6,
+          "used": 8,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦Strategy、$BTCを1,500枚追加",
+        "published_at": "2026-12-21T00:00:00-05:00",
+        "source_url": "https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of-strc_12-21-2026",
+        "why_now": "直近24時間で企業の保有量と資本政策が同時に更新されたため。"
+      },
+      {
+        "topic_type": "institutional_custody",
+        "hook": "⚠️Coinbase、$BTC耐量子化を加速",
+        "published_at": "2026-12-16T00:00:00-05:00",
+        "source_url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates?country=US&currency=USD&japan_bespoke_content=false&logged_in=false&mobile=false&null=",
+        "why_now": "過去24時間のX話題を公式ロードマップで再確認でき、市場インフラの変更が具体化したため。"
+      },
+      {
+        "topic_type": "breaking_news",
+        "hook": "⚠️米司法省、暗号資産詐欺48ドメイン押収",
+        "published_at": "2026-12-21T00:00:00-05:00",
+        "source_url": "https://www.justice.gov/usao-dc/pr/scam-center-strike-force-announces-seizure-48-web-domains-used-ponzi-scheme-targeting",
+        "why_now": "米司法省が直近24時間で詐欺インフラの押収を発表したため。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉IBIT、12月21日NAVは2.08％下落",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/ch/professionals/en/products/333011/ishares-bitcoin-trust-etf-ibit",
+        "why_now": "直近営業日のETF純資産とNAVが公式ページで更新されたため。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、政策金利1.5％を維持",
+        "published_at": "2026-12-22T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en/index.htm",
+        "why_now": "12月21日から新金利が適用され、過去24時間の市場流動性に影響し得るため。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken、データベース障害を表示",
+        "published_at": "2026-12-22T10:09:51+00:00",
+        "source_url": "https://status.kraken.com",
+        "why_now": "公式ステータスに未解決障害が表示されているため。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索2: 403 Client Error: Forbidden for url: https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of-strc_12-21-2026",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: この系統の鮮度上限を超えています",
+      "一次探索5: 継続フォローする具体的な価値が不足しています",
+      "一次探索6: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索3: この系統の鮮度上限を超えています",
+      "再探索4: この系統の鮮度上限を超えています"
+    ]
   }
 }
