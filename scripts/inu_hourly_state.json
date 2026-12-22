@@ -3014,6 +3014,22 @@
       "follow_value": "次はAPI利用量と高リスク分野の制限範囲を確認",
       "content_fingerprint": "086aaf7438c81166c1f0a51ab721bbc8f7fbc5794ccbfdf51971ef85b7ccff97",
       "event_fingerprint": "21ed50058a8e2a484c3284cb02c19fa688adf02084005e2e1353fc7c369f219a"
+    },
+    {
+      "slot": "2026-12-22-15-a",
+      "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
+      "tweet_id": "2135255023932293569",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:HOME-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-HOMEUSD",
+      "published_at": "2026-12-22T06:00:00+00:00",
+      "posted_at": "2026-12-22T06:04:03.754446+00:00",
+      "hook": "📈 $HOME、24時間で+113.71％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "89fb87010e27e6713335a906b74d78f5a2c2f907afb7ec2f6137404032b8c006",
+      "event_fingerprint": "aa8cd9e7fef9bf255a380f892ca4608a7f8db80b36f3e132ec8aa4c9c3c49411"
     }
   ],
   "posted_ids": [
@@ -3213,24 +3229,10 @@
     "inu_market_2026_12_20_19_a_crypto-vet-usd",
     "inu_market_2026_12_21_19_a_crypto-aioz-usd",
     "inu_auto_6ea79bb77ebbb8",
-    "inu_auto_05eb723f624ec2"
+    "inu_auto_05eb723f624ec2",
+    "inu_market_2026_12_22_15_a_crypto-home-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-22-15-a",
-      "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-HOMEUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:HOME-USD",
-      "reserved_at": "2026-12-22T06:03:48.052767+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-22T06:33:48.052767+00:00",
-      "content_fingerprint": "89fb87010e27e6713335a906b74d78f5a2c2f907afb7ec2f6137404032b8c006",
-      "event_fingerprint": "aa8cd9e7fef9bf255a380f892ca4608a7f8db80b36f3e132ec8aa4c9c3c49411"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6302,6 +6304,22 @@
       "follow_value": "次はAPI利用量と高リスク分野の制限範囲を確認",
       "content_fingerprint": "086aaf7438c81166c1f0a51ab721bbc8f7fbc5794ccbfdf51971ef85b7ccff97",
       "event_fingerprint": "21ed50058a8e2a484c3284cb02c19fa688adf02084005e2e1353fc7c369f219a"
+    },
+    {
+      "slot": "2026-12-22-15-a",
+      "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
+      "tweet_id": "2135255023932293569",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:HOME-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-HOMEUSD",
+      "published_at": "2026-12-22T06:00:00+00:00",
+      "posted_at": "2026-12-22T06:04:03.754446+00:00",
+      "hook": "📈 $HOME、24時間で+113.71％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "89fb87010e27e6713335a906b74d78f5a2c2f907afb7ec2f6137404032b8c006",
+      "event_fingerprint": "aa8cd9e7fef9bf255a380f892ca4608a7f8db80b36f3e132ec8aa4c9c3c49411"
     }
   ],
   "scheduled_checks": [
@@ -13409,10 +13427,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_22_15_a_crypto-home-usd",
-      "caption_hash": "dcaaff0e541fdc8d817eddd0a84cfc230e8208efc281661508cf8aaccccc1f68"
+      "caption_hash": "dcaaff0e541fdc8d817eddd0a84cfc230e8208efc281661508cf8aaccccc1f68",
+      "tweet_id": "2135255023932293569"
     }
   }
 }
