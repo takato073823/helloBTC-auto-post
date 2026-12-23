@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T08:03:44.607758+00:00",
-  "slot": "2026-12-23-17-a",
+  "generated_at": "2026-12-23T20:03:41.470882+00:00",
+  "slot": "2026-12-24-05-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-22T08:03:44.607758+00:00",
-    "to": "2026-12-23T08:03:44.607758+00:00"
+    "from": "2026-12-22T20:03:41.470882+00:00",
+    "to": "2026-12-23T20:03:41.470882+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "📉$BTC ETF、22日に純流出\n\n米国スポット$BTC ETFは12月22日に合計8,560万ドル流出。\nIBITは集計対象外表示で、FBTCは400万ドル流出。\n\nETF需要の弱さが続き、戻り局面でも機関資金の確認が必要です。"
+      "🏦米PCE、前年比3.8％\n\n11月PCE物価指数は前年比3.8％、コアは3.4％。前月比は総合0.1％、コア0.2％でした。\n個人消費は前月比0.4％増え、インフレ鈍化と景気の底堅さが同居しています。\n\n利下げ期待を抑えやすく、$BTCには金利経由の重しになり得ます。"
     ],
-    "public_compact_post": "📉$BTC ETF、22日に純流出\n\n米国スポット$BTC ETFは12月22日に合計8,560万ドル流出。\nIBITは集計対象外表示で、FBTCは400万ドル流出。\n\nETF需要の弱さが続き、戻り局面でも機関資金の確認が必要です。"
+    "public_compact_post": "🏦米PCE、前年比3.8％\n\n11月PCE物価指数は前年比3.8％、コアは3.4％。前月比は総合0.1％、コア0.2％でした。\n個人消費は前月比0.4％増え、インフレ鈍化と景気の底堅さが同居しています。\n\n利下げ期待を抑えやすく、$BTCには金利経由の重しになり得ます。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,27 +24,22 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "institutional_flow",
-    "selected_hook": "📉$BTC ETF、22日に純流出",
+    "selected_topic": "macro_event",
+    "selected_hook": "🏦米PCE、前年比3.8％",
     "verified_facts": [
-      "米国スポット$BTC ETFは12月22日に合計8,560万ドル流出。",
-      "IBITは集計対象外表示で、FBTCは400万ドル流出。"
+      "11月PCE物価指数は前年比3.8％、コアは3.4％。前月比は総合0.1％、コア0.2％でした。",
+      "個人消費は前月比0.4％増え、インフレ鈍化と景気の底堅さが同居しています。"
     ],
-    "market_or_user_impact": "ETFから資金が抜け、$BTCの需給回復を阻む材料です。",
+    "market_or_user_impact": "インフレ高止まりで利下げ期待が後退するか確認できます。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は23日のETF純流入額を確認します。",
+    "next_watch": "次は米金利と1月FOMCの利下げ織り込みを確認します。",
     "primary_source": {
-      "name": "Farside Investors",
-      "url": "https://farside.co.uk/btc",
+      "name": "米国商務省BEA",
+      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
       "verified": true
     },
-    "corroborating_sources": [
-      {
-        "title": "",
-        "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust"
-      }
-    ],
-    "x_discovery_signal_count": 24,
+    "corroborating_sources": [],
+    "x_discovery_signal_count": 25,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -55,20 +50,20 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
+        "signal_count": 25,
         "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 2,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 2,
+          "used": 1,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 3,
+          "used": 1,
           "limit": 8
         }
       },
@@ -76,54 +71,48 @@
     },
     "candidate_shortlist": [
       {
-        "topic_type": "institutional_custody",
-        "hook": "⚠️Coinbase、量子対策を実装",
-        "published_at": "2026-12-22T00:00:00-08:00",
-        "source_url": "https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extoronists%29",
-        "why_now": "取引所ウォレットで具体的な量子耐性対策が始まったため。"
+        "topic_type": "macro_event",
+        "hook": "🏦米PCE、前年比3.8％",
+        "published_at": "2026-12-23T08:30:00-05:00",
+        "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+        "why_now": "12月23日に公表された最新インフレ指標で、金利見通しが変わり得るため。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉米$BTC ETF、36.6億ドル相当流出",
+        "published_at": "2026-12-22T16:00:00-05:00",
+        "source_url": "https://studio.glassnode.com/charts/institutions.UsSpotEtfFlowsAll?a=BTC&c=native&zoom=all",
+        "why_now": "直近公表分でETF全体の売越しが数値で確認できるため。"
       },
       {
         "topic_type": "regulatory_rule_change",
-        "hook": "🏛️CFTC、カリフォルニアを提訴",
+        "hook": "⚖️OCC、ステーブルコイン規則を再検討",
         "published_at": "2026-12-22T00:00:00-05:00",
-        "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
-        "why_now": "予測市場の提供継続に関わる新たな訴訟が公表されたため。"
+        "source_url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
+        "why_now": "12月22日の監督文書で、2027年施行前の運用要件見直しが示されたため。"
       },
       {
-        "topic_type": "macro_event",
-        "hook": "🏦日銀、12月会合議事要旨を公表",
-        "published_at": "2026-12-23T08:50:00+09:00",
-        "source_url": "https://www.boj.or.jp/en/about/calendar",
-        "why_now": "日本時間23日朝に日銀の会合関連資料が更新されたため。"
+        "topic_type": "institutional_custody",
+        "hook": "🛡️Coinbase、$BTC鍵の量子対策を前倒し",
+        "published_at": "2026-12-22T00:00:00-08:00",
+        "source_url": "https://www.coinbase.com/blog/how-coinbase-wallet-is-preparing-for-the-quantum-era",
+        "why_now": "Coinbaseが12月22日に利用者向けの具体的な鍵管理機能を開始したため。"
       },
       {
         "topic_type": "onchain",
-        "hook": "🔐Ethereum、量子耐性開発が進展",
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "source_url": "https://pq.ethereum.org/updates",
-        "why_now": "12月21日の公式開発更新で新仕様の進展が確認されたため。"
+        "hook": "🤖Anthropic、$BTC量子耐性案を公開",
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "source_url": "https://github.com/anthropics/crypto-notes/blob/main/notes/000011-bitcoin-upgrade/README.md",
+        "why_now": "Anthropicの公式公開リポジトリが直近24時間で更新され、量子耐性案が具体化したため。"
       },
       {
-        "topic_type": "market_microstructure",
-        "hook": "📊IBIT純資産、312.8億ドル",
-        "published_at": "2026-12-21T00:00:00+00:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
-        "why_now": "発行体ページで最新の純資産とNAVが更新されているため。"
-      },
-      {
-        "topic_type": "institutional_flow",
-        "hook": "📉$BTC ETF、22日に純流出",
-        "published_at": "2026-12-23T00:00:00+00:00",
-        "source_url": "https://farside.co.uk/btc",
-        "why_now": "12月22日の最新集計で純流出額が更新されたため。"
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken、法定通貨入出金で障害",
+        "published_at": "2026-12-23T11:39:00+00:00",
+        "source_url": "https://status.kraken.com",
+        "why_now": "12月23日に複数通貨の入出金障害が公式ステータスへ追加されたため。"
       }
     ],
-    "rejected_reasons": [
-      "トレンド優先探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "トレンド優先探索2: 同じ一次資料は投稿済みまたは予約済みです",
-      "トレンド優先探索3: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extoronists%29",
-      "トレンド優先探索4: 403 Client Error: Forbidden for url: https://www.cftc.gov/PressRoom/PressReleases/9339-26",
-      "トレンド優先探索5: この系統の鮮度上限を超えています"
-    ]
+    "rejected_reasons": []
   }
 }
