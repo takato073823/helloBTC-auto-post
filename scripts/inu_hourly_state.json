@@ -3249,22 +3249,7 @@
     "inu_market_2026_12_22_15_a_crypto-home-usd",
     "inu_auto_70a267f57006a0"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-23-17-a",
-      "post_id": "inu_auto_2a0359188e0884",
-      "source_url": "https://farside.co.uk/btc",
-      "topic_type": "institutional_flow",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-23T08:03:44.607758+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-23T08:33:44.607758+00:00",
-      "content_fingerprint": "2b4f1b7cf6f4df2bc64327217e5a7387436d70148d0309181dd34c07f0aa17c1",
-      "event_fingerprint": "62e1324cfb94340b92bbd928553e2ab29c4f0b42a13d0cd6019e5efff4a7ce99"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -8383,6 +8368,13 @@
       "slot": "2026-12-22-05-a",
       "post_id": "inu_auto_54178ba051f574",
       "failed_at": "2026-12-21T20:12:10.982372+00:00",
+      "stage": "publish",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
+    },
+    {
+      "slot": "2026-12-23-17-a",
+      "post_id": "inu_auto_2a0359188e0884",
+      "failed_at": "2026-12-23T08:05:11.871499+00:00",
       "stage": "publish",
       "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
     }
