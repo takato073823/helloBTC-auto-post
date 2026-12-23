@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T00:04:00.170019+00:00",
-  "slot": "2026-12-23-09-a",
+  "generated_at": "2026-12-23T08:03:44.607758+00:00",
+  "slot": "2026-12-23-17-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-22T00:04:00.170019+00:00",
-    "to": "2026-12-23T00:04:00.170019+00:00"
+    "from": "2026-12-22T08:03:44.607758+00:00",
+    "to": "2026-12-23T08:03:44.607758+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦 Payward、非上場企業2社の株式連動トークンを2027年1月に販売へ\n\nPaywardは2026年12月22日、VirgoとAbraをxPOで資金調達する最初の2社として発表した。\n\n非上場株の資金調達をオンチェーン化する動きが、私募市場の新しい流通経路を試します。"
+      "📉$BTC ETF、22日に純流出\n\n米国スポット$BTC ETFは12月22日に合計8,560万ドル流出。\nIBITは集計対象外表示で、FBTCは400万ドル流出。\n\nETF需要の弱さが続き、戻り局面でも機関資金の確認が必要です。"
     ],
-    "public_compact_post": "🏦 Payward、非上場企業2社の株式連動トークンを2027年1月に販売へ\n\nPaywardは2026年12月22日、VirgoとAbraをxPOで資金調達する最初の2社として発表した。\n\n非上場株の資金調達をオンチェーン化する動きが、私募市場の新しい流通経路を試します。"
+    "public_compact_post": "📉$BTC ETF、22日に純流出\n\n米国スポット$BTC ETFは12月22日に合計8,560万ドル流出。\nIBITは集計対象外表示で、FBTCは400万ドル流出。\n\nETF需要の弱さが続き、戻り局面でも機関資金の確認が必要です。"
   },
   "internal_research_summary": {
     "scope": [
@@ -25,20 +25,25 @@
       "X検索・トレンド・公開投稿"
     ],
     "selected_topic": "institutional_flow",
-    "selected_hook": "🏦 Payward、非上場企業2社の株式連動トークンを2027年1月に販売へ",
+    "selected_hook": "📉$BTC ETF、22日に純流出",
     "verified_facts": [
-      "Paywardは2026年12月22日、VirgoとAbraをxPOで資金調達する最初の2社として発表した。",
-      "Virgoの販売は2027年1月4日に開始予定で、トークンは基礎となるVirgo株式に1対1で裏付けられる。Paywardは初回3案件で合計10億ドル超の調達を目標としている。"
+      "米国スポット$BTC ETFは12月22日に合計8,560万ドル流出。",
+      "IBITは集計対象外表示で、FBTCは400万ドル流出。"
     ],
-    "market_or_user_impact": "IPO前の非上場株への経済的エクスポージャーを、どのような仕組みでトークン化するか理解できる。",
+    "market_or_user_impact": "ETFから資金が抜け、$BTCの需給回復を阻む材料です。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は、2027年1月4日のVirgo販売開始時の価格、申込需要、実際の配分を確認する。",
+    "next_watch": "次は23日のETF純流入額を確認します。",
     "primary_source": {
-      "name": "Payward",
-      "url": "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+      "name": "Farside Investors",
+      "url": "https://farside.co.uk/btc",
       "verified": true
     },
-    "corroborating_sources": [],
+    "corroborating_sources": [
+      {
+        "title": "",
+        "url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust"
+      }
+    ],
     "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
@@ -55,21 +60,70 @@
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 3,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "institutional_custody",
+        "hook": "⚠️Coinbase、量子対策を実装",
+        "published_at": "2026-12-22T00:00:00-08:00",
+        "source_url": "https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extoronists%29",
+        "why_now": "取引所ウォレットで具体的な量子耐性対策が始まったため。"
+      },
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "🏛️CFTC、カリフォルニアを提訴",
+        "published_at": "2026-12-22T00:00:00-05:00",
+        "source_url": "https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+        "why_now": "予測市場の提供継続に関わる新たな訴訟が公表されたため。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、12月会合議事要旨を公表",
+        "published_at": "2026-12-23T08:50:00+09:00",
+        "source_url": "https://www.boj.or.jp/en/about/calendar",
+        "why_now": "日本時間23日朝に日銀の会合関連資料が更新されたため。"
+      },
+      {
+        "topic_type": "onchain",
+        "hook": "🔐Ethereum、量子耐性開発が進展",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "source_url": "https://pq.ethereum.org/updates",
+        "why_now": "12月21日の公式開発更新で新仕様の進展が確認されたため。"
+      },
+      {
+        "topic_type": "market_microstructure",
+        "hook": "📊IBIT純資産、312.8億ドル",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
+        "why_now": "発行体ページで最新の純資産とNAVが更新されているため。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "📉$BTC ETF、22日に純流出",
+        "published_at": "2026-12-23T00:00:00+00:00",
+        "source_url": "https://farside.co.uk/btc",
+        "why_now": "12月22日の最新集計で純流出額が更新されたため。"
+      }
+    ],
+    "rejected_reasons": [
+      "トレンド優先探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "トレンド優先探索2: 同じ一次資料は投稿済みまたは予約済みです",
+      "トレンド優先探索3: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extoronists%29",
+      "トレンド優先探索4: 403 Client Error: Forbidden for url: https://www.cftc.gov/PressRoom/PressReleases/9339-26",
+      "トレンド優先探索5: この系統の鮮度上限を超えています"
+    ]
   }
 }
