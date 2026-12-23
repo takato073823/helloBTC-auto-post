@@ -3046,6 +3046,22 @@
       "follow_value": "次は、2027年1月4日のVirgo販売開始時の価格、申込需要、実際の配分を確認する。",
       "content_fingerprint": "13beaa29657d2e79f48513ebda25bea954efdffa66b5fb835cd0993b9a9ccc11",
       "event_fingerprint": "b94e96f9a9a04917c98d3ace1f80051a6c5a0d221956a502cb7bd6a2fee5d000"
+    },
+    {
+      "slot": "2026-12-24-05-a",
+      "post_id": "inu_auto_aa569e5fac576c",
+      "tweet_id": "2135829069962891767",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published_at": "2026-12-23T08:30:00-05:00",
+      "posted_at": "2026-12-23T20:05:07.003908+00:00",
+      "hook": "🏦米PCE、前年比3.8％",
+      "follow_value": "次は米金利と1月FOMCの利下げ織り込みを確認します。",
+      "content_fingerprint": "064d1185c01d84de01d60240af7da309132a160379d5fd98a868ad0cbe89b3b6",
+      "event_fingerprint": "ac6d0a042075ef229f0da9865cb4f1399e52f4d68306690483f202e1d882386e"
     }
   ],
   "posted_ids": [
@@ -3247,24 +3263,10 @@
     "inu_auto_6ea79bb77ebbb8",
     "inu_auto_05eb723f624ec2",
     "inu_market_2026_12_22_15_a_crypto-home-usd",
-    "inu_auto_70a267f57006a0"
+    "inu_auto_70a267f57006a0",
+    "inu_auto_aa569e5fac576c"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-24-05-a",
-      "post_id": "inu_auto_aa569e5fac576c",
-      "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-23T20:03:41.470882+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-23T20:33:41.470882+00:00",
-      "content_fingerprint": "064d1185c01d84de01d60240af7da309132a160379d5fd98a868ad0cbe89b3b6",
-      "event_fingerprint": "ac6d0a042075ef229f0da9865cb4f1399e52f4d68306690483f202e1d882386e"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6368,6 +6370,22 @@
       "follow_value": "次は、2027年1月4日のVirgo販売開始時の価格、申込需要、実際の配分を確認する。",
       "content_fingerprint": "13beaa29657d2e79f48513ebda25bea954efdffa66b5fb835cd0993b9a9ccc11",
       "event_fingerprint": "b94e96f9a9a04917c98d3ace1f80051a6c5a0d221956a502cb7bd6a2fee5d000"
+    },
+    {
+      "slot": "2026-12-24-05-a",
+      "post_id": "inu_auto_aa569e5fac576c",
+      "tweet_id": "2135829069962891767",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "published_at": "2026-12-23T08:30:00-05:00",
+      "posted_at": "2026-12-23T20:05:07.003908+00:00",
+      "hook": "🏦米PCE、前年比3.8％",
+      "follow_value": "次は米金利と1月FOMCの利下げ織り込みを確認します。",
+      "content_fingerprint": "064d1185c01d84de01d60240af7da309132a160379d5fd98a868ad0cbe89b3b6",
+      "event_fingerprint": "ac6d0a042075ef229f0da9865cb4f1399e52f4d68306690483f202e1d882386e"
     }
   ],
   "scheduled_checks": [
@@ -13651,10 +13669,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_auto_aa569e5fac576c",
-      "caption_hash": "2e87ad9b4e33663fa30c54279cb1132e96ce4b0d5bb1440fdd13e96daa948439"
+      "caption_hash": "2e87ad9b4e33663fa30c54279cb1132e96ce4b0d5bb1440fdd13e96daa948439",
+      "tweet_id": "2135829069962891767"
     }
   }
 }
