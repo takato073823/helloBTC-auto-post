@@ -7150,14 +7150,20 @@
       "checked_at": "2026-12-22T12:03:35.661141+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-12-24-15-a",
+      "checked_at": "2026-12-24T06:03:45.254680+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-24T04:03:51.006841+00:00",
-      "count": 86580,
-      "fastest_fee": 3
+      "checked_at": "2026-12-24T06:03:45.254680+00:00",
+      "count": 80843,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -13838,6 +13844,33 @@
       "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
       "caption_hash": "086770804e7694c8f255953a23380578f1b4d09d0d35f50255e602feb39f2c5a",
       "tweet_id": "2135950336401539518"
+    },
+    "2026-12-24-15-a": {
+      "slot": "2026-12-24-15-a",
+      "researched_at": "2026-12-24T06:03:45.254680+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
     }
   }
 }

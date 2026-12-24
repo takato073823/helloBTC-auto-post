@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44248488704",
-      "started_at": "2026-11-18T06:05:24.448621+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-18-15-a",
-      "post_id": "inu_auto_39147eaad10136",
-      "topic_type": "earnings",
-      "content_fingerprint": "acf991df2bbbb24f680efd4bb28ef21506c7b60a166993c53aa20de03dc03c29",
-      "event_fingerprint": "3805bde4cea9f30bf23fd87c680e2cef9e51885abf334da9558be8cac8eb9b68",
-      "status": "published",
-      "completed_at": "2026-11-18T06:05:25.323124+00:00"
-    },
-    {
       "run_id": "44263684858",
       "started_at": "2026-11-18T08:03:38.999634+00:00",
       "completed_at": "2026-11-18T08:07:22.564563+00:00",
@@ -5315,6 +5299,22 @@
       "run_id": "51511094378",
       "started_at": "2026-12-24T04:41:16.886096+00:00",
       "completed_at": "2026-12-24T04:41:16.895656+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "51522993246",
+      "started_at": "2026-12-24T06:03:45.247015+00:00",
+      "completed_at": "2026-12-24T06:03:46.228747+00:00",
       "mode": "prepare",
       "departments": {
         "research": "completed",
