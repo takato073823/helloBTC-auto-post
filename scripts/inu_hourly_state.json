@@ -3078,6 +3078,22 @@
       "follow_value": "次はドル指数と実質金利の同日変化を確認する。",
       "content_fingerprint": "0527dcf8e6c96ce3227581edcb4f296a05bfb8754b0634bc9f4ffc48e8cb3e20",
       "event_fingerprint": "9d33ae3590da65242cb4a1da0d6a671e4dde8120f7c7b49dffbc69ecde5cda31"
+    },
+    {
+      "slot": "2026-12-24-13-a",
+      "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
+      "tweet_id": "2135950336401539518",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:TOSHI-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-TOSHIUSD",
+      "published_at": "2026-12-24T04:00:00+00:00",
+      "posted_at": "2026-12-24T04:06:59.212276+00:00",
+      "hook": "📈 $TOSHI、24時間で+16.44％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "681e7ed84ab819923a44d8a94d5b5a057bf4e88ad146772e27c0e2fba4738ebf",
+      "event_fingerprint": "3306279bcd343d0b0367455d7fa48a9c453ff2a059a98b2917a546eef62a94cc"
     }
   ],
   "posted_ids": [
@@ -3281,24 +3297,10 @@
     "inu_market_2026_12_22_15_a_crypto-home-usd",
     "inu_auto_70a267f57006a0",
     "inu_auto_aa569e5fac576c",
-    "inu_auto_2821e025e954a1"
+    "inu_auto_2821e025e954a1",
+    "inu_market_2026_12_24_13_a_crypto-toshi-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-24-13-a",
-      "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-TOSHIUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:TOSHI-USD",
-      "reserved_at": "2026-12-24T04:03:51.006841+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-24T04:33:51.006841+00:00",
-      "content_fingerprint": "681e7ed84ab819923a44d8a94d5b5a057bf4e88ad146772e27c0e2fba4738ebf",
-      "event_fingerprint": "3306279bcd343d0b0367455d7fa48a9c453ff2a059a98b2917a546eef62a94cc"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6434,6 +6436,22 @@
       "follow_value": "次はドル指数と実質金利の同日変化を確認する。",
       "content_fingerprint": "0527dcf8e6c96ce3227581edcb4f296a05bfb8754b0634bc9f4ffc48e8cb3e20",
       "event_fingerprint": "9d33ae3590da65242cb4a1da0d6a671e4dde8120f7c7b49dffbc69ecde5cda31"
+    },
+    {
+      "slot": "2026-12-24-13-a",
+      "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
+      "tweet_id": "2135950336401539518",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:TOSHI-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-TOSHIUSD",
+      "published_at": "2026-12-24T04:00:00+00:00",
+      "posted_at": "2026-12-24T04:06:59.212276+00:00",
+      "hook": "📈 $TOSHI、24時間で+16.44％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "681e7ed84ab819923a44d8a94d5b5a057bf4e88ad146772e27c0e2fba4738ebf",
+      "event_fingerprint": "3306279bcd343d0b0367455d7fa48a9c453ff2a059a98b2917a546eef62a94cc"
     }
   ],
   "scheduled_checks": [
@@ -13815,10 +13833,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
-      "caption_hash": "086770804e7694c8f255953a23380578f1b4d09d0d35f50255e602feb39f2c5a"
+      "caption_hash": "086770804e7694c8f255953a23380578f1b4d09d0d35f50255e602feb39f2c5a",
+      "tweet_id": "2135950336401539518"
     }
   }
 }

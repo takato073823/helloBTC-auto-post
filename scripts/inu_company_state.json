@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44236978715",
-      "started_at": "2026-11-18T04:25:35.713224+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-18-13-a",
-      "post_id": "inu_market_2026_11_18_13_a_crypto-icp-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "b1430610e88c903ee6d35a74381158eb889cdf1375d75fff98419810889f05c1",
-      "event_fingerprint": "d6ff8c57e0812ae9ff92197c25352af09ad8f0d07ae75106da5ab437d1ff7520",
-      "status": "published",
-      "completed_at": "2026-11-18T04:25:36.565412+00:00"
-    },
-    {
       "run_id": "44248488704",
       "started_at": "2026-11-18T06:03:41.552291+00:00",
       "completed_at": "2026-11-18T06:05:20.793830+00:00",
@@ -5331,6 +5315,22 @@
       "topic_type": "crypto_market",
       "content_fingerprint": "681e7ed84ab819923a44d8a94d5b5a057bf4e88ad146772e27c0e2fba4738ebf",
       "event_fingerprint": "3306279bcd343d0b0367455d7fa48a9c453ff2a059a98b2917a546eef62a94cc"
+    },
+    {
+      "run_id": "51505643806",
+      "started_at": "2026-12-24T04:06:58.337550+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-24-13-a",
+      "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "681e7ed84ab819923a44d8a94d5b5a057bf4e88ad146772e27c0e2fba4738ebf",
+      "event_fingerprint": "3306279bcd343d0b0367455d7fa48a9c453ff2a059a98b2917a546eef62a94cc",
+      "status": "published",
+      "completed_at": "2026-12-24T04:06:59.234887+00:00"
     }
   ]
 }
