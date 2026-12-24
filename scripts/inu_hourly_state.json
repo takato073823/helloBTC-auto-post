@@ -3062,6 +3062,22 @@
       "follow_value": "次は米金利と1月FOMCの利下げ織り込みを確認します。",
       "content_fingerprint": "064d1185c01d84de01d60240af7da309132a160379d5fd98a868ad0cbe89b3b6",
       "event_fingerprint": "ac6d0a042075ef229f0da9865cb4f1399e52f4d68306690483f202e1d882386e"
+    },
+    {
+      "slot": "2026-12-24-09-a",
+      "post_id": "inu_auto_2821e025e954a1",
+      "tweet_id": "2135889490225017146",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/releases/h15",
+      "published_at": "2026-12-23T16:15:00-05:00",
+      "posted_at": "2026-12-24T00:05:12.289063+00:00",
+      "hook": "🏦米金利、実効FF金利は4.14％",
+      "follow_value": "次はドル指数と実質金利の同日変化を確認する。",
+      "content_fingerprint": "0527dcf8e6c96ce3227581edcb4f296a05bfb8754b0634bc9f4ffc48e8cb3e20",
+      "event_fingerprint": "9d33ae3590da65242cb4a1da0d6a671e4dde8120f7c7b49dffbc69ecde5cda31"
     }
   ],
   "posted_ids": [
@@ -3264,24 +3280,10 @@
     "inu_auto_05eb723f624ec2",
     "inu_market_2026_12_22_15_a_crypto-home-usd",
     "inu_auto_70a267f57006a0",
-    "inu_auto_aa569e5fac576c"
+    "inu_auto_aa569e5fac576c",
+    "inu_auto_2821e025e954a1"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-24-09-a",
-      "post_id": "inu_auto_2821e025e954a1",
-      "source_url": "https://www.federalreserve.gov/releases/h15",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-24T00:03:42.871766+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-24T00:33:42.871766+00:00",
-      "content_fingerprint": "0527dcf8e6c96ce3227581edcb4f296a05bfb8754b0634bc9f4ffc48e8cb3e20",
-      "event_fingerprint": "9d33ae3590da65242cb4a1da0d6a671e4dde8120f7c7b49dffbc69ecde5cda31"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6401,6 +6403,22 @@
       "follow_value": "次は米金利と1月FOMCの利下げ織り込みを確認します。",
       "content_fingerprint": "064d1185c01d84de01d60240af7da309132a160379d5fd98a868ad0cbe89b3b6",
       "event_fingerprint": "ac6d0a042075ef229f0da9865cb4f1399e52f4d68306690483f202e1d882386e"
+    },
+    {
+      "slot": "2026-12-24-09-a",
+      "post_id": "inu_auto_2821e025e954a1",
+      "tweet_id": "2135889490225017146",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/releases/h15",
+      "published_at": "2026-12-23T16:15:00-05:00",
+      "posted_at": "2026-12-24T00:05:12.289063+00:00",
+      "hook": "🏦米金利、実効FF金利は4.14％",
+      "follow_value": "次はドル指数と実質金利の同日変化を確認する。",
+      "content_fingerprint": "0527dcf8e6c96ce3227581edcb4f296a05bfb8754b0634bc9f4ffc48e8cb3e20",
+      "event_fingerprint": "9d33ae3590da65242cb4a1da0d6a671e4dde8120f7c7b49dffbc69ecde5cda31"
     }
   ],
   "scheduled_checks": [
@@ -13727,10 +13745,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_2821e025e954a1",
-      "caption_hash": "6901c974f475d94e9ee25fdb7d524b98e51ea9ce12fdf8a354df2d125e686022"
+      "caption_hash": "6901c974f475d94e9ee25fdb7d524b98e51ea9ce12fdf8a354df2d125e686022",
+      "tweet_id": "2135889490225017146"
     }
   }
 }
