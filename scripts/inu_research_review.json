@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-23T20:03:41.470882+00:00",
-  "slot": "2026-12-24-05-a",
+  "generated_at": "2026-12-24T00:03:42.871766+00:00",
+  "slot": "2026-12-24-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-22T20:03:41.470882+00:00",
-    "to": "2026-12-23T20:03:41.470882+00:00"
+    "from": "2026-12-23T00:03:42.871766+00:00",
+    "to": "2026-12-24T00:03:42.871766+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦米PCE、前年比3.8％\n\n11月PCE物価指数は前年比3.8％、コアは3.4％。前月比は総合0.1％、コア0.2％でした。\n個人消費は前月比0.4％増え、インフレ鈍化と景気の底堅さが同居しています。\n\n利下げ期待を抑えやすく、$BTCには金利経由の重しになり得ます。"
+      "🏦米金利、実効FF金利は4.14％\n\n米連邦準備制度の12月23日公表データで、実効フェデラルファンド金利は4.14％だった。\n同日の30年国債利回りは3.25％と記録されている。\n\n高金利環境が続くなか、$BTCの反応は実質金利とドルの動きに左右されやすい。"
     ],
-    "public_compact_post": "🏦米PCE、前年比3.8％\n\n11月PCE物価指数は前年比3.8％、コアは3.4％。前月比は総合0.1％、コア0.2％でした。\n個人消費は前月比0.4％増え、インフレ鈍化と景気の底堅さが同居しています。\n\n利下げ期待を抑えやすく、$BTCには金利経由の重しになり得ます。"
+    "public_compact_post": "🏦米金利、実効FF金利は4.14％\n\n米連邦準備制度の12月23日公表データで、実効フェデラルファンド金利は4.14％だった。\n同日の30年国債利回りは3.25％と記録されている。\n\n高金利環境が続くなか、$BTCの反応は実質金利とドルの動きに左右されやすい。"
   },
   "internal_research_summary": {
     "scope": [
@@ -25,94 +25,104 @@
       "X検索・トレンド・公開投稿"
     ],
     "selected_topic": "macro_event",
-    "selected_hook": "🏦米PCE、前年比3.8％",
+    "selected_hook": "🏦米金利、実効FF金利は4.14％",
     "verified_facts": [
-      "11月PCE物価指数は前年比3.8％、コアは3.4％。前月比は総合0.1％、コア0.2％でした。",
-      "個人消費は前月比0.4％増え、インフレ鈍化と景気の底堅さが同居しています。"
+      "米連邦準備制度の12月23日公表データで、実効フェデラルファンド金利は4.14％だった。",
+      "同日の30年国債利回りは3.25％と記録されている。"
     ],
-    "market_or_user_impact": "インフレ高止まりで利下げ期待が後退するか確認できます。",
+    "market_or_user_impact": "$BTCを左右する資金調達コストを最新値で確認できる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は米金利と1月FOMCの利下げ織り込みを確認します。",
+    "next_watch": "次はドル指数と実質金利の同日変化を確認する。",
     "primary_source": {
-      "name": "米国商務省BEA",
-      "url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "name": "Federal Reserve Board",
+      "url": "https://www.federalreserve.gov/releases/h15",
       "verified": true
     },
     "corroborating_sources": [],
     "x_discovery_signal_count": 25,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 1,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 25,
+        "signal_count": 24,
         "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 2,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "中国国家发改委、仮想通貨マイニング活動認定範囲の意見募集開始",
+          "url": "https://x.com/jiao_newlife/status/2135872412097155235",
+          "published": "2026-12-23T22:57:20+00:00"
+        }
+      ]
     },
     "candidate_shortlist": [
       {
-        "topic_type": "macro_event",
-        "hook": "🏦米PCE、前年比3.8％",
-        "published_at": "2026-12-23T08:30:00-05:00",
-        "source_url": "https://bea.gov/news/2026/personal-income-and-outlays-november-2026",
-        "why_now": "12月23日に公表された最新インフレ指標で、金利見通しが変わり得るため。"
+        "topic_type": "regulatory_rule_change",
+        "hook": "⚠️中国、$BTC採掘の定義を拡大へ",
+        "published_at": "2026-12-22T00:00:00+08:00",
+        "source_url": "https://yyglxxbsgw.ndrc.gov.cn/htmls/article/article.html?articleId=2c97d16c-9ff00a63-01a2-a153fe06-003e",
+        "why_now": "$BTC採掘事業者の対象範囲を広げる定義案が公開された。"
       },
       {
         "topic_type": "etf_flow",
-        "hook": "📉米$BTC ETF、36.6億ドル相当流出",
-        "published_at": "2026-12-22T16:00:00-05:00",
-        "source_url": "https://studio.glassnode.com/charts/institutions.UsSpotEtfFlowsAll?a=BTC&c=native&zoom=all",
-        "why_now": "直近公表分でETF全体の売越しが数値で確認できるため。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "⚖️OCC、ステーブルコイン規則を再検討",
+        "hook": "🏦 IBIT純資産は322億ドル",
         "published_at": "2026-12-22T00:00:00-05:00",
-        "source_url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-67.html",
-        "why_now": "12月22日の監督文書で、2027年施行前の運用要件見直しが示されたため。"
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-fund",
+        "why_now": "主要現物ETFの最新残高と口数が更新された。"
       },
       {
-        "topic_type": "institutional_custody",
-        "hook": "🛡️Coinbase、$BTC鍵の量子対策を前倒し",
-        "published_at": "2026-12-22T00:00:00-08:00",
-        "source_url": "https://www.coinbase.com/blog/how-coinbase-wallet-is-preparing-for-the-quantum-era",
-        "why_now": "Coinbaseが12月22日に利用者向けの具体的な鍵管理機能を開始したため。"
+        "topic_type": "institutional_flow",
+        "hook": "🏦 Strategy、1,500 $BTCを追加取得",
+        "published_at": "2026-12-21T00:00:00-05:00",
+        "source_url": "https://www.strategy.com/press/strategy-acquires-1500-btc-and-repurchases-328-million-of-strc_12-21-2026",
+        "why_now": "企業による大口取得と資本政策が同一発表で確認できる。"
       },
       {
-        "topic_type": "onchain",
-        "hook": "🤖Anthropic、$BTC量子耐性案を公開",
-        "published_at": "2026-12-22T00:00:00+00:00",
-        "source_url": "https://github.com/anthropics/crypto-notes/blob/main/notes/000011-bitcoin-upgrade/README.md",
-        "why_now": "Anthropicの公式公開リポジトリが直近24時間で更新され、量子耐性案が具体化したため。"
+        "topic_type": "prediction_market_shift",
+        "hook": "📊 Polymarket、12月24日の$BTC予想",
+        "published_at": "2026-12-23T00:00:00-05:00",
+        "source_url": "https://polymarket.com/event/bitcoin-price-on-december-24-2026",
+        "why_now": "12月24日の価格帯別確率が更新され、短期の市場コンセンサスを示している。"
       },
       {
         "topic_type": "developing_story",
-        "hook": "⚠️Kraken、法定通貨入出金で障害",
+        "hook": "⚠️Kraken、法定通貨入出金に障害",
         "published_at": "2026-12-23T11:39:00+00:00",
-        "source_url": "https://status.kraken.com",
-        "why_now": "12月23日に複数通貨の入出金障害が公式ステータスへ追加されたため。"
+        "source_url": "https://status.kraken.com/history",
+        "why_now": "複数国の法定通貨入出金に新たな障害が記録された。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦米金利、実効FF金利は4.14％",
+        "published_at": "2026-12-23T16:15:00-05:00",
+        "source_url": "https://www.federalreserve.gov/releases/h15",
+        "why_now": "12月23日の米金利データが公開され、暗号資産の流動性環境を更新した。"
       }
     ],
-    "rejected_reasons": []
+    "rejected_reasons": [
+      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索2: この系統の鮮度上限を超えています",
+      "一次探索3: この系統の鮮度上限を超えています"
+    ]
   }
 }
