@@ -3283,7 +3283,22 @@
     "inu_auto_aa569e5fac576c",
     "inu_auto_2821e025e954a1"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-24-13-a",
+      "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-TOSHIUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:TOSHI-USD",
+      "reserved_at": "2026-12-24T04:03:51.006841+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-24T04:33:51.006841+00:00",
+      "content_fingerprint": "681e7ed84ab819923a44d8a94d5b5a057bf4e88ad146772e27c0e2fba4738ebf",
+      "event_fingerprint": "3306279bcd343d0b0367455d7fa48a9c453ff2a059a98b2917a546eef62a94cc"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7122,9 +7137,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-24T00:03:42.871766+00:00",
-      "count": 88016,
-      "fastest_fee": 2
+      "checked_at": "2026-12-24T04:03:51.006841+00:00",
+      "count": 86580,
+      "fastest_fee": 3
     }
   },
   "delivery_failures": [
@@ -8449,9 +8464,9 @@
   "api_usage": {
     "jst_date": "2026-12-24",
     "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 2,
-      "grok_editorial": 2
+      "grok_x_search": 3,
+      "openai_web_search": 4,
+      "grok_editorial": 5
     },
     "claims": [
       {
@@ -8477,6 +8492,30 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-24T00:03:42.871766+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
       }
     ]
   },
@@ -13750,6 +13789,36 @@
       "post_id": "inu_auto_2821e025e954a1",
       "caption_hash": "6901c974f475d94e9ee25fdb7d524b98e51ea9ce12fdf8a354df2d125e686022",
       "tweet_id": "2135889490225017146"
+    },
+    "2026-12-24-13-a": {
+      "slot": "2026-12-24-13-a",
+      "researched_at": "2026-12-24T04:03:51.006841+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_24_13_a_crypto-toshi-usd",
+      "caption_hash": "086770804e7694c8f255953a23380578f1b4d09d0d35f50255e602feb39f2c5a"
     }
   }
 }
