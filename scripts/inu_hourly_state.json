@@ -3317,7 +3317,22 @@
     "inu_market_2026_12_24_13_a_crypto-toshi-usd",
     "inu_auto_6eaa6c43149d93"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-26-04-a",
+      "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-USELESSUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:USELESS-USD",
+      "reserved_at": "2026-12-25T19:32:25.844787+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-25T20:02:25.844787+00:00",
+      "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
+      "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7206,9 +7221,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-24T12:03:41.390401+00:00",
-      "count": 90188,
-      "fastest_fee": 4
+      "checked_at": "2026-12-25T19:32:25.844787+00:00",
+      "count": 75280,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -8531,102 +8546,9 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-24",
-    "counts": {
-      "grok_x_search": 5,
-      "openai_web_search": 7,
-      "grok_editorial": 10
-    },
-    "claims": [
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-23T20:03:41.470882+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-23T20:03:41.470882+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-23T20:03:41.470882+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-24T00:03:42.871766+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-24T00:03:42.871766+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T00:03:42.871766+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T04:03:51.006841+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-24T08:03:38.151222+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-24T08:03:38.151222+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-24T08:03:38.151222+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T08:03:38.151222+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T08:03:38.151222+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-24T12:03:41.390401+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-24T12:03:41.390401+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T12:03:41.390401+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T12:03:41.390401+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-24T12:03:41.390401+00:00"
-      }
-    ]
+    "jst_date": "2026-12-26",
+    "counts": {},
+    "claims": []
   },
   "success_case_audit": {
     "2026-11-18-17-a": {
@@ -14041,6 +13963,36 @@
       "post_id": "inu_auto_6eaa6c43149d93",
       "caption_hash": "d015cc983fb642080b4d28803e9d32fde16cfd530563a58e9f33933764fc1bee",
       "tweet_id": "2136070744412975177"
+    },
+    "2026-12-26-04-a": {
+      "slot": "2026-12-26-04-a",
+      "researched_at": "2026-12-25T19:32:25.844787+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
+      "caption_hash": "c37da8cf5aa06dec58bf4c9df3c75885932c5108527c68af8796b44e7a9fc474"
     }
   }
 }

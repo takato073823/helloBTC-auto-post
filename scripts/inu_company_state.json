@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44330333479",
-      "started_at": "2026-11-18T14:59:47.252951+00:00",
-      "completed_at": "2026-11-18T15:00:10.910686+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "not_started",
-        "quality": "not_started",
-        "distribution": "not_started",
-        "reliability": "observed"
-      },
-      "status": "no_publishable_candidate"
-    },
-    {
       "run_id": "44365407442",
       "started_at": "2026-11-18T18:03:45.329564+00:00",
       "completed_at": "2026-11-18T18:04:20.908419+00:00",
@@ -5331,6 +5315,27 @@
       "event_fingerprint": "c9501a6159a900e18e4f3d8f5b583d036d75fd0c38c18e144dbb4d446b1d11f1",
       "status": "published",
       "completed_at": "2026-12-24T12:05:26.700568+00:00"
+    },
+    {
+      "run_id": "51836935410",
+      "started_at": "2026-12-25T19:32:25.839378+00:00",
+      "completed_at": "2026-12-25T19:32:43.500463+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-26-04-a",
+      "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
+      "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
     }
   ]
 }
