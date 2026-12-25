@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T20:03:43.037841+00:00",
-  "slot": "2026-12-26-05-a",
+  "generated_at": "2026-12-25T22:03:49.693727+00:00",
+  "slot": "2026-12-26-07-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-24T20:03:43.037841+00:00",
-    "to": "2026-12-25T20:03:43.037841+00:00"
+    "from": "2026-12-24T22:03:49.693727+00:00",
+    "to": "2026-12-25T22:03:49.693727+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -64,62 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "institutional_custody",
-        "hook": "🏦SEC、暗号資産カストディの道筋",
-        "published_at": "2026-12-08T14:00:00-05:00",
-        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-        "why_now": "過去24時間の新規発表ではないが、暗号資産カストディ制度の具体的な変更案として市場インフラへの影響が継続。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "📈IBIT、$BTC保有は70万枚超",
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-",
-        "why_now": "12月24日更新の公式保有データが確認でき、年末の現物ETF需給を測る最新の基準になる。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Binance、$BTC入出金を一時停止",
-        "published_at": "2026-12-24T01:00:00+00:00",
-        "source_url": "https://www.binance.com/en/support/announcement/detail/41356c29028545c2ae9d14d1a806e608",
-        "why_now": "公式発表が過去24時間以内で、BTC送金停止という利用者に直接影響する運用変更。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "⛓️Bitcoin、未確認取引は7.7万件",
-        "published_at": "2026-12-26T05:03:43+09:00",
-        "source_url": "https://mempool.space/btc",
-        "why_now": "現在の公式オンチェーン画面で未確認件数・メモリ使用量・手数料を同時に確認できる。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦日銀、次の意見概要は12月28日",
-        "published_at": "2026-12-25T00:00:00+09:00",
-        "source_url": "https://www.boj.or.jp/en/about/calendar",
-        "why_now": "12月25日に更新された公式日程で、次の市場材料と公表時刻が具体化。"
-      },
-      {
-        "topic_type": "adoption_kpi",
-        "hook": "💵USDC流通量、678億ドル",
-        "published_at": "2026-12-23T19:00:00+00:00",
-        "source_url": "https://www.circle.com/usdc",
-        "why_now": "公式ページが12月21日時点の流通量を更新しており、年末の市場流動性を測る一次データになる。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索2: 根拠原文が一次資料ページ内に確認できません",
-      "一次探索3: 同じ一次資料は投稿済みまたは予約済みです",
-      "一次探索4: この系統の鮮度上限を超えています",
-      "一次探索5: 根拠原文が一次資料ページ内に確認できません",
-      "一次探索6: この系統の鮮度上限を超えています",
-      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
-      "再探索2: 根拠原文が一次資料ページ内に確認できません",
-      "再探索3: 根拠原文が一次資料ページ内に確認できません",
-      "再探索4: 根拠原文が一次資料ページ内に確認できません",
-      "再探索5: Tether透明性ページは数値の動的表示を検索結果で確認できず、今回のHTMLページ内に新しい具体的数値の根拠原文を確定できない。"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
