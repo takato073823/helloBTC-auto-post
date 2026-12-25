@@ -3110,6 +3110,22 @@
       "follow_value": "次は12月24日分の純資産と保有枚数を確認します。",
       "content_fingerprint": "d17fd7af9ed36ff5213004cc890952047f582113b3cad10c1144fee45dfb82ac",
       "event_fingerprint": "c9501a6159a900e18e4f3d8f5b583d036d75fd0c38c18e144dbb4d446b1d11f1"
+    },
+    {
+      "slot": "2026-12-26-04-a",
+      "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
+      "tweet_id": "2136545711638381030",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:USELESS-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-USELESSUSD",
+      "published_at": "2026-12-25T19:00:00+00:00",
+      "posted_at": "2026-12-25T19:32:47.719104+00:00",
+      "hook": "📈 $USELESS、24時間で+8.87％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
+      "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
     }
   ],
   "posted_ids": [
@@ -3315,24 +3331,10 @@
     "inu_auto_aa569e5fac576c",
     "inu_auto_2821e025e954a1",
     "inu_market_2026_12_24_13_a_crypto-toshi-usd",
-    "inu_auto_6eaa6c43149d93"
+    "inu_auto_6eaa6c43149d93",
+    "inu_market_2026_12_26_04_a_crypto-useless-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-26-04-a",
-      "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-USELESSUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:USELESS-USD",
-      "reserved_at": "2026-12-25T19:32:25.844787+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-25T20:02:25.844787+00:00",
-      "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
-      "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6500,6 +6502,22 @@
       "follow_value": "次は12月24日分の純資産と保有枚数を確認します。",
       "content_fingerprint": "d17fd7af9ed36ff5213004cc890952047f582113b3cad10c1144fee45dfb82ac",
       "event_fingerprint": "c9501a6159a900e18e4f3d8f5b583d036d75fd0c38c18e144dbb4d446b1d11f1"
+    },
+    {
+      "slot": "2026-12-26-04-a",
+      "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
+      "tweet_id": "2136545711638381030",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:USELESS-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-USELESSUSD",
+      "published_at": "2026-12-25T19:00:00+00:00",
+      "posted_at": "2026-12-25T19:32:47.719104+00:00",
+      "hook": "📈 $USELESS、24時間で+8.87％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
+      "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
     }
   ],
   "scheduled_checks": [
@@ -13989,10 +14007,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_26_04_a_crypto-useless-usd",
-      "caption_hash": "c37da8cf5aa06dec58bf4c9df3c75885932c5108527c68af8796b44e7a9fc474"
+      "caption_hash": "c37da8cf5aa06dec58bf4c9df3c75885932c5108527c68af8796b44e7a9fc474",
+      "tweet_id": "2136545711638381030"
     }
   }
 }
