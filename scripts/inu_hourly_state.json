@@ -3126,6 +3126,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
       "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
+    },
+    {
+      "slot": "2026-12-26-13-a",
+      "post_id": "inu_auto_aecfc9dce12f38",
+      "tweet_id": "2136674663652843954",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "posted_at": "2026-12-26T04:05:12.195061+00:00",
+      "hook": "🏦FRB、12月25日の統計を28日に延期",
+      "follow_value": "次は12月28日のH.15金利とH.6マネー統計を確認します。",
+      "content_fingerprint": "71496eb78faf41b5d190e52c206b0670e98be3fd202b052ea83db492a6fbeaf9",
+      "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db"
     }
   ],
   "posted_ids": [
@@ -3332,24 +3348,10 @@
     "inu_auto_2821e025e954a1",
     "inu_market_2026_12_24_13_a_crypto-toshi-usd",
     "inu_auto_6eaa6c43149d93",
-    "inu_market_2026_12_26_04_a_crypto-useless-usd"
+    "inu_market_2026_12_26_04_a_crypto-useless-usd",
+    "inu_auto_aecfc9dce12f38"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-26-13-a",
-      "post_id": "inu_auto_aecfc9dce12f38",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-26T04:03:52.723014+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-26T04:33:52.723014+00:00",
-      "content_fingerprint": "71496eb78faf41b5d190e52c206b0670e98be3fd202b052ea83db492a6fbeaf9",
-      "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6533,6 +6535,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "551269e0d2f1cea2cb52198b9a310c23ca50f36259ad8ea44a7d46686c1f0cb9",
       "event_fingerprint": "a1bcae56c898d42c9e668fc7f7b11b7738ee2550bf93b3e4da1bf0b386dd74bd"
+    },
+    {
+      "slot": "2026-12-26-13-a",
+      "post_id": "inu_auto_aecfc9dce12f38",
+      "tweet_id": "2136674663652843954",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "posted_at": "2026-12-26T04:05:12.195061+00:00",
+      "hook": "🏦FRB、12月25日の統計を28日に延期",
+      "follow_value": "次は12月28日のH.15金利とH.6マネー統計を確認します。",
+      "content_fingerprint": "71496eb78faf41b5d190e52c206b0670e98be3fd202b052ea83db492a6fbeaf9",
+      "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db"
     }
   ],
   "scheduled_checks": [
@@ -14273,10 +14291,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_aecfc9dce12f38",
-      "caption_hash": "6e372845cb276f0095b0dc4e613eec719ddbb207abd0c94ddf8b2999da99f280"
+      "caption_hash": "6e372845cb276f0095b0dc4e613eec719ddbb207abd0c94ddf8b2999da99f280",
+      "tweet_id": "2136674663652843954"
     }
   }
 }
