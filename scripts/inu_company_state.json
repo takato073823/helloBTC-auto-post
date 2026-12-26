@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44484362788",
-      "started_at": "2026-11-19T08:05:30.572334+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-19-17-a",
-      "post_id": "inu_market_2026_11_19_17_a_crypto-irys-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "5c85aabd774d5b658e64a457e5acb43507a0beff9eac1837c5f193c244949fda",
-      "event_fingerprint": "c1859360f32762e660fee543dc8cbaf9fccc2bab6ae9407db1ed279e9949f630",
-      "status": "published",
-      "completed_at": "2026-11-19T08:05:31.609715+00:00"
-    },
-    {
       "run_id": "44502008515",
       "started_at": "2026-11-19T10:03:50.194516+00:00",
       "completed_at": "2026-11-19T10:03:51.431823+00:00",
@@ -5319,6 +5303,22 @@
       "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db",
       "status": "published",
       "completed_at": "2026-12-26T04:05:12.217000+00:00"
+    },
+    {
+      "run_id": "51896013286",
+      "started_at": "2026-12-26T04:21:52.931317+00:00",
+      "completed_at": "2026-12-26T04:21:52.943863+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
     }
   ]
 }
