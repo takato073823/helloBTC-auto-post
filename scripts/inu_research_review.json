@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T23:40:46.278875+00:00",
-  "slot": "2026-12-26-08-a",
+  "generated_at": "2026-12-26T00:03:56.224803+00:00",
+  "slot": "2026-12-26-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-24T23:40:46.278875+00:00",
-    "to": "2026-12-25T23:40:46.278875+00:00"
+    "from": "2026-12-25T00:03:56.224803+00:00",
+    "to": "2026-12-26T00:03:56.224803+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +45,80 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 0,
+          "used": 1,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 4,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "prediction_market_shift",
+        "hook": "📉予測市場、$BTCは5万ドル割れ優勢",
+        "published_at": "2026-12-26T09:03:56+09:00",
+        "source_url": "https://polymarket.com/bitcoin",
+        "why_now": "12月26日の価格レンジ予測がリアルタイムで更新され、下側レンジが優勢。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📈IBIT、BTC保有は70万枚超",
+        "published_at": "2026-12-24T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/ch/professionelle-anleger/de/produkte/333011/ishares-bitcoin-trust-etf-ibit",
+        "why_now": "12月24日更新の公式保有データで、IBITのBTC残高と純資産が確認できる。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦Strategy、1,500BTCを追加取得",
+        "published_at": "2026-12-21T00:00:00+00:00",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526504333/mstr-20261221.htm",
+        "why_now": "直近開示で企業保有が85.5万BTCに達し、機関投資家フローを具体化。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦日銀、25日に国債買入予定を更新",
+        "published_at": "2026-12-25T00:00:00+09:00",
+        "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026",
+        "why_now": "12月25日に次四半期の国債買入スケジュールが更新された。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken、XCN入金を一時停止",
+        "published_at": "2026-12-25T05:06:00+00:00",
+        "source_url": "https://status.kraken.com/history",
+        "why_now": "過去24時間以内に特定銘柄の入金停止が発生し、利用者の送付リスクに直結。"
+      },
+      {
+        "topic_type": "onchain",
+        "hook": "🛡️Starknet、$BTC採掘力との統合を提案",
+        "published_at": "2026-12-22T00:00:00+00:00",
+        "source_url": "https://l1.starknet.io/L1/blog/starknet-l1-consensus-and-finality",
+        "why_now": "Bitcoinマイナーを新L1の安全性に使う設計が公式に具体化された。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: 継続フォローする具体的な価値が不足しています",
+      "一次探索2: 独立した裏付けURLがWeb検索の参照元一覧にありません",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 独立した裏付けURLがWeb検索の参照元一覧にありません",
+      "一次探索5: この系統の鮮度上限を超えています",
+      "一次探索6: 独立した裏付けURLがWeb検索の参照元一覧にありません",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: 根拠原文が一次資料ページ内に確認できません",
+      "再探索3: 24時間以内の新規発表時刻を一次HTMLで確認できる候補が3件を超えて見つからず、古い資料を追加して鮮度条件を満たすことはできない。",
+      "再探索4: この系統の鮮度上限を超えています"
+    ]
   }
 }
