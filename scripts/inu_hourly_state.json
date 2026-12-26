@@ -3334,7 +3334,22 @@
     "inu_auto_6eaa6c43149d93",
     "inu_market_2026_12_26_04_a_crypto-useless-usd"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-26-13-a",
+      "post_id": "inu_auto_aecfc9dce12f38",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-December.htm",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-26T04:03:52.723014+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-26T04:33:52.723014+00:00",
+      "content_fingerprint": "71496eb78faf41b5d190e52c206b0670e98be3fd202b052ea83db492a6fbeaf9",
+      "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7266,12 +7281,49 @@
       "result": "no_verified_candidate"
     }
   ],
-  "research_queue": [],
+  "research_queue": [
+    {
+      "candidate": {
+        "has_candidate": true,
+        "skip_reason": "",
+        "topic_type": "onchain",
+        "hook": "⚙️Solana、12月に手数料を最大55%削減へ",
+        "facts": [
+          "Solana 2.0はCPIの計算量を15〜55%削減予定。",
+          "家賃は696 lamports/byteまで90%低下する計画です。"
+        ],
+        "opinion": "実装されれば、複雑なアプリのコスト低下と利用拡大を後押しします。",
+        "source_name": "Solana Foundation",
+        "source_url": "https://solana.com/Upgrades",
+        "published_at": "2026-12-26T00:00:00+00:00",
+        "evidence_anchor": "15–55% fewer compute units",
+        "evidence_as_primary": true,
+        "visual_route": "official_data_crop",
+        "tags": [
+          "Solana",
+          "protocol"
+        ],
+        "why_now": "公式アップグレード表が本日時点で12月予定の実装状況を更新しています。",
+        "reader_interest": "利用料と開発コストが変わるため、SOL系アプリの採算を見直せます。",
+        "follow_value": "次はCPI削減と家賃低下のメインネット有効化を確認します。",
+        "is_primary_source": true,
+        "corroborating_source_urls": [],
+        "focus_signal_url": ""
+      },
+      "sources": [
+        {
+          "url": "https://solana.com/Upgrades",
+          "title": ""
+        }
+      ],
+      "queued_at": "2026-12-26T04:03:52.723014+00:00"
+    }
+  ],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-26T00:03:56.224803+00:00",
-      "count": 72945,
-      "fastest_fee": 2
+      "checked_at": "2026-12-26T04:03:52.723014+00:00",
+      "count": 95150,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -8596,9 +8648,9 @@
   "api_usage": {
     "jst_date": "2026-12-26",
     "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 4,
-      "grok_editorial": 1
+      "grok_x_search": 3,
+      "openai_web_search": 5,
+      "grok_editorial": 2
     },
     "claims": [
       {
@@ -8628,6 +8680,18 @@
       {
         "action": "openai_web_search",
         "claimed_at": "2026-12-26T00:03:56.224803+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-26T04:03:52.723014+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-26T04:03:52.723014+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-26T04:03:52.723014+00:00"
       }
     ]
   },
@@ -14183,6 +14247,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-26-13-a": {
+      "slot": "2026-12-26-13-a",
+      "researched_at": "2026-12-26T04:03:52.723014+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
+      "post_id": "inu_auto_aecfc9dce12f38",
+      "caption_hash": "6e372845cb276f0095b0dc4e613eec719ddbb207abd0c94ddf8b2999da99f280"
     }
   }
 }
