@@ -3351,7 +3351,22 @@
     "inu_market_2026_12_26_04_a_crypto-useless-usd",
     "inu_auto_aecfc9dce12f38"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-27-13-a",
+      "post_id": "inu_auto_3e3b41917e2f4a",
+      "source_url": "https://www.circle.com/usdc",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-27T04:00:03.640447+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-27T04:30:03.640447+00:00",
+      "content_fingerprint": "06bdeca6b2ce34b02962981610c48c0511db6a329071bd7fd1e0438e4a377fd8",
+      "event_fingerprint": "3942b6c95eb7fb5a111c13f5403000e89d78baba0118c4600c4936141cd173fd"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7314,8 +7329,8 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-27T02:03:40.352636+00:00",
-      "count": 132425,
+      "checked_at": "2026-12-27T04:00:03.640447+00:00",
+      "count": 126831,
       "fastest_fee": 1
     }
   },
@@ -8641,12 +8656,34 @@
   "api_usage": {
     "jst_date": "2026-12-27",
     "counts": {
-      "grok_editorial": 1
+      "grok_editorial": 3,
+      "grok_x_search": 1,
+      "openai_web_search": 2
     },
     "claims": [
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-27T02:03:40.352636+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-27T04:00:03.640447+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-27T04:00:03.640447+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-27T04:00:03.640447+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-27T04:00:03.640447+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-27T04:00:03.640447+00:00"
       }
     ]
   },
@@ -14287,6 +14324,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2026-12-27-13-a": {
+      "slot": "2026-12-27-13-a",
+      "researched_at": "2026-12-27T04:00:03.640447+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_3e3b41917e2f4a",
+      "caption_hash": "6a9d3c2bb5c832efadfd19aa26742a6417238155bab5862f52753d591bd2a47b"
     }
   }
 }
