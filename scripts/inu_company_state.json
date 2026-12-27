@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "44539597379",
-      "started_at": "2026-11-19T14:03:39.105636+00:00",
-      "completed_at": "2026-11-19T14:03:59.608488+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-11-19-23-a",
-      "post_id": "inu_market_2026_11_19_23_a_crypto-sky-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "56897c5c00ee1bc09221188e8b0818cb7346b3ba657569c8751211f08e6cb44a",
-      "event_fingerprint": "fc49ae2a6e311df355706a39365f74d036df34a1a0f507b43f8dc0a63f048bf4"
-    },
-    {
-      "run_id": "44539597379",
       "started_at": "2026-11-19T14:04:03.328721+00:00",
       "mode": "publish",
       "departments": {
@@ -5319,6 +5298,23 @@
       "topic_type": "adoption_kpi",
       "content_fingerprint": "06bdeca6b2ce34b02962981610c48c0511db6a329071bd7fd1e0438e4a377fd8",
       "event_fingerprint": "3942b6c95eb7fb5a111c13f5403000e89d78baba0118c4600c4936141cd173fd"
+    },
+    {
+      "run_id": "52053814030",
+      "started_at": "2026-12-27T04:02:21.494125+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "failed_released"
+      },
+      "slot": "2026-12-27-13-a",
+      "post_id": "inu_auto_3e3b41917e2f4a",
+      "topic_type": "adoption_kpi",
+      "content_fingerprint": "06bdeca6b2ce34b02962981610c48c0511db6a329071bd7fd1e0438e4a377fd8",
+      "event_fingerprint": "3942b6c95eb7fb5a111c13f5403000e89d78baba0118c4600c4936141cd173fd",
+      "status": "retryable_delivery_failure",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません",
+      "completed_at": "2026-12-27T04:02:22.018645+00:00"
     }
   ]
 }
