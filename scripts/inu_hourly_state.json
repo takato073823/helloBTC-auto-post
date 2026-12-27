@@ -3158,6 +3158,22 @@
       "follow_value": "12月30日の延期総会で定足数を満たし、議案が決議されるかを追います。",
       "content_fingerprint": "d8d5db528b89ef9e57f2d325c5ae682630a9045e2e6bd29f60d7dd070bf81180",
       "event_fingerprint": "e6cfdbe1f317d1f45de93605f5eee7fb82254d183f584868d143e73a018a1117"
+    },
+    {
+      "slot": "2026-12-27-21-a",
+      "post_id": "inu_auto_d7ae4bc51a7ad6",
+      "tweet_id": "2137157868252004476",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "posted_at": "2026-12-27T12:05:17.148936+00:00",
+      "hook": "🏦FRB、統計公表を12月28日に延期",
+      "follow_value": "12月28日のH.15と銀行統計を確認する。",
+      "content_fingerprint": "9e51658aa020369a37f6be83c092d5bf7b6a8468d27858f2ebc78af0df36cb6c",
+      "event_fingerprint": "dac8c163409f098ebbf72847df84767720e8ac7e8a2542a868ddf31397f6037b"
     }
   ],
   "posted_ids": [
@@ -3366,24 +3382,10 @@
     "inu_auto_6eaa6c43149d93",
     "inu_market_2026_12_26_04_a_crypto-useless-usd",
     "inu_auto_aecfc9dce12f38",
-    "inu_auto_a5722b0f2902b0"
+    "inu_auto_a5722b0f2902b0",
+    "inu_auto_d7ae4bc51a7ad6"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-27-21-a",
-      "post_id": "inu_auto_d7ae4bc51a7ad6",
-      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-27T12:03:46.316206+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-27T12:33:46.316206+00:00",
-      "content_fingerprint": "9e51658aa020369a37f6be83c092d5bf7b6a8468d27858f2ebc78af0df36cb6c",
-      "event_fingerprint": "dac8c163409f098ebbf72847df84767720e8ac7e8a2542a868ddf31397f6037b"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6599,6 +6601,22 @@
       "follow_value": "12月30日の延期総会で定足数を満たし、議案が決議されるかを追います。",
       "content_fingerprint": "d8d5db528b89ef9e57f2d325c5ae682630a9045e2e6bd29f60d7dd070bf81180",
       "event_fingerprint": "e6cfdbe1f317d1f45de93605f5eee7fb82254d183f584868d143e73a018a1117"
+    },
+    {
+      "slot": "2026-12-27-21-a",
+      "post_id": "inu_auto_d7ae4bc51a7ad6",
+      "tweet_id": "2137157868252004476",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+      "published_at": "2026-12-27T00:00:00+00:00",
+      "posted_at": "2026-12-27T12:05:17.148936+00:00",
+      "hook": "🏦FRB、統計公表を12月28日に延期",
+      "follow_value": "12月28日のH.15と銀行統計を確認する。",
+      "content_fingerprint": "9e51658aa020369a37f6be83c092d5bf7b6a8468d27858f2ebc78af0df36cb6c",
+      "event_fingerprint": "dac8c163409f098ebbf72847df84767720e8ac7e8a2542a868ddf31397f6037b"
     }
   ],
   "scheduled_checks": [
@@ -14512,10 +14530,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "誰が何を発表・発言したかを特定できる候補を優先する",
       "post_id": "inu_auto_d7ae4bc51a7ad6",
-      "caption_hash": "e51fd7c51fb873952255afee56bb5b73f78d518684d1e9a94a112dbe0aa530db"
+      "caption_hash": "e51fd7c51fb873952255afee56bb5b73f78d518684d1e9a94a112dbe0aa530db",
+      "tweet_id": "2137157868252004476"
     }
   }
 }
