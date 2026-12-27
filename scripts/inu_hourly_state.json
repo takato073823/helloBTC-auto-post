@@ -3142,6 +3142,22 @@
       "follow_value": "次は12月28日のH.15金利とH.6マネー統計を確認します。",
       "content_fingerprint": "71496eb78faf41b5d190e52c206b0670e98be3fd202b052ea83db492a6fbeaf9",
       "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db"
+    },
+    {
+      "slot": "2026-12-27-17-a",
+      "post_id": "inu_auto_a5722b0f2902b0",
+      "tweet_id": "2137097499370311825",
+      "topic_type": "institutional_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://metaplanet.jp/en/events",
+      "published_at": "2026-12-27T16:03:41+09:00",
+      "posted_at": "2026-12-27T08:05:24.160852+00:00",
+      "hook": "📅Metaplanet、12月30日に臨時株主総会の延期開催へ",
+      "follow_value": "12月30日の延期総会で定足数を満たし、議案が決議されるかを追います。",
+      "content_fingerprint": "d8d5db528b89ef9e57f2d325c5ae682630a9045e2e6bd29f60d7dd070bf81180",
+      "event_fingerprint": "e6cfdbe1f317d1f45de93605f5eee7fb82254d183f584868d143e73a018a1117"
     }
   ],
   "posted_ids": [
@@ -3349,24 +3365,10 @@
     "inu_market_2026_12_24_13_a_crypto-toshi-usd",
     "inu_auto_6eaa6c43149d93",
     "inu_market_2026_12_26_04_a_crypto-useless-usd",
-    "inu_auto_aecfc9dce12f38"
+    "inu_auto_aecfc9dce12f38",
+    "inu_auto_a5722b0f2902b0"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-27-17-a",
-      "post_id": "inu_auto_a5722b0f2902b0",
-      "source_url": "https://metaplanet.jp/en/events",
-      "topic_type": "institutional_flow",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-27T08:03:41.267857+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-27T08:33:41.267857+00:00",
-      "content_fingerprint": "d8d5db528b89ef9e57f2d325c5ae682630a9045e2e6bd29f60d7dd070bf81180",
-      "event_fingerprint": "e6cfdbe1f317d1f45de93605f5eee7fb82254d183f584868d143e73a018a1117"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6566,6 +6568,22 @@
       "follow_value": "次は12月28日のH.15金利とH.6マネー統計を確認します。",
       "content_fingerprint": "71496eb78faf41b5d190e52c206b0670e98be3fd202b052ea83db492a6fbeaf9",
       "event_fingerprint": "cbf7f74a3ddc5372835f0577bd24f8e9a15bc04a5ce402ecaf46c4ed66f234db"
+    },
+    {
+      "slot": "2026-12-27-17-a",
+      "post_id": "inu_auto_a5722b0f2902b0",
+      "tweet_id": "2137097499370311825",
+      "topic_type": "institutional_flow",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://metaplanet.jp/en/events",
+      "published_at": "2026-12-27T16:03:41+09:00",
+      "posted_at": "2026-12-27T08:05:24.160852+00:00",
+      "hook": "📅Metaplanet、12月30日に臨時株主総会の延期開催へ",
+      "follow_value": "12月30日の延期総会で定足数を満たし、議案が決議されるかを追います。",
+      "content_fingerprint": "d8d5db528b89ef9e57f2d325c5ae682630a9045e2e6bd29f60d7dd070bf81180",
+      "event_fingerprint": "e6cfdbe1f317d1f45de93605f5eee7fb82254d183f584868d143e73a018a1117"
     }
   ],
   "scheduled_checks": [
@@ -14436,10 +14454,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_a5722b0f2902b0",
-      "caption_hash": "439f28ce9104bf8ac312e4b50434808927d40b2173c41cf2f33a794434c61e3a"
+      "caption_hash": "439f28ce9104bf8ac312e4b50434808927d40b2173c41cf2f33a794434c61e3a",
+      "tweet_id": "2137097499370311825"
     }
   }
 }
