@@ -7303,50 +7303,19 @@
       "checked_at": "2026-12-26T08:03:39.855625+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
-    }
-  ],
-  "research_queue": [
+    },
     {
-      "candidate": {
-        "has_candidate": true,
-        "skip_reason": "",
-        "topic_type": "onchain",
-        "hook": "⚙️Solana、12月に手数料を最大55%削減へ",
-        "facts": [
-          "Solana 2.0はCPIの計算量を15〜55%削減予定。",
-          "家賃は696 lamports/byteまで90%低下する計画です。"
-        ],
-        "opinion": "実装されれば、複雑なアプリのコスト低下と利用拡大を後押しします。",
-        "source_name": "Solana Foundation",
-        "source_url": "https://solana.com/Upgrades",
-        "published_at": "2026-12-26T00:00:00+00:00",
-        "evidence_anchor": "15–55% fewer compute units",
-        "evidence_as_primary": true,
-        "visual_route": "official_data_crop",
-        "tags": [
-          "Solana",
-          "protocol"
-        ],
-        "why_now": "公式アップグレード表が本日時点で12月予定の実装状況を更新しています。",
-        "reader_interest": "利用料と開発コストが変わるため、SOL系アプリの採算を見直せます。",
-        "follow_value": "次はCPI削減と家賃低下のメインネット有効化を確認します。",
-        "is_primary_source": true,
-        "corroborating_source_urls": [],
-        "focus_signal_url": ""
-      },
-      "sources": [
-        {
-          "url": "https://solana.com/Upgrades",
-          "title": ""
-        }
-      ],
-      "queued_at": "2026-12-26T04:03:52.723014+00:00"
+      "slot": "2026-12-27-11-a",
+      "checked_at": "2026-12-27T02:03:40.352636+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
+  "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-26T08:03:39.855625+00:00",
-      "count": 130889,
+      "checked_at": "2026-12-27T02:03:40.352636+00:00",
+      "count": 132425,
       "fastest_fee": 1
     }
   },
@@ -8670,68 +8639,14 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2026-12-26",
+    "jst_date": "2026-12-27",
     "counts": {
-      "grok_x_search": 4,
-      "openai_web_search": 7,
-      "grok_editorial": 3
+      "grok_editorial": 1
     },
     "claims": [
       {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-25T20:03:43.037841+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-25T20:03:43.037841+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-25T20:03:43.037841+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-26T00:03:56.224803+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-26T00:03:56.224803+00:00"
-      },
-      {
         "action": "grok_editorial",
-        "claimed_at": "2026-12-26T00:03:56.224803+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-26T00:03:56.224803+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-26T04:03:52.723014+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-26T04:03:52.723014+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-26T04:03:52.723014+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2026-12-26T08:03:39.855625+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-26T08:03:39.855625+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2026-12-26T08:03:39.855625+00:00"
-      },
-      {
-        "action": "openai_web_search",
-        "claimed_at": "2026-12-26T08:03:39.855625+00:00"
+        "claimed_at": "2026-12-27T02:03:40.352636+00:00"
       }
     ]
   },
@@ -14323,6 +14238,33 @@
       "slot": "2026-12-26-17-a",
       "researched_at": "2026-12-26T08:03:39.855625+00:00",
       "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
+    },
+    "2026-12-27-11-a": {
+      "slot": "2026-12-27-11-a",
+      "researched_at": "2026-12-27T02:03:40.352636+00:00",
+      "goal": "通常",
       "compared": 2,
       "references": [
         {
