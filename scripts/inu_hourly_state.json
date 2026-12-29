@@ -3174,6 +3174,22 @@
       "follow_value": "12月28日のH.15と銀行統計を確認する。",
       "content_fingerprint": "9e51658aa020369a37f6be83c092d5bf7b6a8468d27858f2ebc78af0df36cb6c",
       "event_fingerprint": "dac8c163409f098ebbf72847df84767720e8ac7e8a2542a868ddf31397f6037b"
+    },
+    {
+      "slot": "2026-12-29-15-a",
+      "post_id": "inu_market_2026_12_29_15_a_crypto-icnt-usd",
+      "tweet_id": "2137791787557356000",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ICNT-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ICNTUSD",
+      "published_at": "2026-12-29T06:00:00+00:00",
+      "posted_at": "2026-12-29T06:04:15.334075+00:00",
+      "hook": "📈 $ICNT、24時間で+80.47％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "60e70dbef70ac2461bbd705838de9e9838fca7037a43184218321047c546d20f",
+      "event_fingerprint": "5ce576f8f29aa93d2bdc6cdb641a4d06adb42e538c64e6fe19169b302f131581"
     }
   ],
   "posted_ids": [
@@ -3383,24 +3399,10 @@
     "inu_market_2026_12_26_04_a_crypto-useless-usd",
     "inu_auto_aecfc9dce12f38",
     "inu_auto_a5722b0f2902b0",
-    "inu_auto_d7ae4bc51a7ad6"
+    "inu_auto_d7ae4bc51a7ad6",
+    "inu_market_2026_12_29_15_a_crypto-icnt-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-29-15-a",
-      "post_id": "inu_market_2026_12_29_15_a_crypto-icnt-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-ICNTUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:ICNT-USD",
-      "reserved_at": "2026-12-29T06:03:48.097171+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-29T06:33:48.097171+00:00",
-      "content_fingerprint": "60e70dbef70ac2461bbd705838de9e9838fca7037a43184218321047c546d20f",
-      "event_fingerprint": "5ce576f8f29aa93d2bdc6cdb641a4d06adb42e538c64e6fe19169b302f131581"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6632,6 +6634,22 @@
       "follow_value": "12月28日のH.15と銀行統計を確認する。",
       "content_fingerprint": "9e51658aa020369a37f6be83c092d5bf7b6a8468d27858f2ebc78af0df36cb6c",
       "event_fingerprint": "dac8c163409f098ebbf72847df84767720e8ac7e8a2542a868ddf31397f6037b"
+    },
+    {
+      "slot": "2026-12-29-15-a",
+      "post_id": "inu_market_2026_12_29_15_a_crypto-icnt-usd",
+      "tweet_id": "2137791787557356000",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:ICNT-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-ICNTUSD",
+      "published_at": "2026-12-29T06:00:00+00:00",
+      "posted_at": "2026-12-29T06:04:15.334075+00:00",
+      "hook": "📈 $ICNT、24時間で+80.47％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "60e70dbef70ac2461bbd705838de9e9838fca7037a43184218321047c546d20f",
+      "event_fingerprint": "5ce576f8f29aa93d2bdc6cdb641a4d06adb42e538c64e6fe19169b302f131581"
     }
   ],
   "scheduled_checks": [
@@ -14519,10 +14537,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_29_15_a_crypto-icnt-usd",
-      "caption_hash": "5dfa5acb4685391fc8f9d1edf588fab04e4e35cdbfb823e06e703ee0075d5513"
+      "caption_hash": "5dfa5acb4685391fc8f9d1edf588fab04e4e35cdbfb823e06e703ee0075d5513",
+      "tweet_id": "2137791787557356000"
     }
   }
 }
