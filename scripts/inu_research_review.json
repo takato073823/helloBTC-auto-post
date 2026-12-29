@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-27T12:03:46.316206+00:00",
-  "slot": "2026-12-27-21-a",
+  "generated_at": "2026-12-29T06:03:48.097171+00:00",
+  "slot": "2026-12-29-15-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-26T12:03:46.316206+00:00",
-    "to": "2026-12-27T12:03:46.316206+00:00"
+    "from": "2026-12-28T06:03:48.097171+00:00",
+    "to": "2026-12-29T06:03:48.097171+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦FRB、統計公表を12月28日に延期\n\nFRBは12月27日、休日の影響で当日予定の統計を12月28日に公表すると案内。\nH.15金利や銀行統計などが翌営業日に移る。\n\n週末の市場材料が薄く、次の金利・流動性データに注目が集まりやすい。"
+      "📈 $ICNT、24時間で+80.47％"
     ],
-    "public_compact_post": "🏦FRB、統計公表を12月28日に延期\n\nFRBは12月27日、休日の影響で当日予定の統計を12月28日に公表すると案内。\nH.15金利や銀行統計などが翌営業日に移る。\n\n週末の市場材料が薄く、次の金利・流動性データに注目が集まりやすい。"
+    "public_compact_post": "📈 $ICNT、24時間で+80.47％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.3918。24時間で+80.47％の上昇。\n3日高値0.5320、安値0.1918。レンジ内59％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,22 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "macro_event",
-    "selected_hook": "🏦FRB、統計公表を12月28日に延期",
-    "verified_facts": [
-      "FRBは12月27日、休日の影響で当日予定の統計を12月28日に公表すると案内。",
-      "H.15金利や銀行統計などが翌営業日に移る。"
-    ],
-    "market_or_user_impact": "金利と銀行流動性の新データが通常より翌日にずれる。",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $ICNT、24時間で+80.47％",
+    "verified_facts": [],
+    "market_or_user_impact": "ICNTの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "12月28日のH.15と銀行統計を確認する。",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
-      "name": "米連邦準備制度理事会（FRB）",
-      "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-      "verified": true
+      "name": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-ICNTUSD",
+      "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 25,
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -50,71 +47,26 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 25,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 3,
+          "used": 0,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 5,
+          "used": 0,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 5,
+          "used": 0,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "⚠️SEC、暗号資産の保管規則を提案",
-        "published_at": "2026-12-08T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-        "why_now": "過去24時間内の新規発表は確認できないが、12月27日時点で暗号資産の顧客保管制度を直接左右する最新のSEC一次資料。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦FRB、統計公表を12月28日に延期",
-        "published_at": "2026-12-27T00:00:00+00:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
-        "why_now": "12月27日の公式カレンダー更新で、主要統計の公表日が12月28日に確定。"
-      },
-      {
-        "topic_type": "market_microstructure",
-        "hook": "⚠️$BTC採掘難易度、126.67Tへ",
-        "published_at": "2026-12-27T05:08:47+00:00",
-        "source_url": "https://node203.sg1.mempool.space/mining",
-        "why_now": "12月27日に更新された公式チェーンデータで、採掘難度の具体的な変化を確認できる。"
-      },
-      {
-        "topic_type": "etf_flow",
-        "hook": "📈IBIT純資産、338億ドル",
-        "published_at": "2026-12-24T00:00:00+00:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust",
-        "why_now": "過去24時間内の更新ではないが、最新掲載値としてETF規模とNAVを一次データで確認できる。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️大手取引所、27日は障害なし",
-        "published_at": "2026-12-27T00:00:00+00:00",
-        "source_url": "https://status.coinbase.com",
-        "why_now": "12月27日の公式ステータスを横断し、取引・送金インフラの当日状況を確認できる。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🛡️Solana、量子耐性を27年2月へ前倒し",
-        "published_at": "2026-12-17T00:00:00+00:00",
-        "source_url": "https://solana.com/uk/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus",
-        "why_now": "過去24時間内の新規発表ではないため速報扱いではないが、取引所・プロトコル安全性を補う最新の公式更新。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
