@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-29T16:10:56.650916+00:00",
-  "slot": "2026-12-30-01-a",
+  "generated_at": "2026-12-30T04:04:20.626146+00:00",
+  "slot": "2026-12-30-13-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-28T16:10:56.650916+00:00",
-    "to": "2026-12-29T16:10:56.650916+00:00"
+    "from": "2026-12-29T04:04:20.626146+00:00",
+    "to": "2026-12-30T04:04:20.626146+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "⚠️7RCCビットコインETFが清算へ\n\nTeucriumは7RCC Fundの清算と上場廃止を決定。\n1月13日に売買停止、1月18日ごろ現金分配予定。\n\n小型商品の撤退で、ETF市場の選別と資金集中が進みそうです。"
+      "🤖GCSA、攻撃型サイバーセキュリティLLM「MANTA」の公開ベータを開始\n\nGCSAは2026年12月29日、企業と研究機関向けにMANTAをリリースし、グローバル公開ベータを開始した。\n\n企業向けAIセキュリティの実装競争が、性能検証段階へ進んだ。"
     ],
-    "public_compact_post": "⚠️7RCCビットコインETFが清算へ\n\nTeucriumは7RCC Fundの清算と上場廃止を決定。\n1月13日に売買停止、1月18日ごろ現金分配予定。\n\n小型商品の撤退で、ETF市場の選別と資金集中が進みそうです。"
+    "public_compact_post": "🤖GCSA、攻撃型サイバーセキュリティLLM「MANTA」の公開ベータを開始\n\nGCSAは2026年12月29日、企業と研究機関向けにMANTAをリリースし、グローバル公開ベータを開始した。\n\n企業向けAIセキュリティの実装競争が、性能検証段階へ進んだ。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,95 +24,61 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "etf_flow",
-    "selected_hook": "⚠️7RCCビットコインETFが清算へ",
+    "selected_topic": "adoption_kpi",
+    "selected_hook": "🤖GCSA、攻撃型サイバーセキュリティLLM「MANTA」の公開ベータを開始",
     "verified_facts": [
-      "Teucriumは7RCC Fundの清算と上場廃止を決定。",
-      "1月13日に売買停止、1月18日ごろ現金分配予定。"
+      "GCSAは2026年12月29日、企業と研究機関向けにMANTAをリリースし、グローバル公開ベータを開始した。",
+      "MANTAは1.28兆セキュリティトークンで学習し、256Kのコンテキスト長をサポートする。自社のCyberEval 2026.12で総合77.0、動的侵入テスト成功率74.6%、PoC生成成功率78.9%を記録した。"
     ],
-    "market_or_user_impact": "小型ETFの資金流出と商品淘汰を確認できます。",
+    "market_or_user_impact": "AIが脆弱性発見から検証まで担えるかを、公式ベンチマークの数字で確認できる。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は清算前の純資産と償還規模を確認。",
+    "next_watch": "承認制ベータの参加企業数と、外部環境での再現性評価を追う。",
     "primary_source": {
-      "name": "Teucrium",
-      "url": "https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/teucrium-8k_122926.htm",
+      "name": "Global Cybersecurity Alliance",
+      "url": "https://gcsa.com/en-US/forums/gcsa-manta-offensive-llm-launch",
       "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 24,
+    "x_discovery_signal_count": 1,
     "research_engine_evidence": {
       "xai_x_search": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 1,
+        "status": "used"
       },
       "hermes_packet": {
         "signal_count": 0,
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 3,
           "limit": 8
         }
       },
-      "xai_signal_shortlist": []
+      "xai_signal_shortlist": [
+        {
+          "title": "GCSA、攻撃型サイバーセキュリティLLM「MANTA」を正式リリースしグローバルベータ開始",
+          "url": "https://x.com/AI_jacksaku/status/2138121360463589413",
+          "published": "2026-12-30T03:53:51+00:00"
+        }
+      ]
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "etf_flow",
-        "hook": "⚠️7RCCビットコインETFが清算へ",
-        "published_at": "2026-12-29T00:00:00+00:00",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/teucrium-8k_122926.htm",
-        "why_now": "12月29日に清算計画が公表され、1月13日の売買停止日が迫るため。"
-      },
-      {
-        "topic_type": "institutional_flow",
-        "hook": "🏦メタプラネット、BTCカードへ",
-        "published_at": "2026-12-29T00:00:00+09:00",
-        "source_url": "https://metaplanet.jp/disclosure-pdf/140120261229504906.pdf",
-        "why_now": "12月29日に出資と業務提携が同時に開示されたため。"
-      },
-      {
-        "topic_type": "developing_story",
-        "hook": "🛡️Ethereum、量子対策を前倒し",
-        "published_at": "2026-12-29T00:00:00+00:00",
-        "source_url": "https://blog.ethereum.org/category/protocol",
-        "why_now": "12月29日に更新期限と実施時刻が公式告知されたため。"
-      },
-      {
-        "topic_type": "institutional_custody",
-        "hook": "🛡️Coinbase、BTC量子対策を加速",
-        "published_at": "2026-12-10T00:00:00+00:00",
-        "source_url": "https://www.coinbase.com/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates?country=US&currency=USD&japan_bespoke_content=false&logged_in=false&mobile=false&null=",
-        "why_now": "取引所・企業のオンチェーン移動が続く中、移行期限が迫っています。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "⛓️Bitcoin手数料、低水準続く",
-        "published_at": "2026-12-29T00:13:12+00:00",
-        "source_url": "https://www.mempool.space/block/000000000000000000005f4221e0b1a8e04de2f687fd4ebcf2606ae67795aeb8",
-        "why_now": "直近ブロックの実測値でネットワーク混雑を確認できるため。"
-      },
-      {
-        "topic_type": "earnings",
-        "hook": "",
-        "published_at": "",
-        "source_url": "",
-        "why_now": ""
-      }
-    ],
-    "rejected_reasons": []
+    "candidate_shortlist": [],
+    "rejected_reasons": [
+      "再探索1: 根拠原文が一次資料ページ内に確認できません",
+      "再探索2: 根拠原文が一次資料ページ内に確認できません"
+    ]
   }
 }

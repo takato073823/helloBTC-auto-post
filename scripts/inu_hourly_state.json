@@ -3419,7 +3419,22 @@
     "inu_market_2026_12_29_15_a_crypto-icnt-usd",
     "inu_auto_d92148d52e4025"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2026-12-30-13-a",
+      "post_id": "inu_auto_66d03160fd9af2",
+      "source_url": "https://gcsa.com/en-US/forums/gcsa-manta-offensive-llm-launch",
+      "topic_type": "adoption_kpi",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "reserved_at": "2026-12-30T04:04:20.626146+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2026-12-30T04:34:20.626146+00:00",
+      "content_fingerprint": "e508697d378b4a67c530a68a71a7dad19d0c80d2e28a8dab8afb513223697e65",
+      "event_fingerprint": "ef0e499566b3375c9fa2bc9deee4ee741392fea512f807440f68028e4cb49f1e"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7458,9 +7473,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-29T12:03:56.597265+00:00",
-      "count": 177106,
-      "fastest_fee": 2
+      "checked_at": "2026-12-30T04:04:20.626146+00:00",
+      "count": 176397,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -8792,9 +8807,9 @@
   "api_usage": {
     "jst_date": "2026-12-30",
     "counts": {
-      "grok_x_search": 1,
-      "openai_web_search": 1,
-      "grok_editorial": 1
+      "grok_x_search": 2,
+      "openai_web_search": 3,
+      "grok_editorial": 2
     },
     "claims": [
       {
@@ -8808,6 +8823,22 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-29T16:10:56.650916+00:00"
+      },
+      {
+        "action": "grok_x_search",
+        "claimed_at": "2026-12-30T04:04:20.626146+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-30T04:04:20.626146+00:00"
+      },
+      {
+        "action": "openai_web_search",
+        "claimed_at": "2026-12-30T04:04:20.626146+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-30T04:04:20.626146+00:00"
       }
     ]
   },
@@ -14656,6 +14687,36 @@
       "post_id": "inu_auto_d92148d52e4025",
       "caption_hash": "9b2501403dcafa75a04d1cc4fc9861165bd9b135e51711bb87caee704fc78fcd",
       "tweet_id": "2137945285041049999"
+    },
+    "2026-12-30-13-a": {
+      "slot": "2026-12-30-13-a",
+      "researched_at": "2026-12-30T04:04:20.626146+00:00",
+      "goal": "トレンド",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
+      "post_id": "inu_auto_66d03160fd9af2",
+      "caption_hash": "db9fdeb21f8a90586477ed3b6ec21d07a11a7f8009520a7079c7a287ef0dc821"
     }
   }
 }

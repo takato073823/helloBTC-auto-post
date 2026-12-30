@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44657994732",
-      "started_at": "2026-11-20T02:03:56.222252+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-20-11-a",
-      "post_id": "inu_market_2026_11_20_11_a_crypto-near-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "a50e50d4f1bef29f199f9735203909048b0b938cb1eb1d73fb1bcff378b67f65",
-      "event_fingerprint": "95eaf0656e3101a0c6b0785da8856f3689bf7654b589c733f0e3c00e9a31664b",
-      "status": "published",
-      "completed_at": "2026-11-20T02:03:57.373483+00:00"
-    },
-    {
       "run_id": "44681299002",
       "started_at": "2026-11-20T05:29:26.728042+00:00",
       "completed_at": "2026-11-20T05:29:27.504550+00:00",
@@ -5320,6 +5304,27 @@
       "event_fingerprint": "6a91a1f6842bf810d4b6259bb60bb22417d605f0b5c005338f355d3393f6d794",
       "status": "published",
       "completed_at": "2026-12-29T16:14:11.995120+00:00"
+    },
+    {
+      "run_id": "52675892361",
+      "started_at": "2026-12-30T04:04:20.621202+00:00",
+      "completed_at": "2026-12-30T04:05:40.327048+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "completed",
+        "quality": "approved",
+        "distribution": "reserved",
+        "reliability": "observed"
+      },
+      "status": "approved_outbox",
+      "slot": "2026-12-30-13-a",
+      "post_id": "inu_auto_66d03160fd9af2",
+      "topic_type": "adoption_kpi",
+      "content_fingerprint": "e508697d378b4a67c530a68a71a7dad19d0c80d2e28a8dab8afb513223697e65",
+      "event_fingerprint": "ef0e499566b3375c9fa2bc9deee4ee741392fea512f807440f68028e4cb49f1e"
     }
   ]
 }
