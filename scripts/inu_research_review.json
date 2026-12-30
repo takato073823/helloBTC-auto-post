@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T11:30:35.859474+00:00",
-  "slot": "2026-12-30-20-a",
+  "generated_at": "2026-12-30T12:18:11.181545+00:00",
+  "slot": "2026-12-30-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-29T11:30:35.859474+00:00",
-    "to": "2026-12-30T11:30:35.859474+00:00"
+    "from": "2026-12-29T12:18:11.181545+00:00",
+    "to": "2026-12-30T12:18:11.181545+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -54,11 +54,11 @@
           "limit": 6
         },
         "grok_editorial": {
-          "used": 4,
+          "used": 5,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 3,
+          "used": 4,
           "limit": 8
         }
       },
@@ -74,7 +74,12 @@
       }
     ],
     "rejected_reasons": [
-      "直接一次データ1: 数字・条件・決定など、読者が判断できる変化がありません"
+      "直接一次データ1: 数字・条件・決定など、読者が判断できる変化がありません",
+      "再探索1: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extoronists",
+      "再探索2: 根拠原文が一次資料ページ内に確認できません",
+      "再探索3: この系統の鮮度上限を超えています",
+      "再探索4: 根拠原文が一次資料ページ内に確認できません",
+      "再探索5: この系統の鮮度上限を超えています"
     ]
   }
 }
