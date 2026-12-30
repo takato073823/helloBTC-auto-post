@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44699481350",
-      "started_at": "2026-11-20T08:03:41.807621+00:00",
-      "completed_at": "2026-11-20T08:05:50.079584+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "not_started",
-        "quality": "not_started",
-        "distribution": "not_started",
-        "reliability": "observed"
-      },
-      "status": "no_publishable_candidate"
-    },
-    {
       "run_id": "44738405776",
       "started_at": "2026-11-20T12:45:43.234613+00:00",
       "completed_at": "2026-11-20T12:46:18.851676+00:00",
@@ -5330,6 +5314,22 @@
       "topic_type": "crypto_market",
       "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
       "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813"
+    },
+    {
+      "run_id": "52728214975",
+      "started_at": "2026-12-30T10:12:52.249248+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-30-19-a",
+      "post_id": "inu_market_2026_12_30_19_a_crypto-red-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
+      "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813",
+      "status": "published",
+      "completed_at": "2026-12-30T10:12:53.130758+00:00"
     }
   ]
 }

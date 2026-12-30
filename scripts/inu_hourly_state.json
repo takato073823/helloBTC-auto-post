@@ -3222,6 +3222,22 @@
       "follow_value": "承認制ベータの参加企業数と、外部環境での再現性評価を追う。",
       "content_fingerprint": "e508697d378b4a67c530a68a71a7dad19d0c80d2e28a8dab8afb513223697e65",
       "event_fingerprint": "ef0e499566b3375c9fa2bc9deee4ee741392fea512f807440f68028e4cb49f1e"
+    },
+    {
+      "slot": "2026-12-30-19-a",
+      "post_id": "inu_market_2026_12_30_19_a_crypto-red-usd",
+      "tweet_id": "2138216744988622964",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:RED-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-REDUSD",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "posted_at": "2026-12-30T10:12:53.113202+00:00",
+      "hook": "📈 $RED、24時間で+79.58％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
+      "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813"
     }
   ],
   "posted_ids": [
@@ -3434,24 +3450,10 @@
     "inu_auto_d7ae4bc51a7ad6",
     "inu_market_2026_12_29_15_a_crypto-icnt-usd",
     "inu_auto_d92148d52e4025",
-    "inu_auto_66d03160fd9af2"
+    "inu_auto_66d03160fd9af2",
+    "inu_market_2026_12_30_19_a_crypto-red-usd"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-30-19-a",
-      "post_id": "inu_market_2026_12_30_19_a_crypto-red-usd",
-      "source_url": "https://www.tradingview.com/symbols/COINBASE-REDUSD",
-      "topic_type": "crypto_market",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "crypto:RED-USD",
-      "reserved_at": "2026-12-30T10:12:04.622172+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-30T10:42:04.622172+00:00",
-      "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
-      "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6731,6 +6733,22 @@
       "follow_value": "承認制ベータの参加企業数と、外部環境での再現性評価を追う。",
       "content_fingerprint": "e508697d378b4a67c530a68a71a7dad19d0c80d2e28a8dab8afb513223697e65",
       "event_fingerprint": "ef0e499566b3375c9fa2bc9deee4ee741392fea512f807440f68028e4cb49f1e"
+    },
+    {
+      "slot": "2026-12-30-19-a",
+      "post_id": "inu_market_2026_12_30_19_a_crypto-red-usd",
+      "tweet_id": "2138216744988622964",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:RED-USD",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-REDUSD",
+      "published_at": "2026-12-30T10:00:00+00:00",
+      "posted_at": "2026-12-30T10:12:53.113202+00:00",
+      "hook": "📈 $RED、24時間で+79.58％",
+      "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
+      "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
+      "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813"
     }
   ],
   "scheduled_checks": [
@@ -14781,10 +14799,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
       "post_id": "inu_market_2026_12_30_19_a_crypto-red-usd",
-      "caption_hash": "096161cca53a56047657d5dbff9c3d2f30e8493ae53c62457d4f37cbcd9a2404"
+      "caption_hash": "096161cca53a56047657d5dbff9c3d2f30e8493ae53c62457d4f37cbcd9a2404",
+      "tweet_id": "2138216744988622964"
     }
   }
 }
