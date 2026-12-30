@@ -7519,14 +7519,20 @@
       "checked_at": "2026-12-29T12:03:56.597265+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2026-12-30-20-a",
+      "checked_at": "2026-12-30T11:30:35.859474+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2026-12-30T10:12:04.622172+00:00",
-      "count": 173372,
-      "fastest_fee": 1
+      "checked_at": "2026-12-30T11:30:35.859474+00:00",
+      "count": 177326,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -8860,7 +8866,7 @@
     "counts": {
       "grok_x_search": 2,
       "openai_web_search": 3,
-      "grok_editorial": 3
+      "grok_editorial": 4
     },
     "claims": [
       {
@@ -8894,6 +8900,10 @@
       {
         "action": "grok_editorial",
         "claimed_at": "2026-12-30T10:12:04.622172+00:00"
+      },
+      {
+        "action": "grok_editorial",
+        "claimed_at": "2026-12-30T11:30:35.859474+00:00"
       }
     ]
   },
@@ -14804,6 +14814,33 @@
       "post_id": "inu_market_2026_12_30_19_a_crypto-red-usd",
       "caption_hash": "096161cca53a56047657d5dbff9c3d2f30e8493ae53c62457d4f37cbcd9a2404",
       "tweet_id": "2138216744988622964"
+    },
+    "2026-12-30-20-a": {
+      "slot": "2026-12-30-20-a",
+      "researched_at": "2026-12-30T11:30:35.859474+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
     }
   }
 }
