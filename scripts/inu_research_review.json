@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2026-12-30T12:18:11.181545+00:00",
-  "slot": "2026-12-30-21-a",
+  "generated_at": "2026-12-30T14:19:43.445389+00:00",
+  "slot": "2026-12-30-23-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-29T12:18:11.181545+00:00",
-    "to": "2026-12-30T12:18:11.181545+00:00"
+    "from": "2026-12-29T14:19:43.445389+00:00",
+    "to": "2026-12-30T14:19:43.445389+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -64,22 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️ Coinbase、調査中を表示",
-        "published_at": "2026-12-30T08:26:54.505000+00:00",
-        "source_url": "https://status.coinbase.com/incidents/s6h7wngjbs7h",
-        "why_now": "取引所の公式ステータスが直近4時間以内に更新されたためです。"
-      }
-    ],
-    "rejected_reasons": [
-      "直接一次データ1: 数字・条件・決定など、読者が判断できる変化がありません",
-      "再探索1: 403 Client Error: Forbidden for url: https://www.coinbase.com/blog/protecting-our-customers-standing-up-to-extoronists",
-      "再探索2: 根拠原文が一次資料ページ内に確認できません",
-      "再探索3: この系統の鮮度上限を超えています",
-      "再探索4: 根拠原文が一次資料ページ内に確認できません",
-      "再探索5: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }
