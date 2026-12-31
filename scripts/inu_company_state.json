@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "44807793423",
-      "started_at": "2026-11-20T20:03:32.868682+00:00",
-      "completed_at": "2026-11-20T20:04:46.787057+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-11-21-05-a",
-      "post_id": "inu_auto_982dca0237c074",
-      "topic_type": "institutional_flow",
-      "content_fingerprint": "c59e80a4ae4cb7240c4862a9e4ec07066f015441ca43a9462f79170b9501c926",
-      "event_fingerprint": "e3334c28f9f50ed617e7d0a90f3b239e1ecb0ce33ac3e11be719b831ac9b9bea"
-    },
-    {
-      "run_id": "44807793423",
       "started_at": "2026-11-20T20:04:50.444657+00:00",
       "mode": "publish",
       "departments": {
@@ -5325,6 +5304,22 @@
       "topic_type": "macro_event",
       "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
       "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f"
+    },
+    {
+      "run_id": "52934971726",
+      "started_at": "2026-12-31T08:56:00.550309+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2026-12-31-17-a",
+      "post_id": "inu_auto_60f1f3f9c50df9",
+      "topic_type": "macro_event",
+      "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
+      "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f",
+      "status": "published",
+      "completed_at": "2026-12-31T08:56:01.287232+00:00"
     }
   ]
 }

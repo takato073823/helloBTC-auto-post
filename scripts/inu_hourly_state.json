@@ -3238,6 +3238,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
       "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813"
+    },
+    {
+      "slot": "2026-12-31-17-a",
+      "post_id": "inu_auto_60f1f3f9c50df9",
+      "tweet_id": "2138559789634556132",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
+      "published_at": "2026-12-30T14:00:00-05:00",
+      "posted_at": "2026-12-31T08:56:01.264930+00:00",
+      "hook": "🏦FRB、政策金利を4.00〜4.25％へ",
+      "follow_value": "次は1月会合の声明と金利見通しを確認。",
+      "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
+      "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f"
     }
   ],
   "posted_ids": [
@@ -3451,24 +3467,10 @@
     "inu_market_2026_12_29_15_a_crypto-icnt-usd",
     "inu_auto_d92148d52e4025",
     "inu_auto_66d03160fd9af2",
-    "inu_market_2026_12_30_19_a_crypto-red-usd"
+    "inu_market_2026_12_30_19_a_crypto-red-usd",
+    "inu_auto_60f1f3f9c50df9"
   ],
-  "reservations": [
-    {
-      "slot": "2026-12-31-17-a",
-      "post_id": "inu_auto_60f1f3f9c50df9",
-      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
-      "topic_type": "macro_event",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2026-12-31T08:54:53.629136+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2026-12-31T09:24:53.629136+00:00",
-      "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
-      "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6764,6 +6766,22 @@
       "follow_value": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
       "content_fingerprint": "09e8409c771506d5403e827878b6b962bc40617d37f4f4bfe8db0e3bc090030c",
       "event_fingerprint": "622b944e0b28073746535e9f7a49d62fd64e50651cd5fc8a55cd74d2583da813"
+    },
+    {
+      "slot": "2026-12-31-17-a",
+      "post_id": "inu_auto_60f1f3f9c50df9",
+      "tweet_id": "2138559789634556132",
+      "topic_type": "macro_event",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
+      "published_at": "2026-12-30T14:00:00-05:00",
+      "posted_at": "2026-12-31T08:56:01.264930+00:00",
+      "hook": "🏦FRB、政策金利を4.00〜4.25％へ",
+      "follow_value": "次は1月会合の声明と金利見通しを確認。",
+      "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
+      "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f"
     }
   ],
   "scheduled_checks": [
@@ -14924,10 +14942,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_60f1f3f9c50df9",
-      "caption_hash": "178d876bf2f848e6cf3fb4cf46f425e29ef2b199e275229ffc973983a83375ed"
+      "caption_hash": "178d876bf2f848e6cf3fb4cf46f425e29ef2b199e275229ffc973983a83375ed",
+      "tweet_id": "2138559789634556132"
     }
   }
 }
