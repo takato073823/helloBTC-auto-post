@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "45020290811",
-      "started_at": "2026-11-22T12:03:39.318765+00:00",
-      "completed_at": "2026-11-22T12:04:30.417145+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-11-22-21-a",
-      "post_id": "academy_CA08",
-      "topic_type": "academy_lesson",
-      "content_fingerprint": "513b1eea9262738196d4266163cc6994d5e32a487df6a468efb1ad2f7c281293",
-      "event_fingerprint": "a6f9243ca4802a68ea9f3c29d6b4be16dfc093c7311a58ab8a08100abbdb4b03"
-    },
-    {
-      "run_id": "45020290811",
       "started_at": "2026-11-22T12:04:34.592789+00:00",
       "mode": "publish",
       "departments": {
@@ -5295,6 +5274,22 @@
       "run_id": "53205553830",
       "started_at": "2027-01-01T21:56:15.308495+00:00",
       "completed_at": "2027-01-01T21:56:16.222782+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "53207176481",
+      "started_at": "2027-01-01T22:10:17.551599+00:00",
+      "completed_at": "2027-01-01T22:10:18.203560+00:00",
       "mode": "prepare",
       "departments": {
         "research": "completed",
