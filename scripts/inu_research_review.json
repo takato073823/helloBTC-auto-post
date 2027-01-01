@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2026-12-31T08:54:53.629136+00:00",
-  "slot": "2026-12-31-17-a",
+  "generated_at": "2027-01-01T00:20:46.899438+00:00",
+  "slot": "2027-01-01-09-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-30T08:54:53.629136+00:00",
-    "to": "2026-12-31T08:54:53.629136+00:00"
+    "from": "2026-12-31T00:20:46.899438+00:00",
+    "to": "2027-01-01T00:20:46.899438+00:00"
   },
   "status": "ready",
   "draft": {
     "format": "single",
     "posts": [
-      "🏦FRB、政策金利を4.00〜4.25％へ\n\n12月会合で政策金利を0.25ポイント引き上げ。\n準備預金金利は4.15％、次回会合は1月26〜27日。\n\n流動性の引き締め継続は、暗号資産の資金調達環境に逆風です。"
+      "🏦Ethereum、0x00入金を停止へ\n\n2027年のHeze以降、0x00認証で新規バリデーターを作れず入金$ETHは回収不能。既存8,509台、約31.7万$ETHが対象です。\n\n量子耐性移行は長期テーマではなく、ステーキング運用の実務課題に入りました。"
     ],
-    "public_compact_post": "🏦FRB、政策金利を4.00〜4.25％へ\n\n12月会合で政策金利を0.25ポイント引き上げ。\n準備預金金利は4.15％、次回会合は1月26〜27日。\n\n流動性の引き締め継続は、暗号資産の資金調達環境に逆風です。"
+    "public_compact_post": "🏦Ethereum、0x00入金を停止へ\n\n2027年のHeze以降、0x00認証で新規バリデーターを作れず入金$ETHは回収不能。既存8,509台、約31.7万$ETHが対象です。\n\n量子耐性移行は長期テーマではなく、ステーキング運用の実務課題に入りました。"
   },
   "internal_research_summary": {
     "scope": [
@@ -24,21 +24,25 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "macro_event",
-    "selected_hook": "🏦FRB、政策金利を4.00〜4.25％へ",
+    "selected_topic": "onchain",
+    "selected_hook": "🏦Ethereum、0x00入金を停止へ",
     "verified_facts": [
-      "12月会合で政策金利を0.25ポイント引き上げ。",
-      "準備預金金利は4.15％、次回会合は1月26〜27日。"
+      "2027年のHeze以降、0x00認証で新規バリデーターを作れず入金ETHは回収不能。既存8,509台、約31.7万ETHが対象です。"
     ],
-    "market_or_user_impact": "金利高止まりが$BTCや暗号資産のリスク選好を抑える材料です。",
+    "market_or_user_impact": "バリデーター運用者は入金データの0x01・0x02化を確認すべきです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次は1月会合の声明と金利見通しを確認。",
+    "next_watch": "次はHezeのメインネット日程と既存0x00移行数を追います。",
     "primary_source": {
-      "name": "米連邦準備制度理事会（FRB）",
-      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
+      "name": "Ethereum Foundation",
+      "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
       "verified": true
     },
-    "corroborating_sources": [],
+    "corroborating_sources": [
+      {
+        "title": "",
+        "url": "https://pq.ethereum.org/for-you"
+      }
+    ],
     "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
@@ -71,50 +75,50 @@
     },
     "candidate_shortlist": [
       {
-        "topic_type": "regulatory_rule_change",
-        "hook": "🏛️SEC、暗号資産カストディに道筋",
-        "published_at": "2026-12-08T00:00:00-05:00",
-        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
-        "why_now": "非証券暗号資産を対象にした顧客保護・保管制度の具体案が公開済み。"
+        "topic_type": "developing_story",
+        "hook": "⚠️Coinbase、$87.5M被害を公表",
+        "published_at": "2026-12-29T00:00:00+00:00",
+        "source_url": "https://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0",
+        "why_now": "企業資金の損失額と攻撃手法が公式更新で確認できます。"
       },
       {
-        "topic_type": "macro_event",
-        "hook": "🏦FRB、政策金利を4.00〜4.25％へ",
-        "published_at": "2026-12-30T14:00:00-05:00",
-        "source_url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm?20261230190000=",
-        "why_now": "12月30日にFOMC議事要旨が公開され、政策金利水準が再確認された。"
+        "topic_type": "onchain",
+        "hook": "🏦Ethereum、0x00入金を停止へ",
+        "published_at": "2026-12-31T00:00:00+00:00",
+        "source_url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+        "why_now": "12月31日の公式発表で、2027年の運用ルール変更が明示されました。"
       },
       {
-        "topic_type": "etf_flow",
-        "hook": "📊IBIT、BTC保有は70.4万枚",
-        "published_at": "2026-12-29T00:00:00-05:00",
-        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust-etf?mdrv=2w8ba4",
-        "why_now": "過去24時間以内に公式保有データが更新され、ETFの現物残高を確認できる。"
+        "topic_type": "institutional_custody",
+        "hook": "🛡️Coinbase、$BTC鍵を量子耐性化",
+        "published_at": "2026-12-12T00:00:00+00:00",
+        "source_url": "https://www.coinbase.com/en-ca/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
+        "why_now": "移行期限が2027年1月19日に迫り、既知ウォレットの大規模移動が続くためです。"
       },
       {
         "topic_type": "supply_event",
-        "hook": "💵USDC流通、679億ドル",
-        "published_at": "2026-12-28T00:00:00+00:00",
-        "source_url": "https://www.circle.com/transparency",
-        "why_now": "公式透明性ページで流通量と準備資産の最新状態を確認できる。"
+        "hook": "⚠️Ethereum、量子移行で約31.7万ETHが対象",
+        "published_at": "2026-12-31T00:00:00+00:00",
+        "source_url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
+        "why_now": "公式資料が対象残高と移行後のロック条件を同時に示しました。"
       },
       {
-        "topic_type": "whale_treasury",
-        "hook": "🏦Strategy、$BTC保有85.5万枚",
-        "published_at": "2026-12-30T09:33:00-05:00",
-        "source_url": "https://www.strategy.com",
-        "why_now": "公式ダッシュボードが12月30日時点の保有枚数を更新している。"
+        "topic_type": "regulatory_rule_change",
+        "hook": "🏦FRB決済手数料、1月1日から平均1.4%上昇",
+        "published_at": "2026-11-12T13:30:00-05:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
+        "why_now": "2027年1月1日から料金改定が発効しました。"
       },
       {
-        "topic_type": "policy_household",
-        "hook": "🏦日銀、政策金利を1.5％へ",
-        "published_at": "2026-12-18T08:50:00+09:00",
-        "source_url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-        "why_now": "過去24時間の新発表ではないが、円金利と暗号資産の資金環境に継続的な影響がある。"
+        "topic_type": "macro_event",
+        "hook": "🏦FRB、きょうの統計を1月4日へ延期",
+        "published_at": "2026-10-14T00:00:00+00:00",
+        "source_url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
+        "why_now": "日本時間2027年1月1日は米統計の公表がなく、次の材料日が明確です。"
       }
     ],
     "rejected_reasons": [
-      "トレンド優先探索1: 同じ一次資料は投稿済みまたは予約済みです"
+      "一次探索1: この系統の鮮度上限を超えています"
     ]
   }
 }
