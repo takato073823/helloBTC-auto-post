@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T18:19:56.162155+00:00",
-  "slot": "2027-01-02-03-a",
+  "generated_at": "2027-01-01T20:19:19.718804+00:00",
+  "slot": "2027-01-02-05-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-31T18:19:56.162155+00:00",
-    "to": "2027-01-01T18:19:56.162155+00:00"
+    "from": "2026-12-31T20:19:19.718804+00:00",
+    "to": "2027-01-01T20:19:19.718804+00:00"
   },
   "status": "no_publishable_candidate",
   "draft": {
@@ -34,7 +34,7 @@
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,12 +45,12 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
@@ -58,13 +58,67 @@
           "limit": 12
         },
         "openai_web_search": {
-          "used": 2,
+          "used": 4,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "onchain",
+        "hook": "⛏️$BTC採掘難易度が5.94%低下",
+        "published_at": "2027-01-01T09:34:01+00:00",
+        "source_url": "https://bitkey.mempool.space/mining",
+        "why_now": "直近の難易度調整と新年の採掘環境を公式データで確認できるため。"
+      },
+      {
+        "topic_type": "supply_event",
+        "hook": "💵USDC流通量は679億ドル",
+        "published_at": "2026-12-28T00:00:00+00:00",
+        "source_url": "https://www.circle.com/usdc",
+        "why_now": "過去24時間以内に公式ページが更新され、最新供給量を確認できるため。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Kraken、CTC移行を完了",
+        "published_at": "2027-01-01T00:00:00+00:00",
+        "source_url": "https://status.kraken.com",
+        "why_now": "1月1日に移行完了が公式ステータスへ反映されたため。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦NVIDIA、AI売上1158億ドル",
+        "published_at": "2026-11-19T00:00:00+00:00",
+        "source_url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx",
+        "why_now": "AI向け計算需要が暗号資産マイニングの資源配分に影響するため。"
+      },
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "",
+        "published_at": "",
+        "source_url": "",
+        "why_now": ""
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索2: 根拠原文が一次資料ページ内に確認できません",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索5: 一次資料で過去24時間以内の新規SEC・CFTC規制変更を確認できず、候補から除外。",
+      "一次探索6: 日本企業IRで過去24時間以内に暗号資産市場へ直接影響する新規決定を確認できず、候補から除外。",
+      "再探索1: この系統の鮮度上限を超えています",
+      "再探索2: この系統の鮮度上限を超えています",
+      "再探索3: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索4: 同じ一次資料は投稿済みまたは予約済みです"
+    ]
   }
 }
