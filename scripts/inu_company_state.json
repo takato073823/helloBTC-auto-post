@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44922414439",
-      "started_at": "2026-11-21T16:05:37.143457+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-22-01-a",
-      "post_id": "inu_auto_d20e033ee19cb4",
-      "topic_type": "policy_household",
-      "content_fingerprint": "191d21aa0968639cf345b4d4bbb151a61c70950e34e3fd2d015e0d452eed4dbe",
-      "event_fingerprint": "745570ed0fa71ad69b0fd198db9602f2de48e4e8e0b1169cc0ae4d944c5f4446",
-      "status": "published",
-      "completed_at": "2026-11-21T16:05:38.329339+00:00"
-    },
-    {
       "run_id": "44954682383",
       "started_at": "2026-11-21T22:03:37.464092+00:00",
       "completed_at": "2026-11-21T22:03:51.757235+00:00",
@@ -5316,6 +5300,22 @@
       "topic_type": "crypto_market",
       "content_fingerprint": "a2cc3276c5b47215545f730cd78ee7e3e91a5ad838ad98969a7b86839e9c6d34",
       "event_fingerprint": "db33bd3aafef132ecd63b36eeeaefdf0d184a3211a19b08dc3f6afe3b052b7a2"
+    },
+    {
+      "run_id": "53163675820",
+      "started_at": "2027-01-01T16:11:06.470780+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "published"
+      },
+      "slot": "2027-01-02-01-a",
+      "post_id": "inu_market_2027_01_02_01_a_crypto-fartcoin-usd",
+      "topic_type": "crypto_market",
+      "content_fingerprint": "a2cc3276c5b47215545f730cd78ee7e3e91a5ad838ad98969a7b86839e9c6d34",
+      "event_fingerprint": "db33bd3aafef132ecd63b36eeeaefdf0d184a3211a19b08dc3f6afe3b052b7a2",
+      "status": "published",
+      "completed_at": "2027-01-01T16:11:07.328766+00:00"
     }
   ]
 }
