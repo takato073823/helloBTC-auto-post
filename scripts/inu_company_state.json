@@ -3,27 +3,6 @@
   "runs": [
     {
       "run_id": "44841163801",
-      "started_at": "2026-11-21T00:03:43.042087+00:00",
-      "completed_at": "2026-11-21T00:04:18.862410+00:00",
-      "mode": "prepare",
-      "departments": {
-        "research": "completed",
-        "hermes_x_discovery": "disabled",
-        "xai_x_search": "enabled",
-        "editorial": "completed",
-        "quality": "approved",
-        "distribution": "reserved",
-        "reliability": "observed"
-      },
-      "status": "approved_outbox",
-      "slot": "2026-11-21-09-a",
-      "post_id": "academy_CA05",
-      "topic_type": "academy_lesson",
-      "content_fingerprint": "c3e7cec2369d1329fe3276a592053aa0a519956d933e8de9683c8da206878273",
-      "event_fingerprint": "2fa0949e31ca691a3f7a2bb451f4000d528575b09ff282e3b54a8789d0bfa121"
-    },
-    {
-      "run_id": "44841163801",
       "started_at": "2026-11-21T00:04:21.863245+00:00",
       "mode": "publish",
       "departments": {
@@ -5325,6 +5304,23 @@
       "topic_type": "onchain",
       "content_fingerprint": "24e2b7467bbfeafe474b4d016a99f139c07ec77ac9b2ad887094b47aa2ef9634",
       "event_fingerprint": "899db750ee2d0f7708658b6b922e62e3ded6a00f2fa35b6db385c823367ceb3c"
+    },
+    {
+      "run_id": "53061307454",
+      "started_at": "2027-01-01T00:22:00.512075+00:00",
+      "mode": "publish",
+      "departments": {
+        "quality": "reapproved",
+        "distribution": "failed_released"
+      },
+      "slot": "2027-01-01-09-a",
+      "post_id": "inu_auto_66224c4bc06179",
+      "topic_type": "onchain",
+      "content_fingerprint": "24e2b7467bbfeafe474b4d016a99f139c07ec77ac9b2ad887094b47aa2ef9634",
+      "event_fingerprint": "899db750ee2d0f7708658b6b922e62e3ded6a00f2fa35b6db385c823367ceb3c",
+      "status": "retryable_delivery_failure",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません",
+      "completed_at": "2027-01-01T00:22:01.147883+00:00"
     }
   ]
 }

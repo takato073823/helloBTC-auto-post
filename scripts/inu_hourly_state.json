@@ -3470,22 +3470,7 @@
     "inu_market_2026_12_30_19_a_crypto-red-usd",
     "inu_auto_60f1f3f9c50df9"
   ],
-  "reservations": [
-    {
-      "slot": "2027-01-01-09-a",
-      "post_id": "inu_auto_66224c4bc06179",
-      "source_url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
-      "topic_type": "onchain",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2027-01-01T00:20:46.899438+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2027-01-01T00:50:46.899438+00:00",
-      "content_fingerprint": "24e2b7467bbfeafe474b4d016a99f139c07ec77ac9b2ad887094b47aa2ef9634",
-      "event_fingerprint": "899db750ee2d0f7708658b6b922e62e3ded6a00f2fa35b6db385c823367ceb3c"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -8916,6 +8901,13 @@
       "slot": "2026-12-27-13-a",
       "post_id": "inu_auto_3e3b41917e2f4a",
       "failed_at": "2026-12-27T04:02:22.008962+00:00",
+      "stage": "publish",
+      "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
+    },
+    {
+      "slot": "2027-01-01-09-a",
+      "post_id": "inu_auto_66224c4bc06179",
+      "failed_at": "2027-01-01T00:22:01.133513+00:00",
       "stage": "publish",
       "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません"
     }
