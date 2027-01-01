@@ -3254,6 +3254,22 @@
       "follow_value": "次は1月会合の声明と金利見通しを確認。",
       "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
       "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f"
+    },
+    {
+      "slot": "2027-01-01-21-a",
+      "post_id": "inu_auto_19dfbbd7e55393",
+      "tweet_id": "2138970552274649290",
+      "topic_type": "developing_story",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://status.relay.link",
+      "published_at": "2027-01-01T19:06:53+09:00",
+      "posted_at": "2027-01-01T12:08:14.677539+00:00",
+      "hook": "⚠️Relay、全チェーン停止",
+      "follow_value": "次は復旧時刻と原因修正の完了を確認。",
+      "content_fingerprint": "ad72159b7d26d5742d04ef7193c11ebf292fd3ae20db81c5a7ad1779193cbf40",
+      "event_fingerprint": "546511e32b6212b33e8d1238a92608fac318e80f0786a064915fb8edc89663cb"
     }
   ],
   "posted_ids": [
@@ -3468,24 +3484,10 @@
     "inu_auto_d92148d52e4025",
     "inu_auto_66d03160fd9af2",
     "inu_market_2026_12_30_19_a_crypto-red-usd",
-    "inu_auto_60f1f3f9c50df9"
+    "inu_auto_60f1f3f9c50df9",
+    "inu_auto_19dfbbd7e55393"
   ],
-  "reservations": [
-    {
-      "slot": "2027-01-01-21-a",
-      "post_id": "inu_auto_19dfbbd7e55393",
-      "source_url": "https://status.relay.link",
-      "topic_type": "developing_story",
-      "priority": "scheduled",
-      "generated_editorial_visual": false,
-      "market_key": "",
-      "reserved_at": "2027-01-01T12:06:53.781329+00:00",
-      "requires_case_review": true,
-      "lease_expires_at": "2027-01-01T12:36:53.781329+00:00",
-      "content_fingerprint": "ad72159b7d26d5742d04ef7193c11ebf292fd3ae20db81c5a7ad1779193cbf40",
-      "event_fingerprint": "546511e32b6212b33e8d1238a92608fac318e80f0786a064915fb8edc89663cb"
-    }
-  ],
+  "reservations": [],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -6797,6 +6799,22 @@
       "follow_value": "次は1月会合の声明と金利見通しを確認。",
       "content_fingerprint": "52aa616b319ac75cf7419fe32dc7afafeb1727904c34e36c2b00983d03f06b6c",
       "event_fingerprint": "879f467fb50f5d1300aa78d1395252db5e3ee39cd796a04e4ff569a5c352309f"
+    },
+    {
+      "slot": "2027-01-01-21-a",
+      "post_id": "inu_auto_19dfbbd7e55393",
+      "tweet_id": "2138970552274649290",
+      "topic_type": "developing_story",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "",
+      "source_url": "https://status.relay.link",
+      "published_at": "2027-01-01T19:06:53+09:00",
+      "posted_at": "2027-01-01T12:08:14.677539+00:00",
+      "hook": "⚠️Relay、全チェーン停止",
+      "follow_value": "次は復旧時刻と原因修正の完了を確認。",
+      "content_fingerprint": "ad72159b7d26d5742d04ef7193c11ebf292fd3ae20db81c5a7ad1779193cbf40",
+      "event_fingerprint": "546511e32b6212b33e8d1238a92608fac318e80f0786a064915fb8edc89663cb"
     }
   ],
   "scheduled_checks": [
@@ -15076,10 +15094,11 @@
           "application": "誰が何を発表・発言したかを特定できる候補を優先する"
         }
       ],
-      "status": "準備済み",
+      "status": "公開済み",
       "actual_use": "事例は候補の比較に使用。最終稿に同じ型は確認できず、一次情報を優先。",
       "post_id": "inu_auto_19dfbbd7e55393",
-      "caption_hash": "09eabc52825bd5aa82308eb7eaa33cd841ae2a06bcd4beac78d8f175d6148c14"
+      "caption_hash": "09eabc52825bd5aa82308eb7eaa33cd841ae2a06bcd4beac78d8f175d6148c14",
+      "tweet_id": "2138970552274649290"
     }
   }
 }
