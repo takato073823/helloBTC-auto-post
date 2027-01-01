@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T14:26:09.026865+00:00",
-  "slot": "2027-01-01-23-a",
+  "generated_at": "2027-01-01T16:09:50.580286+00:00",
+  "slot": "2027-01-02-01-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-31T14:26:09.026865+00:00",
-    "to": "2027-01-01T14:26:09.026865+00:00"
+    "from": "2026-12-31T16:09:50.580286+00:00",
+    "to": "2027-01-01T16:09:50.580286+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "📈 $FARTCOIN、24時間で+22.11％"
+    ],
+    "public_compact_post": "📈 $FARTCOIN、24時間で+22.11％\n\n時価総額上位30銘柄と話題通貨で変動が大きい銘柄です。\nCoinbase確定1時間足: 0.0709。24時間で+22.11％の上昇。\n3日高値0.0742、安値0.0576。レンジ内80％。\n注意: 価格変動だけで売買を判断しないでください。\n次の確認: 出来高と直近高値・安値の更新。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,19 +24,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
+    "selected_topic": "crypto_market",
+    "selected_hook": "📈 $FARTCOIN、24時間で+22.11％",
     "verified_facts": [],
-    "market_or_user_impact": "",
+    "market_or_user_impact": "FARTCOINの大幅な価格変動と、過去3日レンジ内での現在位置を同時に確認できるためです。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "大きく動いた銘柄の価格・出来高・関連する一次情報を継続して確認できます。",
     "primary_source": {
       "name": "",
-      "url": "",
+      "url": "https://www.tradingview.com/symbols/COINBASE-FARTCOINUSD",
       "verified": false
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,16 +47,16 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 2,
+          "used": 1,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 2,
+          "used": 0,
           "limit": 12
         },
         "openai_web_search": {
@@ -64,7 +66,62 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏦Metaplanet、BTC売却を容認",
+        "published_at": "2026-12-04T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+        "why_now": "BTCの一部売却を許容する方針変更は、企業保有の需給と財務余力に直結します。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📊IBIT、BTC保有は70.4万枚",
+        "published_at": "2026-12-29T00:00:00+00:00",
+        "source_url": "https://www.ishares.com/us/products/333011/ishares-bitcoin-trust?mdrv=2w8ba4",
+        "why_now": "年末時点の公式保有残高が更新され、機関投資家の実保有規模を確認できます。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦FRB、次回会合は1月26〜27日",
+        "published_at": "2026-12-30T00:00:00+00:00",
+        "source_url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+        "why_now": "年初の金融政策日程と直近の政策金利が確定しており、相場の次の評価軸になります。"
+      },
+      {
+        "topic_type": "regulatory_rule_change",
+        "hook": "⚖️米SEC、暗号資産規則を提案",
+        "published_at": "2026-12-11T00:00:00+00:00",
+        "source_url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+        "why_now": "暗号資産を含むブローカー規則の具体的な改定案が公開されています。"
+      },
+      {
+        "topic_type": "institutional_custody",
+        "hook": "🏦Kraken、P-384証明書へ移行",
+        "published_at": "2026-12-31T00:00:00+00:00",
+        "source_url": "https://status.kraken.com",
+        "why_now": "移行期間が2027年1月8〜15日に迫り、API利用者の準備期限が明確です。"
+      },
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Binance、量子耐性を強化",
+        "published_at": "2026-12-17T00:00:00+00:00",
+        "source_url": "https://www.binance.com/en-KZ/blog/security/768346706624897972",
+        "why_now": "主要取引所が具体的な暗号更新期限とコールドウォレット移行期限を公開しました。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: この系統の鮮度上限を超えています",
+      "一次探索2: この系統の鮮度上限を超えています",
+      "一次探索3: この系統の鮮度上限を超えています",
+      "一次探索4: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索5: 同じ一次資料は投稿済みまたは予約済みです",
+      "一次探索6: この系統の鮮度上限を超えています",
+      "再探索1: 同じ一次資料は投稿済みまたは予約済みです",
+      "再探索2: この系統の鮮度上限を超えています",
+      "再探索3: 根拠原文が一次資料ページ内に確認できません",
+      "再探索4: 公開日時が未来です",
+      "再探索5: この系統の鮮度上限を超えています"
+    ]
   }
 }

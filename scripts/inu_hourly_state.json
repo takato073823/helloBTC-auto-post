@@ -3487,7 +3487,22 @@
     "inu_auto_60f1f3f9c50df9",
     "inu_auto_19dfbbd7e55393"
   ],
-  "reservations": [],
+  "reservations": [
+    {
+      "slot": "2027-01-02-01-a",
+      "post_id": "inu_market_2027_01_02_01_a_crypto-fartcoin-usd",
+      "source_url": "https://www.tradingview.com/symbols/COINBASE-FARTCOINUSD",
+      "topic_type": "crypto_market",
+      "priority": "scheduled",
+      "generated_editorial_visual": false,
+      "market_key": "crypto:FARTCOIN-USD",
+      "reserved_at": "2027-01-01T16:09:50.580286+00:00",
+      "requires_case_review": true,
+      "lease_expires_at": "2027-01-01T16:39:50.580286+00:00",
+      "content_fingerprint": "a2cc3276c5b47215545f730cd78ee7e3e91a5ad838ad98969a7b86839e9c6d34",
+      "event_fingerprint": "db33bd3aafef132ecd63b36eeeaefdf0d184a3211a19b08dc3f6afe3b052b7a2"
+    }
+  ],
   "history": [
     {
       "post_id": "yamaha_motor_q2_2026_08_04",
@@ -7632,9 +7647,9 @@
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2027-01-01T14:26:09.026865+00:00",
-      "count": 178768,
-      "fastest_fee": 2
+      "checked_at": "2027-01-01T16:09:50.580286+00:00",
+      "count": 186259,
+      "fastest_fee": 3
     }
   },
   "delivery_failures": [
@@ -8971,36 +8986,23 @@
   ],
   "external_blocks": {},
   "api_usage": {
-    "jst_date": "2027-01-01",
+    "jst_date": "2027-01-02",
     "counts": {
-      "grok_x_search": 2,
-      "openai_web_search": 2,
-      "grok_editorial": 2
+      "grok_x_search": 1,
+      "openai_web_search": 2
     },
     "claims": [
       {
         "action": "grok_x_search",
-        "claimed_at": "2027-01-01T00:20:46.899438+00:00"
+        "claimed_at": "2027-01-01T16:09:50.580286+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2027-01-01T00:20:46.899438+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2027-01-01T00:20:46.899438+00:00"
-      },
-      {
-        "action": "grok_x_search",
-        "claimed_at": "2027-01-01T12:06:53.781329+00:00"
+        "claimed_at": "2027-01-01T16:09:50.580286+00:00"
       },
       {
         "action": "openai_web_search",
-        "claimed_at": "2027-01-01T12:06:53.781329+00:00"
-      },
-      {
-        "action": "grok_editorial",
-        "claimed_at": "2027-01-01T12:06:53.781329+00:00"
+        "claimed_at": "2027-01-01T16:09:50.580286+00:00"
       }
     ]
   },
@@ -15138,6 +15140,36 @@
         }
       ],
       "status": "調査済み"
+    },
+    "2027-01-02-01-a": {
+      "slot": "2027-01-02-01-a",
+      "researched_at": "2027-01-01T16:09:50.580286+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "準備済み",
+      "actual_use": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する",
+      "post_id": "inu_market_2027_01_02_01_a_crypto-fartcoin-usd",
+      "caption_hash": "e92c8fe4ff02faeff83996c2cb8569a3acd8af589f750fc294d8ca628c8d3a99"
     }
   }
 }
