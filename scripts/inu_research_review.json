@@ -1,17 +1,19 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T10:17:33.905992+00:00",
-  "slot": "2027-01-01-19-a",
+  "generated_at": "2027-01-01T12:06:53.781329+00:00",
+  "slot": "2027-01-01-21-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-31T10:17:33.905992+00:00",
-    "to": "2027-01-01T10:17:33.905992+00:00"
+    "from": "2026-12-31T12:06:53.781329+00:00",
+    "to": "2027-01-01T12:06:53.781329+00:00"
   },
-  "status": "no_publishable_candidate",
+  "status": "ready",
   "draft": {
     "format": "single",
-    "posts": [],
-    "public_compact_post": ""
+    "posts": [
+      "⚠️Relay、全チェーン停止\n\n公式ステータスで全対応チェーンのサービス停止を確認。\n新規スワップとブリッジは利用不可です。\n\n利用再開まで、Relay経由の資金移動は避けるべき局面です。"
+    ],
+    "public_compact_post": "⚠️Relay、全チェーン停止\n\n公式ステータスで全対応チェーンのサービス停止を確認。\n新規スワップとブリッジは利用不可です。\n\n利用再開まで、Relay経由の資金移動は避けるべき局面です。"
   },
   "internal_research_summary": {
     "scope": [
@@ -22,19 +24,22 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "",
-    "selected_hook": "",
-    "verified_facts": [],
-    "market_or_user_impact": "",
+    "selected_topic": "developing_story",
+    "selected_hook": "⚠️Relay、全チェーン停止",
+    "verified_facts": [
+      "公式ステータスで全対応チェーンのサービス停止を確認。",
+      "新規スワップとブリッジは利用不可です。"
+    ],
+    "market_or_user_impact": "資金移動が止まり、復旧確認前の利用判断に直結します。",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "",
+    "next_watch": "次は復旧時刻と原因修正の完了を確認。",
     "primary_source": {
-      "name": "",
-      "url": "",
-      "verified": false
+      "name": "Relay Status",
+      "url": "https://status.relay.link",
+      "verified": true
     },
     "corroborating_sources": [],
-    "x_discovery_signal_count": 0,
+    "x_discovery_signal_count": 24,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -45,26 +50,71 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 0,
-        "status": "no_accepted_signal"
+        "signal_count": 24,
+        "status": "used"
       },
       "paid_api_usage": {
         "grok_x_search": {
-          "used": 1,
+          "used": 2,
           "limit": 6
         },
         "grok_editorial": {
-          "used": 1,
+          "used": 2,
           "limit": 12
         },
         "openai_web_search": {
-          "used": 1,
+          "used": 2,
           "limit": 8
         }
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [],
-    "rejected_reasons": []
+    "candidate_shortlist": [
+      {
+        "topic_type": "developing_story",
+        "hook": "⚠️Relay、全チェーン停止",
+        "published_at": "2027-01-01T19:06:53+09:00",
+        "source_url": "https://status.relay.link",
+        "why_now": "2027年1月1日、日本時間19時台に公式ステータスが継続停止を表示。"
+      },
+      {
+        "topic_type": "etf_flow",
+        "hook": "📉米$BTC ETF、12月31日は純流出",
+        "published_at": "2027-01-01T00:00:00+00:00",
+        "source_url": "https://farside.co.uk/btc",
+        "why_now": "直近公表の12月31日データで、ETF需給の方向が確認できる。"
+      },
+      {
+        "topic_type": "institutional_flow",
+        "hook": "🏢Strategyの$BTC指標、1月1日更新",
+        "published_at": "2027-01-01T00:12:00-05:00",
+        "source_url": "https://www.strategy.com/es",
+        "why_now": "企業公式ダッシュボードが過去24時間内に市場指標を更新。"
+      },
+      {
+        "topic_type": "institutional_custody",
+        "hook": "🛡️Binance、量子対策を2027年3月までに",
+        "published_at": "2026-12-18T00:00:00+00:00",
+        "source_url": "https://www.binance.com/en-KZ/blog/security/768346706624897972",
+        "why_now": "過去24時間の公式更新ではないため速報ではなく、現在進行中の安全対策として採用。"
+      },
+      {
+        "topic_type": "whale_treasury",
+        "hook": "🏦Metaplanet、$BTC売却方針を追加",
+        "published_at": "2026-12-04T00:00:00+09:00",
+        "source_url": "https://metaplanet.jp/disclosure-pdf/140120261204591921.pdf",
+        "why_now": "過去24時間の新規開示ではなく、現在も有効な企業の売却方針として補完採用。"
+      },
+      {
+        "topic_type": "macro_event",
+        "hook": "🏦米市場、1月1日は休場",
+        "published_at": "2027-01-01T00:00:00-05:00",
+        "source_url": "https://www.federalreserve.gov/newsevents.htm",
+        "why_now": "米国の祝日で統計公表日が変わり、当日の市場流動性も低下。"
+      }
+    ],
+    "rejected_reasons": [
+      "一次探索1: 根拠原文が一次資料ページ内に確認できません"
+    ]
   }
 }
