@@ -1,19 +1,17 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T00:20:46.899438+00:00",
-  "slot": "2027-01-01-09-a",
+  "generated_at": "2027-01-01T10:13:04.771342+00:00",
+  "slot": "2027-01-01-19-a",
   "research_window": {
     "hours": 24,
-    "from": "2026-12-31T00:20:46.899438+00:00",
-    "to": "2027-01-01T00:20:46.899438+00:00"
+    "from": "2026-12-31T10:13:04.771342+00:00",
+    "to": "2027-01-01T10:13:04.771342+00:00"
   },
-  "status": "ready",
+  "status": "no_publishable_candidate",
   "draft": {
     "format": "single",
-    "posts": [
-      "🏦Ethereum、0x00入金を停止へ\n\n2027年のHeze以降、0x00認証で新規バリデーターを作れず入金$ETHは回収不能。既存8,509台、約31.7万$ETHが対象です。\n\n量子耐性移行は長期テーマではなく、ステーキング運用の実務課題に入りました。"
-    ],
-    "public_compact_post": "🏦Ethereum、0x00入金を停止へ\n\n2027年のHeze以降、0x00認証で新規バリデーターを作れず入金$ETHは回収不能。既存8,509台、約31.7万$ETHが対象です。\n\n量子耐性移行は長期テーマではなく、ステーキング運用の実務課題に入りました。"
+    "posts": [],
+    "public_compact_post": ""
   },
   "internal_research_summary": {
     "scope": [
@@ -24,26 +22,19 @@
       "取引所・セキュリティリスク",
       "X検索・トレンド・公開投稿"
     ],
-    "selected_topic": "onchain",
-    "selected_hook": "🏦Ethereum、0x00入金を停止へ",
-    "verified_facts": [
-      "2027年のHeze以降、0x00認証で新規バリデーターを作れず入金ETHは回収不能。既存8,509台、約31.7万ETHが対象です。"
-    ],
-    "market_or_user_impact": "バリデーター運用者は入金データの0x01・0x02化を確認すべきです。",
+    "selected_topic": "",
+    "selected_hook": "",
+    "verified_facts": [],
+    "market_or_user_impact": "",
     "risk_note": "噂・価格予想・個別投資助言を除外し、公開情報だけを整理しています。",
-    "next_watch": "次はHezeのメインネット日程と既存0x00移行数を追います。",
+    "next_watch": "",
     "primary_source": {
-      "name": "Ethereum Foundation",
-      "url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
-      "verified": true
+      "name": "",
+      "url": "",
+      "verified": false
     },
-    "corroborating_sources": [
-      {
-        "title": "",
-        "url": "https://pq.ethereum.org/for-you"
-      }
-    ],
-    "x_discovery_signal_count": 24,
+    "corroborating_sources": [],
+    "x_discovery_signal_count": 0,
     "research_engine_evidence": {
       "xai_x_search": {
         "signal_count": 0,
@@ -54,8 +45,8 @@
         "status": "not_used"
       },
       "official_x_api": {
-        "signal_count": 24,
-        "status": "used"
+        "signal_count": 0,
+        "status": "no_accepted_signal"
       },
       "paid_api_usage": {
         "grok_x_search": {
@@ -73,52 +64,7 @@
       },
       "xai_signal_shortlist": []
     },
-    "candidate_shortlist": [
-      {
-        "topic_type": "developing_story",
-        "hook": "⚠️Coinbase、$87.5M被害を公表",
-        "published_at": "2026-12-29T00:00:00+00:00",
-        "source_url": "https://www.coinbase.com/es-es/blog/coinbase-has-acquired-one-river-digital-asset-management%C2%A0",
-        "why_now": "企業資金の損失額と攻撃手法が公式更新で確認できます。"
-      },
-      {
-        "topic_type": "onchain",
-        "hook": "🏦Ethereum、0x00入金を停止へ",
-        "published_at": "2026-12-31T00:00:00+00:00",
-        "source_url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
-        "why_now": "12月31日の公式発表で、2027年の運用ルール変更が明示されました。"
-      },
-      {
-        "topic_type": "institutional_custody",
-        "hook": "🛡️Coinbase、$BTC鍵を量子耐性化",
-        "published_at": "2026-12-12T00:00:00+00:00",
-        "source_url": "https://www.coinbase.com/en-ca/blog/coinbases-product-readiness-for-post-quantum-and-other-cryptography-updates",
-        "why_now": "移行期限が2027年1月19日に迫り、既知ウォレットの大規模移動が続くためです。"
-      },
-      {
-        "topic_type": "supply_event",
-        "hook": "⚠️Ethereum、量子移行で約31.7万ETHが対象",
-        "published_at": "2026-12-31T00:00:00+00:00",
-        "source_url": "https://blog.ethereum.org/2026/12/31/disallow-new-0x00-validators",
-        "why_now": "公式資料が対象残高と移行後のロック条件を同時に示しました。"
-      },
-      {
-        "topic_type": "regulatory_rule_change",
-        "hook": "🏦FRB決済手数料、1月1日から平均1.4%上昇",
-        "published_at": "2026-11-12T13:30:00-05:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-        "why_now": "2027年1月1日から料金改定が発効しました。"
-      },
-      {
-        "topic_type": "macro_event",
-        "hook": "🏦FRB、きょうの統計を1月4日へ延期",
-        "published_at": "2026-10-14T00:00:00+00:00",
-        "source_url": "https://www.federalreserve.gov/newsevents/2027-january.htm",
-        "why_now": "日本時間2027年1月1日は米統計の公表がなく、次の材料日が明確です。"
-      }
-    ],
-    "rejected_reasons": [
-      "一次探索1: この系統の鮮度上限を超えています"
-    ]
+    "candidate_shortlist": [],
+    "rejected_reasons": []
   }
 }

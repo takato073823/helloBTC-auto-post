@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44841163801",
-      "started_at": "2026-11-21T00:04:21.863245+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-21-09-a",
-      "post_id": "academy_CA05",
-      "topic_type": "academy_lesson",
-      "content_fingerprint": "c3e7cec2369d1329fe3276a592053aa0a519956d933e8de9683c8da206878273",
-      "event_fingerprint": "2fa0949e31ca691a3f7a2bb451f4000d528575b09ff282e3b54a8789d0bfa121",
-      "status": "published",
-      "completed_at": "2026-11-21T00:04:22.802295+00:00"
-    },
-    {
       "run_id": "44901975163",
       "started_at": "2026-11-21T12:03:40.676822+00:00",
       "completed_at": "2026-11-21T12:04:13.286046+00:00",
@@ -5321,6 +5305,22 @@
       "status": "retryable_delivery_failure",
       "reason": "X投稿に失敗しました。文字だけの代替投稿は行っていません",
       "completed_at": "2027-01-01T00:22:01.147883+00:00"
+    },
+    {
+      "run_id": "53123969247",
+      "started_at": "2027-01-01T10:13:04.765429+00:00",
+      "completed_at": "2027-01-01T10:13:37.496088+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
     }
   ]
 }
