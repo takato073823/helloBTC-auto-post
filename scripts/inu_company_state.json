@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44911908447",
-      "started_at": "2026-11-21T14:04:11.370889+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-21-23-a",
-      "post_id": "inu_market_2026_11_21_23_a_crypto-sui-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "44410157f96cfdb923cd725a63a25b207bf6ce1fd70e6b41d34bb7d9c6f9e50a",
-      "event_fingerprint": "58fc64d3a58802361d476c62a971a1dab1636cb47df2bec67598a04e98c46b92",
-      "status": "published",
-      "completed_at": "2026-11-21T14:04:12.342779+00:00"
-    },
-    {
       "run_id": "44912062007",
       "started_at": "2026-11-21T14:05:19.247752+00:00",
       "completed_at": "2026-11-21T14:05:19.251860+00:00",
@@ -5316,6 +5300,22 @@
       "event_fingerprint": "546511e32b6212b33e8d1238a92608fac318e80f0786a064915fb8edc89663cb",
       "status": "published",
       "completed_at": "2027-01-01T12:08:14.695901+00:00"
+    },
+    {
+      "run_id": "53149488219",
+      "started_at": "2027-01-01T14:08:44.452666+00:00",
+      "completed_at": "2027-01-01T14:08:48.365136+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
     }
   ]
 }

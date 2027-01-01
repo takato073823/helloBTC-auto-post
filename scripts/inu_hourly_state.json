@@ -7615,14 +7615,20 @@
       "checked_at": "2027-01-01T10:17:33.905992+00:00",
       "kind": "watchdog",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2027-01-01-23-a",
+      "checked_at": "2027-01-01T14:08:44.458559+00:00",
+      "kind": "primary",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2027-01-01T12:06:53.781329+00:00",
-      "count": 180841,
-      "fastest_fee": 2
+      "checked_at": "2027-01-01T14:08:44.458559+00:00",
+      "count": 179068,
+      "fastest_fee": 1
     }
   },
   "delivery_failures": [
@@ -15099,6 +15105,33 @@
       "post_id": "inu_auto_19dfbbd7e55393",
       "caption_hash": "09eabc52825bd5aa82308eb7eaa33cd841ae2a06bcd4beac78d8f175d6148c14",
       "tweet_id": "2138970552274649290"
+    },
+    "2027-01-01-23-a": {
+      "slot": "2027-01-01-23-a",
+      "researched_at": "2027-01-01T14:08:44.458559+00:00",
+      "goal": "通常",
+      "compared": 2,
+      "references": [
+        {
+          "url": "https://x.com/WatcherGuru/status/2091395817818997180",
+          "result": "観測時 103,820表示・90リポスト（1,000表示あたり0.867）",
+          "observed": "2026-08-23T06:02:39+00:00",
+          "reposts_per_1000": 0.867,
+          "feature": "quantity",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "数字だけを強調せず、対象と比較期間が読み取れる候補を優先する"
+        },
+        {
+          "url": "https://x.com/WatcherGuru/status/2091518945664856503",
+          "result": "観測時 105,302表示・57リポスト（1,000表示あたり0.541）",
+          "observed": "2026-08-23T14:00:56+00:00",
+          "reposts_per_1000": 0.541,
+          "feature": "speaker",
+          "limit": "再共有の観測値。投稿者・題材・観測時刻は揃わず、因果や参加は不明。",
+          "application": "誰が何を発表・発言したかを特定できる候補を優先する"
+        }
+      ],
+      "status": "調査済み"
     }
   }
 }
