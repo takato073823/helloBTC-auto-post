@@ -2,22 +2,6 @@
   "version": 1,
   "runs": [
     {
-      "run_id": "44954682383",
-      "started_at": "2026-11-21T22:03:55.160462+00:00",
-      "mode": "publish",
-      "departments": {
-        "quality": "reapproved",
-        "distribution": "published"
-      },
-      "slot": "2026-11-22-07-a",
-      "post_id": "inu_market_2026_11_22_07_a_crypto-drv-usd",
-      "topic_type": "crypto_market",
-      "content_fingerprint": "2b68486ed3ce67c8a51b932651101e90b8d0dcbaac036d0f49ebd013299e2b37",
-      "event_fingerprint": "736ee283f629c3aecf10a3329c3d22927630e98ae9f507e756bb69c6f33785a4",
-      "status": "published",
-      "completed_at": "2026-11-21T22:03:56.044515+00:00"
-    },
-    {
       "run_id": "44964717520",
       "started_at": "2026-11-22T00:03:40.373663+00:00",
       "completed_at": "2026-11-22T00:04:12.555356+00:00",
@@ -5300,6 +5284,22 @@
       "run_id": "53179238749",
       "started_at": "2027-01-01T18:17:39.591442+00:00",
       "completed_at": "2027-01-01T18:17:40.540302+00:00",
+      "mode": "prepare",
+      "departments": {
+        "research": "completed",
+        "hermes_x_discovery": "disabled",
+        "xai_x_search": "enabled",
+        "editorial": "not_started",
+        "quality": "not_started",
+        "distribution": "not_started",
+        "reliability": "observed"
+      },
+      "status": "no_publishable_candidate"
+    },
+    {
+      "run_id": "53179523801",
+      "started_at": "2027-01-01T18:19:56.153809+00:00",
+      "completed_at": "2027-01-01T18:19:57.106174+00:00",
       "mode": "prepare",
       "departments": {
         "research": "completed",

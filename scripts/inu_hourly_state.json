@@ -7666,14 +7666,20 @@
       "checked_at": "2027-01-01T18:17:39.600351+00:00",
       "kind": "primary",
       "result": "no_verified_candidate"
+    },
+    {
+      "slot": "2027-01-02-03-a",
+      "checked_at": "2027-01-01T18:19:56.162155+00:00",
+      "kind": "watchdog",
+      "result": "no_verified_candidate"
     }
   ],
   "research_queue": [],
   "direct_source_metrics": {
     "mempool": {
-      "checked_at": "2027-01-01T18:17:39.600351+00:00",
-      "count": 186583,
-      "fastest_fee": 1
+      "checked_at": "2027-01-01T18:19:56.162155+00:00",
+      "count": 187027,
+      "fastest_fee": 2
     }
   },
   "delivery_failures": [
@@ -15198,7 +15204,7 @@
     },
     "2027-01-02-03-a": {
       "slot": "2027-01-02-03-a",
-      "researched_at": "2027-01-01T18:17:39.600351+00:00",
+      "researched_at": "2027-01-01T18:19:56.162155+00:00",
       "goal": "通常",
       "compared": 2,
       "references": [
